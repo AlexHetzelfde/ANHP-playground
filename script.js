@@ -885,10 +885,27 @@ function bronDiagnostiekHtml(bron) {
     : "";
   const runUrl = d.actionsRunUrl ? veiligeUrl(d.actionsRunUrl) : null;
   const runLink = runUrl ? '<p><a href="' + escapeHtml(runUrl) + '" target="_blank" rel="noopener">Open de volledige GitHub Actions-run ↗</a></p>' : "";
-  if (!feiten.length && !laatsteFout && !meldingenHtml && !d.nieuwsDetail && !d.agendaDetail && !runLink) return "";
+  const v = d.verwerking && typeof d.verwerking === "object" ? d.verwerking : null;
+  const verwerkingsStappen = v ? [
+    ["Uit de scraper", "opgehaald"],
+    ["Na samenvoegen en ontdubbelen", "uniekNaSamenvoegen"],
+    ["Na uitsluiten van agenda-items", "naAgendaFilter"],
+    ["Binnen publicatievenster", "binnenPublicatievenster"],
+    ["Na toekomstfilter", "naToekomstfilter"],
+    ["Detailtekst nodig", "detailNodig"],
+    ["Detailtekst binnen runlimiet", "detailBinnenLimiet"],
+    ["In berichtverwerking", "inBerichtplanning"],
+    ["Ongewijzigd gecontroleerd", "ongewijzigd"],
+  ].filter(([, sleutel]) => Number.isFinite(Number(v[sleutel]))) : [];
+  const verwerkingsHtml = verwerkingsStappen.length
+    ? '<p><strong>Verwerkingsfunnel</strong></p><dl class="bronstatus-feiten">' +
+      verwerkingsStappen.map(([label, sleutel]) => "<div><dt>" + escapeHtml(label) + "</dt><dd>" + escapeHtml(String(Number(v[sleutel]))) + "</dd></div>").join("") +
+      "</dl>"
+    : "";
+  if (!feiten.length && !laatsteFout && !meldingenHtml && !d.nieuwsDetail && !d.agendaDetail && !runLink && !verwerkingsHtml) return "";
   return '<details class="bronstatus-techniek bronstatus-diagnostiek"><summary>Diagnostiek laatste poging</summary>' +
     (feiten.length ? '<dl class="bronstatus-feiten">' + feiten.map(([k, v]) => "<div><dt>" + escapeHtml(k) + "</dt><dd>" + escapeHtml(v) + "</dd></div>").join("") + "</dl>" : "") +
-    detailRegel("Nieuwsdetailpagina's", d.nieuwsDetail) + detailRegel("Agendadetailpagina's", d.agendaDetail) +
+    verwerkingsHtml + detailRegel("Nieuwsdetailpagina's", d.nieuwsDetail) + detailRegel("Agendadetailpagina's", d.agendaDetail) +
     laatsteFout + meldingenHtml + runLink + "</details>";
 }
 

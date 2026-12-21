@@ -528,6 +528,19 @@ async function draai(deps = {}) {
   // en de console.error-regels van de scrapers zelf (die vangen hun eigen fout vaak op).
   const scrapeFouten = new Map(); // bron-id -> { bericht, duurSec }
   const detailDiagnostiekPerBron = {}; // bestaande statistieken van artikelpagina's, per fase
+  const verwerkingsDiagnostiekPerBron = {}; // aantallen per stap in de nieuwsverwerking
+  for (const bron of teScrapen) verwerkingsDiagnostiekPerBron[bron.id] = {};
+  const meetVerwerkingsfase = (fase, items) => {
+    const aantallen = {};
+    for (const item of items || []) {
+      if (!item || !item.bronId) continue;
+      aantallen[item.bronId] = (aantallen[item.bronId] || 0) + 1;
+    }
+    for (const bron of teScrapen) {
+      const diagnose = verwerkingsDiagnostiekPerBron[bron.id] || (verwerkingsDiagnostiekPerBron[bron.id] = {});
+      diagnose[fase] = aantallen[bron.id] || 0;
+    }
+  };
   const voegDetailDiagnostiekToe = (fase, resultaat) => {
     if (!resultaat || !resultaat.perBron || typeof resultaat.perBron !== "object") return;
     for (const [id, statistiek] of Object.entries(resultaat.perBron)) {
@@ -603,6 +616,7 @@ async function draai(deps = {}) {
     runLog.tel("bronnen", "nieuwePogingGelukt", gelukt);
     runLog.regel("bronnen", `Nieuwe poging na een tijdelijke fout: ${gelukt} van ${ids.size} bron(nen) leverden nu wel iets op.`);
   }
+  meetVerwerkingsfase("opgehaald", ruwe);
   logDuur(startScrapen, `Scrapen van ${teScrapen.length} bronnen`);
   if (teScrapen.some((b) => eersteGezien.isEersteGezien(b))) {
     try {
@@ -891,9 +905,14 @@ async function draai(deps = {}) {
     const maxVooruit = bronPerId[b.bronId]?.soort === "agenda" ? AGENDA_MAX_VOORUIT_DAGEN_NHANP : 0;
     return binnenVenster(b.gepubliceerdOp, bronPerId[b.bronId], b.eindDatum, maxVooruit);
   };
-  const nieuwsRuw = gedeeld
-    .verwijderDubbelen(ruwe)
-    .filter((b) => !gedeeld.isAgendaItem(b) && binnen(b) && gedeeld.nietInToekomst(b.gepubliceerdOp));
+  const uniekNaSamenvoegen = gedeeld.verwijderDubbelen(ruwe);
+  meetVerwerkingsfase("uniekNaSamenvoegen", uniekNaSamenvoegen);
+  const naAgendaFilter = uniekNaSamenvoegen.filter((b) => !gedeeld.isAgendaItem(b));
+  meetVerwerkingsfase("naAgendaFilter", naAgendaFilter);
+  const binnenPublicatievenster = naAgendaFilter.filter(binnen);
+  meetVerwerkingsfase("binnenPublicatievenster", binnenPublicatievenster);
+  const nieuwsRuw = binnenPublicatievenster.filter((b) => gedeeld.nietInToekomst(b.gepubliceerdOp));
+  meetVerwerkingsfase("naToekomstfilter", nieuwsRuw);
 
   const teTekst = [];
   for (const b of nieuwsRuw) {
@@ -913,7 +932,9 @@ async function draai(deps = {}) {
       !vorige.analyse;
     if ((jong && lang) || mislukt) teTekst.push(b);
   }
+  meetVerwerkingsfase("detailNodig", teTekst);
   const teTekstGekapt = teTekst.slice(0, inst.tekstMax);
+  meetVerwerkingsfase("detailBinnenLimiet", teTekstGekapt);
   console.log(
     `${nieuwsRuw.length} berichten in het venster; tekst nodig voor ${teTekstGekapt.length}${
       teTekst.length > teTekstGekapt.length ? ` (van ${teTekst.length}, de rest volgt)` : ""
@@ -943,6 +964,8 @@ async function draai(deps = {}) {
     bestaand,
     nu,
   });
+  meetVerwerkingsfase("inBerichtplanning", nieuwe.map((n) => n.record));
+  meetVerwerkingsfase("ongewijzigd", bijgewerkteControle);
   console.log(
     `Berichten: ${planStats.nieuw} nieuw, ${planStats.update} nieuwe versie(s), ${
       planStats.opnieuw
@@ -1758,7 +1781,15 @@ async function draai(deps = {}) {
       Object.fromEntries(Object.entries(modelStaat.modellen).map(([m, s]) => [m, s.wachtTot ? `${s.gebruikt} (wacht tot ${s.wachtTot})` : s.gebruikt]))
     );
   }
-  // Koppel bestaande detailpagina-statistieken aan dezelfde bronstatus.
+  // Koppel de verwerkingsfunnel en bestaande detailpagina-statistieken aan dezelfde bronstatus.
+  for (const [id, fasen] of Object.entries(verwerkingsDiagnostiekPerBron)) {
+    const bronStatus = status.bronnen[id];
+    if (!bronStatus) continue;
+    bronStatus.diagnostiek = {
+      ...(bronStatus.diagnostiek || {}),
+      verwerking: fasen,
+    };
+  }
   for (const [id, fasen] of Object.entries(detailDiagnostiekPerBron)) {
     const bronStatus = status.bronnen[id];
     if (!bronStatus) continue;
