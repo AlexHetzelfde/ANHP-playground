@@ -147,7 +147,7 @@ async function verwerkArtikel(bron, item) {
   }
 
   const fotoMeta = $('meta[property="og:image"]').attr("content") || $('meta[name="twitter:image"]').attr("content");
-  const foto = (inhoud && inhoud.foto) || maakAbsoluut(fotoMeta, item.url);
+  const foto = maakAbsoluut((inhoud && inhoud.foto) || fotoMeta, item.url);
 
   return {
     bronId: bron.id,
