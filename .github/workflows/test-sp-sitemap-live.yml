@@ -1,0 +1,32 @@
+name: SP-sitemap livecontrole (Playground)
+
+on:
+  push:
+    branches: [feature/sp-sitemap-validation]
+    paths:
+      - "kern/scrapers/nieuws-sitemap.js"
+      - "kern/gereedschap/controleer-sp-sitemap-live.js"
+      - "gemeenten/zaanstad/bronnen/zaanstreek-sp-nieuws.json"
+      - ".github/workflows/test-sp-sitemap-live.yml"
+  pull_request:
+    paths:
+      - "kern/scrapers/nieuws-sitemap.js"
+      - "kern/gereedschap/controleer-sp-sitemap-live.js"
+      - "gemeenten/zaanstad/bronnen/zaanstreek-sp-nieuws.json"
+      - ".github/workflows/test-sp-sitemap-live.yml"
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Dependencies installeren
+        working-directory: kern
+        run: npm install --no-audit --no-fund
+      - name: Echte SP-sitemap en artikelpagina controleren
+        working-directory: kern
+        run: node gereedschap/controleer-sp-sitemap-live.js
