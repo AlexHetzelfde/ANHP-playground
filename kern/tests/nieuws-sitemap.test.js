@@ -115,7 +115,7 @@ test("nieuws-sitemap retourneert leeg zonder oude archiefsitemaps te openen", as
   };
 
   try {
-    const berichten = await scrapeNieuwsSitemap(bron);
+    const berichten = await scraperVoorType("nieuws-sitemap")(bron);
     assert.deepEqual(berichten, []);
     assert.deepEqual(verzoeken, ["/index.xml"]);
   } finally {
