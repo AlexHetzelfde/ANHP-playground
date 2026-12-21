@@ -66,13 +66,14 @@ test("haalOp: een kale 403 behoudt de oude melding, krijgt de soort mee en probe
     await assert.rejects(() => hulp.haalOp("https://voorbeeld.test/nieuws", 3, { stil: true }), (fout) => {
       assert.equal(fout.message, "HTTP 403 voor https://voorbeeld.test/nieuws");
       assert.equal(fout.blokkade.soort, "toegang-geweigerd");
-      assert.deepEqual(fout.probeerdeRoutes, ["direct", "browser-headers"]);
+      assert.deepEqual(fout.probeerdeRoutes, ["direct", "browser-headers", "anhp-user-agent"]);
       assert.match(hulp.oorzaakTekst(fout), /weigert dit verzoek/);
       return true;
     });
   });
-  assert.equal(aanroepen.length, 4, "3 gewone pogingen + 1 met browser-headers");
-  assert.ok(aanroepen[3].headers["Sec-Fetch-Mode"], "de laatste poging stuurt browser-headers mee");
+  assert.equal(aanroepen.length, 5, "3 gewone pogingen + browser-headers + ANHP/1.0");
+  assert.ok(aanroepen[3].headers["Sec-Fetch-Mode"], "de vierde poging stuurt browser-headers mee");
+  assert.equal(aanroepen[4].headers["User-Agent"], "ANHP/1.0", "de vijfde poging gebruikt de generieke ANHP-User-Agent");
   assert.equal(aanroepen[0].headers["Sec-Fetch-Mode"], undefined);
 });
 
@@ -84,7 +85,7 @@ test("haalOp: een bewuste Cloudflare-weigering wordt niet herhaald (geen zin), m
   }, async () => {
     await assert.rejects(() => hulp.haalOp("https://voorbeeld.test/", 3, { stil: true }), (fout) => fout.blokkade.soort === "cloudflare-regel");
   });
-  assert.equal(teller, 2, "1 directe poging + 1 met browser-headers");
+  assert.equal(teller, 3, "1 directe poging + browser-headers + ANHP/1.0");
 });
 
 test("haalOp: lukt het met browser-headers, dan wordt die route onthouden voor de host", async () => {
