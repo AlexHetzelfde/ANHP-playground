@@ -500,10 +500,11 @@ const HERHAAL_PAUZE_MS = Number(process.env.NHANP_HERHAAL_PAUZE_MS ?? 1000);
 // ---------------------------------------------------------------------------
 // Ophaalroutes
 //
-// Een site die ons met een 403 of 429 weigert, hoeft niet het eind te zijn. Na de gewone pogingen volgen,
-// alleen bij zo'n weigering, twee andere routes:
+// Een site die ons met een 401/403 of 429 weigert, hoeft niet het eind te zijn. Na de gewone pogingen volgen,
+// alleen bij zo'n weigering, alternatieve routes:
 //   1. "browser-headers": hetzelfde verzoek met de koppen die een echte browser meestuurt.
-//   2. "relay": via een eigen doorgeefluik (bijvoorbeeld een Cloudflare Worker), alleen als NHANP_RELAY_URL en
+//   2. "anhp-user-agent": bij 401/403 dezelfde aanvraag met de herkenbare User-Agent ANHP/1.0.
+//   3. "relay": via een eigen doorgeefluik (bijvoorbeeld een Cloudflare Worker), alleen als NHANP_RELAY_URL en
 //      NHANP_RELAY_TOKEN zijn ingesteld. Zie relay/LEESMIJ.md.
 // Er staat nergens een hostnaam in: de route volgt uit wat de server zelf zegt. De route die werkte, onthouden
 // we voor de rest van de run (en de ontdekking legt hem vast in het bronbestand als bron.ophaalroute, zodat de
@@ -587,7 +588,7 @@ function hostRoute(host) {
   return null;
 }
 
-/** De route waarmee het laatste verzoek naar deze host lukte: "direct", "browser-headers" of "relay". */
+/** De route waarmee het laatste verzoek naar deze host lukte: direct, browser-headers, anhp-user-agent, relay of firefox. */
 function gelukteRoute(host) {
   return gelukteRoutes.get(host) || "direct";
 }

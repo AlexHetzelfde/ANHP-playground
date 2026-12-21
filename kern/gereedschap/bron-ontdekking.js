@@ -150,7 +150,9 @@ async function probeerFeedZonderPagina({ url, basis, soortKeuze, log, verslag })
     await pauze(150);
     let tekst;
     try {
-      tekst = await haalOp(feedUrl, 1, { stil: true, alternatieven: false });
+      // Ook op feed-adressen moeten de centrale 401/403-fallbacks kunnen werken. Sommige sites
+      // sluiten de nieuwspagina af, maar laten hun RSS-feed alleen met een alternatieve User-Agent lezen.
+      tekst = await haalOp(feedUrl, 1, { stil: true });
     } catch {
       continue;
     }
