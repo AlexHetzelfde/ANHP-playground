@@ -2,9 +2,9 @@ name: Bron herstellen
 
 # Een bron opnieuw onderzoeken en herstellen. Dit kan handmatig, en de stap
 # "Bronstatus melden" start deze workflow automatisch voor lege bronnen en direct bij een
-# herkende Cloudflare-blokkade (zie kern/bronstatus/melding.js). Firefox wordt gebruikt bij
-# een JavaScriptuitdaging; andere blokkades worden alleen via aantoonbaar werkende alternatieven hersteld.
-# Dezelfde ontdekking en poort als bij "Bron toevoegen" bewijzen de nieuwe methode.
+# herkende Cloudflare-blokkade (zie kern/bronstatus/melding.js). Bron herstellen gebruikt dezelfde
+# blokkadeherkenning en alternatieve ophaalroutes als "Bron toevoegen", waaronder browserheaders en ANHP/1.0.
+# Firefox blijft de fallback voor een Cloudflare-JavaScriptuitdaging. Dezelfde poort bewijst de nieuwe methode.
 # Het resultaat komt als pull request, of als issue als niets aantoonbaar werkt.
 # Er wordt nooit rechtstreeks op main geschreven.
 #

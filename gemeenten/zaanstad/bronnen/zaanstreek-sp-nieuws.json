@@ -15,6 +15,7 @@
     "type": "nieuws-sitemap",
     "url": "https://zaanstreek.sp.nl/api/sitemaps/index",
     "geenTekstOphalen": true,
-    "_opmerking": "Gebruikt de openbare nieuwssitemap. De gewone nieuwsoverzichtspagina gaf HTTP 403 met de standaard User-Agent; sitemap en artikelpagina's zijn bereikbaar met User-Agent ANHP/1.0. De scraper haalt zelf de artikeltekst op."
+    "ophaalroute": "anhp-user-agent",
+    "_opmerking": "Gebruikt de openbare nieuwssitemap. De standaard User-Agent werd geweigerd; Bron toevoegen heeft de alternatieve route ANHP/1.0 bewezen en opgeslagen. De centrale ophaallaag past die toe op sitemap- en artikelverzoeken. De scraper haalt zelf de artikeltekst op."
   }
 }

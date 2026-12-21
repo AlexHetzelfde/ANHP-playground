@@ -9,7 +9,6 @@ const {
   oorzaakTekst,
 } = require("../basis/hulpmiddelen");
 
-const USER_AGENT = "ANHP/1.0";
 const ACCEPT = "application/xml,text/xml,application/rss+xml,text/html;q=0.9,*/*;q=0.8";
 const SITEMAP_MAX_LEEFTIJD_DAGEN = 2;
 const MAX_ARTIKELEN_PER_RUN = 40;
@@ -19,7 +18,6 @@ function aanvraagOpties(stil = true) {
     stil,
     timeoutMs: 20_000,
     headers: {
-      "User-Agent": USER_AGENT,
       Accept: ACCEPT,
       "Accept-Language": "nl-NL,nl;q=0.9,en;q=0.8",
     },

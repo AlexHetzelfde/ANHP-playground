@@ -5,8 +5,9 @@
 // De tellers komen uit data/<gemeente>/status.json; de reden (waaronder het exacte type Cloudflare-blokkade)
 // komt uit data/<gemeente>/bronstatus.json. De workflow krijgt dezelfde gemeente mee als de run die de melding deed,
 // zodat bronnen in andere gemeenten en in _regio niet stilzwijgend op de standaardgemeente terugvallen.
-// De Firefox-fallback wordt alleen gebruikt bij een Cloudflare-JavaScriptuitdaging; een andere blokkade moet een
-// andere, aantoonbaar werkende route opleveren. Een onbewezen fallback mag de bestaande scraper niet vervangen.
+// Bron toevoegen en Bron herstellen gebruiken dezelfde ontdekking en centrale ophaallaag. Die herkent blokkades
+// en probeert bewezen alternatieven, waaronder browserheaders en ANHP/1.0; Firefox blijft gereserveerd voor een
+// Cloudflare-JavaScriptuitdaging. Een onbewezen fallback mag de bestaande scraper niet vervangen.
 //
 // Sinds de "tijdzone-en-logica"-ronde (2026-10-17):
 //  - Rustige bronnen (rustig: true) worden niet meer getriggerd op "venster".
@@ -437,7 +438,7 @@ async function main() {
   if (geforceerd && geforceerd !== "alle" && resultaten.some((r) => ["issue", "fout"].includes(r.uitkomst))) process.exit(1);
 }
 
-module.exports = { isBewezenHerstelResultaat, zoekUrlVoor, kiesDoelen, aanleidingVoor, aanleidingTekst, leesGezondheid };
+module.exports = { isBewezenHerstelResultaat, zoekUrlVoor, kiesDoelen, aanleidingVoor, aanleidingTekst, leesGezondheid, herstelEen };
 
 if (require.main === module) {
   main().catch((fout) => {

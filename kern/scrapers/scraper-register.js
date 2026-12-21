@@ -58,8 +58,8 @@ const SCRAPER_PER_TYPE = {
 
 // Elke scraper loopt hier door dezelfde voorzieningen, zodat ze voor élke bron gelden en niet per scraper
 // of per site apart gebouwd hoeven te worden:
-//  1. De ophaalroute die bij het toevoegen is vastgelegd (browser-headers, relay of firefox) wordt voor de host
-//     van de bron gezet. Eventuele extra artikelhosts worden eveneens vastgezet.
+//  1. De ophaalroute die bij het toevoegen/herstellen is bewezen (browser-headers, anhp-user-agent, relay of
+//     firefox) wordt voor de host van de bron gezet. Eventuele extra artikelhosts worden eveneens vastgezet.
 //  2. Wat een scraper oplevert wordt van onzichtbare tekens ontdaan (zachte afbreektekens, zero-width tekens,
 //     harde spaties) in titel en samenvatting.
 const verpakteScrapers = new Map();

@@ -53,9 +53,10 @@ zodat de dagelijkse run niets opnieuw hoeft te proberen. Bestaande bronnen veran
 - Een 401, 403 of 429 krijgt een soort (`cloudflare-uitdaging`, `cloudflare-regel`, `waf`, `te-druk`, `toegang-geweigerd`,
   `overbelast`), afgeleid uit de statuscode, een paar headers en een stukje van de body. De melding blijft "HTTP 403 voor <url>";
   de soort staat in `fout.blokkade` en in `fout.cause`, dus overal waar `oorzaakTekst()` wordt gebruikt in het logboek.
-- Na de gewone pogingen volgen alleen bij zo'n weigering: dezelfde pagina met browser-koppen en, als `NHANP_RELAY_URL` en
-  `NHANP_RELAY_TOKEN` zijn ingesteld, de relay (`relay/LEESMIJ.md`). De route die werkte staat in het bronbestand als
-  `ophaalroute` en wordt in de run meteen gebruikt. `NHANP_ROUTES=uit` zet alle alternatieve routes uit; een POST krijgt ze nooit.
+- Na de gewone pogingen volgen alleen bij een weigering: browser-koppen, bij een 401/403 ook de User-Agent `ANHP/1.0`,
+  en als `NHANP_RELAY_URL` en `NHANP_RELAY_TOKEN` zijn ingesteld de relay (`relay/LEESMIJ.md`). De eerste bewezen route
+  staat in het bronbestand als `ophaalroute` en wordt bij volgende verzoeken voor lijst én artikelpagina's meteen gebruikt.
+  Dezelfde ontdekking wordt door `Bron herstellen` aangeroepen. `NHANP_ROUTES=uit` zet alle alternatieve routes uit; een POST krijgt ze nooit.
 - Is de pagina dicht, dan probeert de ontdekking nog de feed op de gewone adressen (sites sluiten vaak alleen de HTML af).
   Lukt niets, dan wordt de bron `onbevestigd` toegevoegd met `onbevestigdSinds` en `blokkade` (de soort), en noemt de reactie
   onder het issue wat er aan de hand is. De bronstatus start voor een geblokkeerde bron één herstelpoging (de ontdekking probeert

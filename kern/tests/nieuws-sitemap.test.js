@@ -4,7 +4,8 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const http = require("node:http");
-const { scrapeNieuwsSitemap } = require("../scrapers/nieuws-sitemap");
+const { scraperVoorType } = require("../scrapers/scraper-register");
+const hulp = require("../basis/hulpmiddelen");
 
 function luister(server) {
   return new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
@@ -15,7 +16,7 @@ async function sluit(server) {
   await new Promise((resolve) => server.close(resolve));
 }
 
-test("nieuws-sitemap gebruikt ANHP/1.0, slaat oude sitemaps over en haalt recente artikelen volledig op", async () => {
+test("nieuws-sitemap gebruikt de opgeslagen centrale User-Agent-route, slaat oude sitemaps over en haalt recente artikelen volledig op", async () => {
   const verzoeken = [];
   const nu = new Date().toISOString();
   const gisteren = new Date(Date.now() - 60_000).toISOString();
@@ -70,10 +71,11 @@ test("nieuws-sitemap gebruikt ANHP/1.0, slaat oude sitemaps over en haalt recent
     categorie: "lokaal",
     type: "nieuws-sitemap",
     url: basis + "/api/sitemaps/index",
+    ophaalroute: "anhp-user-agent",
   };
 
   try {
-    const berichten = await scrapeNieuwsSitemap(bron);
+    const berichten = await scraperVoorType("nieuws-sitemap")(bron);
     assert.equal(berichten.length, 1);
     assert.equal(berichten[0].titel, "SP publiceert een actueel lokaal nieuwsbericht");
     assert.ok(berichten[0].samenvatting.length > 100);
@@ -86,6 +88,7 @@ test("nieuws-sitemap gebruikt ANHP/1.0, slaat oude sitemaps over en haalt recent
     assert.ok(!verzoeken.some((v) => v.path === "/nieuws/"), "de nieuwsoverzichtspagina is geen artikel");
     assert.ok(verzoeken.every((v) => v.ua === "ANHP/1.0"), "alle verzoeken moeten de expliciete User-Agent gebruiken");
   } finally {
+    hulp.wisHostRoutes();
     await sluit(server);
   }
 });
@@ -116,6 +119,7 @@ test("nieuws-sitemap retourneert leeg zonder oude archiefsitemaps te openen", as
     assert.deepEqual(berichten, []);
     assert.deepEqual(verzoeken, ["/index.xml"]);
   } finally {
+    hulp.wisHostRoutes();
     await sluit(server);
   }
 });

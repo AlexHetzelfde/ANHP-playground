@@ -168,3 +168,37 @@ test("haalOp: een POST krijgt nooit alternatieve routes", async () => {
   });
   assert.equal(teller, 2);
 });
+
+
+test("haalOp: 401/403 probeert ook ANHP/1.0 en bewaart de bewezen route voor volgende verzoeken", async () => {
+  const aanroepen = [];
+  await metFetch(async (url, opties) => {
+    const userAgent = opties.headers["User-Agent"] || opties.headers["user-agent"];
+    aanroepen.push({ url, userAgent, browserHeaders: Boolean(opties.headers["Sec-Fetch-Mode"]) });
+    if (userAgent === "ANHP/1.0") return antwoord(200, {}, "toegestaan");
+    return antwoord(403, { server: "originele-webserver" }, "Forbidden");
+  }, async () => {
+    const tekst = await hulp.haalOp("https://voorbeeld.test/nieuws", 3, { stil: true });
+    assert.equal(tekst, "toegestaan");
+    assert.equal(hulp.gelukteRoute("voorbeeld.test"), "anhp-user-agent");
+    assert.ok(aanroepen.some((a) => a.browserHeaders), "browserheaders worden eerst als aparte route geprobeerd");
+    assert.equal(aanroepen.at(-1).userAgent, "ANHP/1.0");
+
+    const voorTweedeUrl = aanroepen.length;
+    const vervolg = await hulp.haalOp("https://voorbeeld.test/artikel/1", 3, { stil: true });
+    assert.equal(vervolg, "toegestaan");
+    assert.equal(aanroepen.length, voorTweedeUrl + 1, "de bewezen route wordt meteen hergebruikt");
+    assert.equal(aanroepen.at(-1).userAgent, "ANHP/1.0");
+  });
+});
+
+test("haalOp: de ANHP/1.0-fallback wordt niet geprobeerd bij een rate limit", async () => {
+  const userAgents = [];
+  await metFetch(async (url, opties) => {
+    userAgents.push(opties.headers["User-Agent"]);
+    return antwoord(429, { "retry-after": "30" }, "Too many requests");
+  }, async () => {
+    await assert.rejects(() => hulp.haalOp("https://voorbeeld.test/nieuws", 1, { stil: true }));
+  });
+  assert.ok(userAgents.every((ua) => ua !== "ANHP/1.0"));
+});

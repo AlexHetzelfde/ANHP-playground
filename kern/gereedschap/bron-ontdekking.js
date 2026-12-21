@@ -262,23 +262,31 @@ async function ontdekBron(opties) {
 }
 
 // De bewezen route wordt opgeslagen en bij volgende runs door scraper-register.js geactiveerd.
-// Bij Firefox worden ook andere hosts van dezelfde site onthouden; artikelpagina's kunnen op een hoofddomein staan.
+// Bij Firefox en ANHP/1.0 worden ook gerelateerde hosts van dezelfde site onthouden; artikelpagina's
+// kunnen bijvoorbeeld op een ander subdomein of het hoofddomein staan.
 async function naBewerking(uit, opties) {
   if (!uit || !uit.bron) return uit;
   const log = opties.log || console;
   try {
     const host = new URL(uit.bron.url).hostname.toLowerCase();
     let route = gelukteRoute(host);
-    const firefoxHostsVanDezelfdeSite = gelukteHosts("firefox").filter((h) => {
+    const gerelateerdeHosts = (routeNaam) => gelukteHosts(routeNaam).filter((h) => {
       const domein = String(h).toLowerCase();
       return domein === host || domein.endsWith(`.${host}`) || host.endsWith(`.${domein}`);
     });
+    const firefoxHostsVanDezelfdeSite = gerelateerdeHosts("firefox");
+    const anhpHostsVanDezelfdeSite = gerelateerdeHosts("anhp-user-agent");
     if (route === "direct" && firefoxHostsVanDezelfdeSite.length) route = "firefox";
+    if (route === "direct" && anhpHostsVanDezelfdeSite.length) route = "anhp-user-agent";
     if (route && route !== "direct") {
       uit.bron.ophaalroute = route;
       if (route === "firefox") {
         uit.bron.browser = { ...(uit.bron.browser || {}), meerLadenMax: 5 };
         const extraHosts = [...new Set(firefoxHostsVanDezelfdeSite.filter((h) => h !== host))].sort();
+        if (extraHosts.length) uit.bron.ophaalrouteDomeinen = extraHosts;
+      }
+      if (route === "anhp-user-agent") {
+        const extraHosts = [...new Set(anhpHostsVanDezelfdeSite.filter((h) => h !== host))].sort();
         if (extraHosts.length) uit.bron.ophaalrouteDomeinen = extraHosts;
       }
       uit.info = [...(uit.info || []), `De site liet zich alleen lezen via de route "${route}"; die staat in het bronbestand (ophaalroute) en wordt in de dagelijkse run meteen gebruikt.`];
