@@ -117,7 +117,7 @@ function titelUitPagina($, fallback) {
   const kop = $("main h1, main h2, article h1, article h2, h1, h2").first().text().trim();
   if (kop) return kop;
   const og = $('meta[property="og:title"]').attr("content");
-  if (og) return og.replace(/\s*[|–-]\s*SP Zaanstreek\s*$/i, "").trim();
+  if (og) return og.trim();
   return fallback || "";
 }
 
