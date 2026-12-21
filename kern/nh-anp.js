@@ -527,6 +527,22 @@ async function draai(deps = {}) {
   // Twee bronnen van informatie: opFout (scrapen gooide een fout of liep op de tijdslimiet)
   // en de console.error-regels van de scrapers zelf (die vangen hun eigen fout vaak op).
   const scrapeFouten = new Map(); // bron-id -> { bericht, duurSec }
+  const detailDiagnostiekPerBron = {}; // bestaande statistieken van artikelpagina's, per fase
+  const voegDetailDiagnostiekToe = (fase, resultaat) => {
+    if (!resultaat || !resultaat.perBron || typeof resultaat.perBron !== "object") return;
+    for (const [id, statistiek] of Object.entries(resultaat.perBron)) {
+      if (!statistiek || typeof statistiek !== "object") continue;
+      const getal = (sleutel) => Number.isFinite(Number(statistiek[sleutel])) ? Number(statistiek[sleutel]) : 0;
+      detailDiagnostiekPerBron[id] ||= {};
+      detailDiagnostiekPerBron[id][fase] = {
+        totaal: getal("totaal"), opgehaald: getal("opgehaald"), metTekst: getal("metTekst"),
+        geenTekst: getal("geenTekst"), fouten: getal("fouten"), overgeslagen: getal("overgeslagen"), metFoto: getal("metFoto"),
+      };
+    }
+  };
+  const actionsRunUrl = env.GITHUB_RUN_ID && env.GITHUB_REPOSITORY
+    ? String(env.GITHUB_SERVER_URL || "https://github.com").replace(/\/+$/, "") + "/" + env.GITHUB_REPOSITORY + "/actions/runs/" + env.GITHUB_RUN_ID
+    : null;
   leesverslag.vergeetGelezen(teScrapen.map((b) => b.id)); // meldingen "lijst gelezen" beginnen elke run leeg
   // Bronnen zonder datums (datumModus "eerste-gezien"): welke berichten zijn al gezien? Zie basis/eerste-gezien.js.
   const gezienStaat = eersteGezien.leesStaat(await leesJson("gezien.json", null));
@@ -689,6 +705,17 @@ async function draai(deps = {}) {
     const gevonden = gevondenPerBron[bron.id] || 0;
     const fout = foutPerBron.get(bron.id);
     const blokkade = blokkadeVan(bron, fout, vorig);
+    const meldingen = (scraperFouten.get(bron.id) || []).slice(0, 3);
+    // Onderscheid tussen scrape, een gelezen maar lege lijst en fouten naast gevonden berichten.
+    const uitkomst = fout
+      ? "scrape-fout"
+      : gevonden > 0
+        ? (meldingen.length ? "berichten-met-meldingen" : "berichten-gevonden")
+        : leesverslag.meldtLijst(bron.type) && (leesverslag.neemGelezen(bron.id) || 0) > 0
+          ? "lijst-gelezen-geen-resultaten"
+          : meldingen.length
+            ? "melding-zonder-resultaten"
+            : "geen-resultaten";
     // Kon de scraper de lijst lezen? Dat staat los van de vraag of er nieuws was (zie basis/leesverslag.js).
     // Geen melding (fout, time-out, lege pagina) telt als 0 rijen.
     const meldtLijst = leesverslag.meldtLijst(bron.type) || eersteGezien.isEersteGezien(bron);
@@ -710,6 +737,15 @@ async function draai(deps = {}) {
       laatsteScrape: nu.toISOString(),
       ...(ritmeNu ? { ritme: ritmeNu } : {}),
       gevonden,
+      diagnostiek: {
+        laatstePoging: nu.toISOString(),
+        uitkomst,
+        ruweBerichten: gevonden,
+        ...(meldtLijst ? { lijstRijen: gezien } : {}),
+        pogingen: pogingenPerBron.get(bron.id) || 1,
+        meldingen,
+        ...(actionsRunUrl ? { actionsRunUrl } : {}),
+      },
       ...(meldtLijst
         ? {
             meldtLijst: true,
@@ -805,7 +841,8 @@ async function draai(deps = {}) {
   );
   if (teVerrijkenAgenda.length) {
     try {
-      await haalTekst(teVerrijkenAgenda, opties);
+      const detailUitslag = await haalTekst(teVerrijkenAgenda, opties);
+      voegDetailDiagnostiekToe("agenda", detailUitslag);
     } catch (fout) {
       console.error(
         `Detailtekst voor de agenda ophalen mislukte (de items worden beoordeeld op de lijsttekst): ${
@@ -884,7 +921,8 @@ async function draai(deps = {}) {
   );
   if (teTekstGekapt.length) {
     try {
-      await haalTekst(teTekstGekapt, { ...opties, maxTekens: NIEUWS_MAX_TEKENS });
+      const detailUitslag = await haalTekst(teTekstGekapt, { ...opties, maxTekens: NIEUWS_MAX_TEKENS });
+      voegDetailDiagnostiekToe("nieuws", detailUitslag);
     } catch (fout) {
       console.error(
         `Tekst ophalen mislukte onverwacht (de berichten gaan door met de lijstgegevens): ${
@@ -1719,6 +1757,16 @@ async function draai(deps = {}) {
       "perModelVandaag",
       Object.fromEntries(Object.entries(modelStaat.modellen).map(([m, s]) => [m, s.wachtTot ? `${s.gebruikt} (wacht tot ${s.wachtTot})` : s.gebruikt]))
     );
+  }
+  // Koppel bestaande detailpagina-statistieken aan dezelfde bronstatus.
+  for (const [id, fasen] of Object.entries(detailDiagnostiekPerBron)) {
+    const bronStatus = status.bronnen[id];
+    if (!bronStatus) continue;
+    bronStatus.diagnostiek = {
+      ...(bronStatus.diagnostiek || {}),
+      ...(fasen.nieuws ? { nieuwsDetail: fasen.nieuws } : {}),
+      ...(fasen.agenda ? { agendaDetail: fasen.agenda } : {}),
+    };
   }
   // Bronstatus: doen de bronnen het nog? Een fout hierin mag de run nooit stoppen.
   try {
