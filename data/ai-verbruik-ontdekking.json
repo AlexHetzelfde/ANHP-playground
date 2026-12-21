@@ -1,11 +1,11 @@
 {
   "dag": "2026-12-21",
-  "bijgewerktOp": "2026-12-21T21:24:35.368Z",
+  "bijgewerktOp": "2026-12-21T21:28:13.457Z",
   "modellen": {
     "gemini-3.5-flash-lite": {
-      "verzoeken": 12,
-      "tokensIn": 160232,
-      "tokensUit": 18139,
+      "verzoeken": 14,
+      "tokensIn": 173439,
+      "tokensUit": 19299,
       "piekTokensPerMinuut": 60598
     },
     "gemini-3.1-flash-lite": {

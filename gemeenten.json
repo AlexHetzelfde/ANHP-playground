@@ -180,6 +180,16 @@
       "purmerend",
       "edam-volendam"
     ],
+    "vng-nieuws": "*",
+    "vrk-nieuws": [
+      "beverwijk",
+      "bloemendaal",
+      "haarlem",
+      "heemskerk",
+      "heemstede",
+      "velsen",
+      "zandvoort"
+    ],
     "vvd-lokaal-netwerk-zaanstad": "zaanstad",
     "waarheen-deorkaan-agenda": "zaanstad",
     "wetenregelgeving": "zaanstad",
