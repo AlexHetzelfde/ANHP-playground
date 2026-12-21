@@ -176,7 +176,7 @@ test("Bron toevoegen herkent een 403 door de User-Agent en slaat ANHP/1.0 als be
   const verzoeken = [];
   const basis = "https://useragent-weigert.test";
   const xml = `<?xml version="1.0"?><rss version="2.0"><channel><title>Test</title><link>${basis}/</link>${Array.from({ length: 10 }, (_, i) => {
-    const datum = new Date(Date.now() - i * 60_000).toUTCString();
+    const datum = new Date(Date.now() - i * 3 * 60 * 60_000).toUTCString();
     return `<item><title>Nieuw bericht nummer ${i + 1} over een lokale ontwikkeling</title><link>${basis}/nieuws/bericht-${i + 1}</link><pubDate>${datum}</pubDate><description>${"Een bruikbare samenvatting van het lokale nieuwsbericht. ".repeat(4)}</description></item>`;
   }).join("")}</channel></rss>`;
 
@@ -209,7 +209,7 @@ test("Bron toevoegen vindt ook een feed die alleen met ANHP/1.0 bereikbaar is al
   const verzoeken = [];
   const basis = "https://alleen-feed-met-agent.test";
   const xml = `<?xml version="1.0"?><rss version="2.0"><channel><title>Test</title><link>${basis}/</link>${Array.from({ length: 10 }, (_, i) => {
-    const datum = new Date(Date.now() - i * 60_000).toUTCString();
+    const datum = new Date(Date.now() - i * 3 * 60 * 60_000).toUTCString();
     return `<item><title>Actueel bericht ${i + 1} over de gemeente</title><link>${basis}/nieuws/bericht-${i + 1}</link><pubDate>${datum}</pubDate><description>${"Een bruikbare samenvatting van het lokale nieuwsbericht. ".repeat(4)}</description></item>`;
   }).join("")}</channel></rss>`;
 

@@ -14,7 +14,7 @@ function antwoord(status, body = "", headers = {}) {
 const basis = "https://reparatie-useragent.test";
 const tekst = "De website publiceert een uitgebreid lokaal nieuwsbericht over een ontwikkeling in de gemeente. ".repeat(6);
 const feed = `<?xml version="1.0"?><rss version="2.0"><channel><title>Testbron</title><link>${basis}/</link>${Array.from({ length: 10 }, (_, i) => {
-  const datum = new Date(Date.now() - i * 60_000).toUTCString();
+  const datum = new Date(Date.now() - i * 3 * 60 * 60_000).toUTCString();
   return `<item><title>Nieuwsbericht ${i + 1} over de gemeente</title><link>${basis}/artikel/${i + 1}</link><pubDate>${datum}</pubDate><description>${tekst}</description></item>`;
 }).join("")}</channel></rss>`;
 const artikel = `<html><body><article><h1>Nieuwsbericht over de gemeente</h1><p>${tekst}</p></article></body></html>`;
