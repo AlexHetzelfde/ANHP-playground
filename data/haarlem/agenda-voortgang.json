@@ -1,0 +1,76 @@
+{
+  "versie": 1,
+  "bijgewerkt": "2026-12-21T19:00:54.684Z",
+  "items": {
+    "c2b4cb3aaf-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-14",
+      "laatsteOp": "2026-12-14T09:01:07.710Z",
+      "punten": 3
+    },
+    "d8871e2d4b-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-14",
+      "laatsteOp": "2026-12-14T15:01:02.325Z",
+      "punten": 1
+    },
+    "3919a127be-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-15",
+      "laatsteOp": "2026-12-15T15:00:47.249Z"
+    },
+    "a1c6fcc5b8-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-16",
+      "laatsteOp": "2026-12-16T07:00:56.037Z"
+    },
+    "58251bba90-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-16",
+      "laatsteOp": "2026-12-16T07:00:56.037Z"
+    },
+    "f57a612e2b-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-16",
+      "laatsteOp": "2026-12-16T07:00:56.037Z",
+      "punten": 4
+    },
+    "3be2fb2f1a-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-16",
+      "laatsteOp": "2026-12-16T11:00:51.237Z"
+    },
+    "68d1988604-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-17",
+      "laatsteOp": "2026-12-17T11:00:43.831Z",
+      "punten": 0
+    },
+    "02c0610938-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-17",
+      "laatsteOp": "2026-12-17T11:00:43.831Z"
+    },
+    "ed99f8da51-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-16",
+      "laatsteOp": "2026-12-17T11:00:43.831Z"
+    },
+    "a1d37e94f9-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-18",
+      "laatsteOp": "2026-12-18T13:00:50.252Z"
+    },
+    "f3c2d9a9df-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-18",
+      "laatsteOp": "2026-12-18T13:00:50.252Z"
+    },
+    "211321ab06-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-21",
+      "laatsteOp": "2026-12-21T09:00:58.981Z",
+      "punten": 0
+    }
+  }
+}

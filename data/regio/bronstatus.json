@@ -1,0 +1,384 @@
+{
+  "gegenereerdOp": "2026-12-21T19:00:51.990Z",
+  "samenvatting": {
+    "totaal": 13,
+    "gezond": 12,
+    "letOp": 0,
+    "stuk": 1,
+    "onbekend": 0
+  },
+  "bronnen": {
+    "nh-actueel": {
+      "id": "nh-actueel",
+      "naam": "Provincie Noord-Holland — Actueel",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://www.noord-holland.nl/pnhnieuws",
+      "status": "gezond",
+      "sinds": "2026-12-08T11:58:01.111Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 15,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_fietspad_langs_Vreelandseweg_in_Kortenhoef",
+        "tijd": "2026-12-21T16:24:43.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 4,
+        "laatsteNieuw": "2026-12-21T16:01:15.597Z",
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "nh-cultuur": {
+      "id": "nh-cultuur",
+      "naam": "Provincie Noord-Holland — Cultuur en Erfgoed",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://www.noord-holland.nl/Onderwerpen/Cultuur_en_Erfgoed",
+      "status": "gezond",
+      "sinds": "2026-12-20T11:01:34.068Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 3,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
+        "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+        "tijd": "2026-12-13T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 4,
+        "laatsteNieuw": "2026-12-21T16:01:15.597Z",
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "omgevingsdienstnoordzeekanaal": {
+      "id": "omgevingsdienstnoordzeekanaal",
+      "naam": "Omgevingsdienst Noordzeekanaalgebied",
+      "type": "wordpress-html",
+      "soort": "nieuws",
+      "url": "https://odnzkg.nl/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-21T19:00:51.990Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 10,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Tata Steel vraagt uitstel; planning verduurzamingsproject schuift opnieuw op",
+        "url": "https://odnzkg.nl/nieuws/tata-steel-vraagt-uitstel-planning-verduurzamingsproject-schuift-opnieuw-op/",
+        "tijd": "2026-12-09T14:04:55.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T09:00:54.346Z"
+      },
+      "kan": null
+    },
+    "rechtspraak-noord-holland": {
+      "id": "rechtspraak-noord-holland",
+      "naam": "Rechtspraak — Rechtbank Noord-Holland",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://uitspraken.rechtspraak.nl/rss/?instantie=http%3A%2F%2Fstandaarden.overheid.nl%2Fowms%2Fterms%2FRechtbank_Noord-Holland&instantietype=2",
+      "status": "gezond",
+      "sinds": "2026-12-08T11:58:01.111Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 4,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "ECLI:NL:RBNHO:2026:17336 Rechtbank Noord-Holland, 11-12-2026, HAA 25/5089",
+        "url": "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:17336&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken",
+        "tijd": "2026-12-17T13:17:15.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "vervoerregio-aanbesteding": {
+      "id": "vervoerregio-aanbesteding",
+      "naam": "Vervoerregio — Aanbesteding OV Zaanstreek-Waterland 2024",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://vervoerregio.nl/pagina/20211222-aanbesteding-ov-zaanstreek-waterland-2024",
+      "status": "stuk",
+      "sinds": "2026-12-17T11:00:42.193Z",
+      "reden": {
+        "categorie": "leeg",
+        "tekst": "De site antwoordde, maar er werd niets gevonden. De opbouw van de pagina is misschien veranderd.",
+        "tijdelijk": false,
+        "aantal": 52,
+        "oorzaak": "De opbouw van de pagina is veranderd, of er is echt niets gepubliceerd.",
+        "actie": "Eerst de bron openen: staat er echt niets nieuws? Zo wel, dan zoekt Bron herstellen dagelijks zelf een oplossing en krijg je een voorstel."
+      },
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 52,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
+    },
+    "veiligheidsregio-nieuws": {
+      "id": "veiligheidsregio-nieuws",
+      "naam": "Veiligheidsregio Zaanstreek-Waterland — Nieuws",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws",
+      "status": "gezond",
+      "sinds": "2026-12-21T19:00:51.990Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 10,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
+        "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
+        "tijd": "2026-11-02T00:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T09:00:54.346Z"
+      },
+      "kan": null
+    },
+    "rekenkamer-amsterdam-zaanstad": {
+      "id": "rekenkamer-amsterdam-zaanstad",
+      "naam": "Rekenkamer Amsterdam-Zaanstad — Nieuws",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://www.rekenkamer.amsterdam.nl/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-19T17:51:41.183Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 100,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "We gaan onderzoek doen naar het aardgasvrij maken van bestaande woningen",
+        "url": "https://www.rekenkamer.amsterdam.nl/nieuws/we-gaan-onderzoek-doen-naar-het-aardgasvrij-maken-van-bestaande-woningen/",
+        "tijd": "2026-12-17T09:00:50.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "vervoerregio-overzichten": {
+      "id": "vervoerregio-overzichten",
+      "naam": "Vervoerregio: Overzichten (iBabs)",
+      "type": "ibabs-dashboard",
+      "soort": "nieuws",
+      "url": "https://vervoerregio.bestuurlijkeinformatie.nl/",
+      "status": "gezond",
+      "sinds": "2026-12-08T11:58:01.111Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 2,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 10,
+      "laatsteLijstGelezen": "2026-12-21T19:00:51.990Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": {
+        "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
+        "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
+        "tijd": "2026-12-17T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "nooitVertragen"
+      },
+      "kan": null
+    },
+    "stroomstoringkaart": {
+      "id": "stroomstoringkaart",
+      "naam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "type": "stroomstoringen",
+      "soort": "nieuws",
+      "url": "https://www.stroomstoringkaart.nl/provincie/noord-holland",
+      "status": "gezond",
+      "sinds": "2026-12-21T00:01:04.006Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T18:01:09.713Z",
+      "gevonden": 0,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Stroomstoring in Wormer",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-12-21-e05cc1",
+        "tijd": "2026-12-21T16:26:00.000Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "nooitVertragen"
+      },
+      "kan": null
+    },
+    "noordholland-bestuurlijkeinformatie-reports": {
+      "id": "noordholland-bestuurlijkeinformatie-reports",
+      "naam": "Provincie Ibabs",
+      "type": "ibabs",
+      "soort": "nieuws",
+      "url": "https://noordholland.bestuurlijkeinformatie.nl/Reports/Details/0d2cd4cf-37ed-4620-92ee-97d01507e23c",
+      "status": "gezond",
+      "sinds": "2026-12-18T03:00:48.698Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 1,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 100,
+      "laatsteLijstGelezen": "2026-12-21T19:00:51.990Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": {
+        "kop": "Damhertenafschot in de duinen",
+        "url": "https://noordholland.bestuurlijkeinformatie.nl/Document/View/7d6a520a-c1d4-4487-a092-31409febadcb",
+        "tijd": "2026-12-17T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "landschapnoordholland-nieuws": {
+      "id": "landschapnoordholland-nieuws",
+      "naam": "landschapnoordholland-nieuws",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://www.landschapnoordholland.nl/nieuws",
+      "status": "gezond",
+      "sinds": "2026-12-11T23:01:03.617Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 80,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Een duurzaam kerstcadeau",
+        "url": "https://www.landschapnoordholland.nl/natuurfonds/geef-natuur-cadeau",
+        "tijd": "2026-12-21T19:01:18.140Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 3,
+        "laatsteNieuw": "2026-12-21T14:00:53.331Z",
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "hhnk-nieuws": {
+      "id": "hhnk-nieuws",
+      "naam": "HHNK",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://www.hhnk.nl/nieuws",
+      "status": "gezond",
+      "sinds": "2026-12-19T17:51:41.183Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 15,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Aangepaste openingstijden hoofdkantoor op 24 en 31 december",
+        "url": "https://www.hhnk.nl/aangepaste-openingstijden-hoofdkantoor-op-24-en-31-december",
+        "tijd": "2026-12-21T00:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 1,
+        "laatsteNieuw": "2026-12-21T11:00:49.562Z",
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    },
+    "evean-nieuws": {
+      "id": "evean-nieuws",
+      "naam": "evean-nieuws",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.evean.nl/nieuws",
+      "status": "gezond",
+      "sinds": "2026-12-16T08:00:46.003Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 55,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 12,
+      "laatsteLijstGelezen": "2026-12-21T19:00:51.990Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:58.109Z"
+      },
+      "kan": null
+    }
+  }
+}

@@ -1,0 +1,1165 @@
+{
+  "gegenereerdOp": "2026-12-21T19:00:54.506Z",
+  "samenvatting": {
+    "totaal": 39,
+    "gezond": 34,
+    "letOp": 1,
+    "stuk": 4,
+    "onbekend": 0
+  },
+  "bronnen": {
+    "ibabs-collegeberichten": {
+      "id": "ibabs-collegeberichten",
+      "naam": "Zaanstad — Collegeberichten (iBabs)",
+      "type": "ibabs",
+      "soort": "nieuws",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/8ea04074-52e6-4284-bd1a-66e378b40ec1",
+      "status": "gezond",
+      "sinds": "2026-12-18T21:20:32.226Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 13,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 100,
+      "laatsteLijstGelezen": "2026-12-21T19:00:54.506Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": {
+        "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
+        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
+        "tijd": "2026-12-16T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "ibabs-ingekomen-stukken": {
+      "id": "ibabs-ingekomen-stukken",
+      "naam": "Zaanstad — Ingekomen stukken (iBabs)",
+      "type": "ibabs",
+      "soort": "nieuws",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/58e397b1-0b36-49e2-90ed-325405f27f72",
+      "status": "gezond",
+      "sinds": "2026-12-20T12:50:05.819Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 25,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 100,
+      "laatsteLijstGelezen": "2026-12-21T19:00:54.506Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": {
+        "kop": "Kopie brief welke is gezonden aan gemeente Zaanstad ivm Parkeerbeleid centrum Wormerveer. Hiermee verzoek ik de gemeenteraad hiervan op de hoogte te brengen.",
+        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/0ec4f490-355c-43c3-a449-fcda7f37184c",
+        "tijd": "2026-12-20T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 2,
+        "laatsteNieuw": "2026-12-21T09:00:51.762Z",
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstad-hoorzittingen": {
+      "id": "zaanstad-hoorzittingen",
+      "naam": "Zaanstad — Hoorzittingen",
+      "type": "gemini-recept",
+      "soort": "agenda",
+      "url": "https://loket.zaanstad.nl/mozard/!suite16.scherm1168?mGmr=2168",
+      "status": "gezond",
+      "sinds": "2026-12-08T09:25:06.487Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T08:00:50.331Z",
+      "laatsteSucces": "2026-12-21T08:00:50.331Z",
+      "gevonden": 12,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "2027-01-26 Dinsdag 26 januari 2027 - Verkeersbesluit 10663983 parkeerverbod Ina Dammanstraat 1 t/m 17 Zaandam - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
+        "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366731",
+        "tijd": "2027-01-25T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "agenda"
+      },
+      "kan": null
+    },
+    "bekendmakingen": {
+      "id": "bekendmakingen",
+      "naam": "Officiële bekendmakingen — Zaanstad",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(dt.creator==%22Zaanstad%22)and((dt.type==%22algemeen%20verbindend%20voorschrift%20(ministeri%C3%ABle%20regeling)%22)or(dt.type==%22algemeen%20verbindend%20voorschrift%20(verordening)%22)or(dt.type==%22algemeenverbindendverklaring%20van%20cao-bepalingen%22)or(dt.type==%22ander%20besluit%20van%20algemene%20strekking%22)or(dt.type==%22bekendmaking%20aan%20de%20scheepvaart%22)or(dt.type==%22beleidsregel%22)or(dt.type==%22delegatie-%20of%20mandaatbesluit%22)or(dt.type==%22gemeenschappelijke%20regeling%22)or(dt.type==%22ruimtelijk%20plan%20of%20omgevingsdocument%22)or(dt.type==%22verkeersbesluit%20of%20-mededeling%22)or(dt.type==%22andere%20melding%22)or(dt.type==%22evenementmelding%22)or(dt.type==%22exploitatiemelding%22)or(dt.type==%22melding%20van%20activiteiten%20op%20of%20in%20oppervlaktewater%22)or(dt.type==%22omgevingsmelding%22)or(dt.type==%22benoeming%20of%20ontslag%22)or(dt.type==%22circulaire%22)or(dt.type==%22convenant%22)or(dt.type==%22interne%20regeling%22)or(dt.type==%22kieswetpublicatie%22)or(dt.type==%22koninklijke%20onderscheiding%22)or(dt.type==%22mededeling%20verzekeringswezen%22)or(dt.type==%22onteigening%22)or(dt.type==%22overige%20overheidsinformatie%22)or(dt.type==%22participatie%22)or(dt.type==%22pensioenen%22)or(dt.type==%22tuchtrechtelijke%20uitspraak%22)or(dt.type==%22vervreemding%20erfgoed%22)or(dt.type==%22andere%20beschikking%22)or(dt.type==%22andere%20vergunning%22)or(dt.type==%22evenementenvergunning%22)or(dt.type==%22exploitatievergunning%22)or(dt.type==%22vergunning%20voor%20activiteiten%20op%20of%20in%20oppervlaktewater%22)or(dt.type==%22afvalinzameling%22)or(dt.type==%22andere%20voorlichtingsinformatie%22)or(dt.type==%22inspraak%22)or(dt.type==%22openingstijden%22)or(dt.type==%22vergadering%20of%20stuk%20van%20het%20bestuur%22)or(dt.type==%22verkiezingen%22))and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 150,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Melding graven bodem - Nabij Jupiterstraat 12 Krommenie , 37 meter richting oosten",
+        "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-595247.html",
+        "tijd": "2026-12-20T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 1,
+        "laatsteNieuw": "2026-12-21T09:00:51.762Z",
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "wetenregelgeving": {
+      "id": "wetenregelgeving",
+      "naam": "Lokale regelgeving — Zaanstad",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://lokaleregelgeving.overheid.nl/ZoekResultaat?gemeenten=Zaanstad&count=50",
+      "status": "gezond",
+      "sinds": "2026-12-08T09:25:06.487Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 50,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
+        "url": "https://lokaleregelgeving.overheid.nl/CVDR662470/5",
+        "tijd": "2026-12-31T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstad-kalender": {
+      "id": "zaanstad-kalender",
+      "naam": "Zaanstad — Vergaderkalender (iBabs)",
+      "type": "ibabs-kalender",
+      "soort": "agenda",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Calendar",
+      "status": "gezond",
+      "sinds": "2026-12-08T09:25:06.487Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T08:00:50.331Z",
+      "laatsteSucces": "2026-12-21T08:00:50.331Z",
+      "gevonden": 15,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Kerstreces",
+        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/f23e3c53-36d3-4c57-9d7f-86287ec0242e",
+        "tijd": "2026-12-30T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "agenda"
+      },
+      "kan": null
+    },
+    "DeOrkaan": {
+      "id": "DeOrkaan",
+      "naam": "De Orkaan",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.deorkaan.nl/",
+      "status": "gezond",
+      "sinds": "2026-12-08T09:25:06.487Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 12,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Opnieuw bakwagen klem onder Anton de Kombrug",
+        "url": "https://www.deorkaan.nl/opnieuw-bakwagen-klem-onder-anton-de-kombrug/",
+        "tijd": "2026-12-20T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 10,
+        "laatsteNieuw": "2026-12-21T18:00:51.622Z",
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstad-moties": {
+      "id": "zaanstad-moties",
+      "naam": "Gemeente Zaanstad: moties en stemmingen (iBabs)",
+      "type": "moties",
+      "soort": "nieuws",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/4b5dcb7b-adc3-4253-bad3-7bfd16341021",
+      "status": "gezond",
+      "sinds": "2026-12-20T00:00:59.552Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T12:01:09.808Z",
+      "gevonden": 0,
+      "opeenvolgendLeeg": 7,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 500,
+      "laatsteLijstGelezen": "2026-12-21T19:00:54.506Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": {
+        "kop": "Motie aangenomen: (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens",
+        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3a5b6c4-112a-4de4-8c89-7f972dd7ca03",
+        "tijd": "2026-12-21T12:02:28.530Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "nooitVertragen"
+      },
+      "kan": null
+    },
+    "zaanstad-schriftelijke-vragen": {
+      "id": "zaanstad-schriftelijke-vragen",
+      "naam": "Gemeente Zaanstad: schriftelijke vragen (iBabs)",
+      "type": "schriftelijke-vragen",
+      "soort": "nieuws",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Details/36b1b6ca-8c4b-4d88-b910-a1edba601ac1",
+      "status": "gezond",
+      "sinds": "2026-12-20T08:01:00.336Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-15T13:00:48.092Z",
+      "gevonden": 0,
+      "opeenvolgendLeeg": 152,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 300,
+      "laatsteLijstGelezen": "2026-12-21T19:00:54.506Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": {
+        "kop": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veiligheid tijdens ADE op het Hembrugterrein",
+        "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
+        "tijd": "2026-12-15T13:00:48.982Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "nooitVertragen"
+      },
+      "kan": null
+    },
+    "zaanstad-camera": {
+      "id": "zaanstad-camera",
+      "naam": "Gemeente Zaanstad: cameratoezicht (officielebekendmakingen.nl)",
+      "type": "camera",
+      "soort": "nieuws",
+      "url": "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Tractatenblad%22))or((w.publicatienaam==%22Staatsblad%22))or((w.publicatienaam==%22Staatscourant%22))or((w.publicatienaam==%22Gemeenteblad%22))or((w.publicatienaam==%22Provinciaal%20blad%22))or((w.publicatienaam==%22Waterschapsblad%22))or((w.publicatienaam==%22Blad%20gemeenschappelijke%20regeling%22)))and(cql.textAndIndexes=%22camera%22)%20AND%20dt.creator==%22Zaanstad%22",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 239,
+      "opeenvolgendFout": 0,
+      "meldtLijst": true,
+      "gezien": 87,
+      "laatsteLijstGelezen": "2026-12-21T19:00:54.506Z",
+      "opeenvolgendZonderLijst": 0,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "vast",
+        "reden": "nooitVertragen"
+      },
+      "kan": null
+    },
+    "waarheen-deorkaan-agenda": {
+      "id": "waarheen-deorkaan-agenda",
+      "naam": "waarheen-deorkaan-agenda",
+      "type": "gemini-recept",
+      "soort": "agenda",
+      "url": "https://waarheen.deorkaan.nl/agenda/",
+      "status": "gezond",
+      "sinds": "2026-12-08T09:25:06.487Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T08:00:50.331Z",
+      "laatsteSucces": "2026-12-21T08:00:50.331Z",
+      "gevonden": 108,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Piet van Eeghen",
+        "url": "https://waarheen.deorkaan.nl/agenda/piet-van-eeghen/",
+        "tijd": "2027-01-08T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "agenda"
+      },
+      "kan": null
+    },
+    "protestantse-gemeente-zaandam-nieuws": {
+      "id": "protestantse-gemeente-zaandam-nieuws",
+      "naam": "Protestantse Gemeente Zaandam",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://protestantse-gemeente-zaandam.nl/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 9,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Het Licht van Bethlehem",
+        "url": "https://protestantse-gemeente-zaandam.nl/het-licht-van-bethlehem/",
+        "tijd": "2026-12-03T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaandamzuid-berichten": {
+      "id": "zaandamzuid-berichten",
+      "naam": "ZaanstadZuid",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://zaandamzuid.info/berichten",
+      "status": "gezond",
+      "sinds": "2026-12-20T12:00:54.734Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 60,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Buurtsaam",
+        "url": "https://zaandamzuid.info/engine?service=classmanager:9329&cmd=open&id=119780&source=velocity:/web/lijst/berichten.vm",
+        "tijd": "2026-12-18T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaans-nl": {
+      "id": "zaans-nl",
+      "naam": "Zaans agenda",
+      "type": "gemini-recept",
+      "soort": "agenda",
+      "url": "https://www.zaans.nl/nl/agenda/agenda-zaanstreek",
+      "status": "gezond",
+      "sinds": "2026-12-11T10:38:21.881Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T08:00:50.331Z",
+      "laatsteSucces": "2026-12-21T08:00:50.331Z",
+      "gevonden": 120,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Wevershuis",
+        "url": "https://www.zaans.nl/nl/agenda/agenda-zaanstreek/744767146/wevershuis",
+        "tijd": "2028-03-19T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "vast",
+        "reden": "agenda"
+      },
+      "kan": null
+    },
+    "zaanstad-gemeente-actueel": {
+      "id": "zaanstad-gemeente-actueel",
+      "naam": "zaanstad-gemeente-actueel",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://www.zaanstad.nl/actueel-feed",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 10,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Hogendijk ter hoogte van nummer 148 dag dicht voor autoverkeer",
+        "url": "https://www.zaanstad.nl/actueel/hogendijk-ter-hoogte-van-nummer-148-dag-dicht",
+        "tijd": "2026-12-17T12:59:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstad-gemeente-pers": {
+      "id": "zaanstad-gemeente-pers",
+      "naam": "zaanstad-gemeente-pers",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.zaanstad.nl/pers/",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 60,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Persbericht: Zaanstad bereidt zich voor op eerste jaarwisseling met vuurwerkverbod",
+        "url": "https://www.zaanstad.nl/pers/persbericht-zaanstad-bereidt-zich-voor-op-eerste-jaarwisseling-met-vuurwerkverbod",
+        "tijd": "2026-12-16T00:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "ggdzw-category": {
+      "id": "ggdzw-category",
+      "naam": "GGD zaanstad",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.ggdzw.nl/category/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 12,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Soa-testen in Amsterdam gaan door",
+        "url": "https://www.ggdzw.nl/2026/12/17/soa-testen-in-amsterdam-gaan-door/",
+        "tijd": "2026-12-16T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanserfgoed-nieuws": {
+      "id": "zaanserfgoed-nieuws",
+      "naam": "zaanserfgoed-nieuws",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://zaanserfgoed.nl/feed/",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 10,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Andere Tijden: 17e -eeuwse scheepsbouw",
+        "url": "https://zaanserfgoed.nl/andere-tijden-17e-eeuwse-scheepsbouw/",
+        "tijd": "2026-11-19T16:02:33.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaansetijd-archief": {
+      "id": "zaansetijd-archief",
+      "naam": "zaansetijd-archief",
+      "type": "wp-rest",
+      "soort": "nieuws",
+      "url": "https://zaansetijd.nl/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+      "status": "gezond",
+      "sinds": "2026-12-21T13:00:59.462Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 20,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Collectie nu ook digitaal toegankelijk",
+        "url": "https://zaansetijd.nl/collectie-nu-ook-digitaal-toegankelijk/",
+        "tijd": "2026-12-16T17:50:16.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaantheater-nl": {
+      "id": "zaantheater-nl",
+      "naam": "zaantheater-nl",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://zaantheater.nl/nl/theater/nieuws/",
+      "status": "stuk",
+      "sinds": "2026-12-17T21:00:52.779Z",
+      "reden": {
+        "categorie": "leeg",
+        "tekst": "De site antwoordde, maar er werd niets gevonden. De opbouw van de pagina is misschien veranderd.",
+        "tijdelijk": false,
+        "aantal": 46,
+        "oorzaak": "De opbouw van de pagina is veranderd, of er is echt niets gepubliceerd.",
+        "actie": "Eerst de bron openen: staat er echt niets nieuws? Zo wel, dan zoekt Bron herstellen dagelijks zelf een oplossing en krijg je een voorstel."
+      },
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-17T11:00:44.677Z",
+      "gevonden": 0,
+      "opeenvolgendLeeg": 46,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Voorstellingen geselecteerd door De Zaanse Regenboog",
+        "url": "https://zaantheater.nl/nl/theater/nieuws-1/het-zaantheater-en-de-zaanse-regenboog/",
+        "tijd": "2026-12-17T11:01:10.868Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
+    },
+    "zaansmedischcentrum-actueel": {
+      "id": "zaansmedischcentrum-actueel",
+      "naam": "ZMC",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.zaansmedischcentrum.nl/actueel/nieuwsberichten/",
+      "status": "gezond",
+      "sinds": "2026-12-13T11:00:55.806Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 310,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Gemiddeld rapportcijfer voor ZMC: 8,4",
+        "url": "https://www.zaansmedischcentrum.nl/actueel/nieuwsberichten/rapportcijfer-doorlopend-patientenonderzoek",
+        "tijd": "2026-12-09T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanschemolen-nieuws": {
+      "id": "zaanschemolen-nieuws",
+      "naam": "zaanschemolen-nieuws",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.zaanschemolen.nl/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-20T03:01:10.605Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 123,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Molens openen ’s avonds hun deuren ter ere van 80 jaar UNESCO",
+        "url": "https://www.zaanschemolen.nl/molens-openen-s-avonds-hun-deuren-ter-ere-van-80-jaar-unesco/",
+        "tijd": "2026-11-11T10:20:53.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "rochdale-over-ons": {
+      "id": "rochdale-over-ons",
+      "naam": "Rochdale",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.rochdale.nl/over-ons/nieuws-publicaties/actueel/",
+      "status": "gezond",
+      "sinds": "2026-12-15T15:00:46.665Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 339,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "100 sociale huurwoningen in Harmoniehof in Diemen: voorlopig ontwerp bekend",
+        "url": "https://www.rochdale.nl/over-ons/nieuws-publicaties/nieuwsmodule/100-sociale-huurwoningen-in-harmoniehof-in-diemen-voorlopig-ontwerp-bekend/",
+        "tijd": "2026-12-07T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaansmuseum-nieuws-pers": {
+      "id": "zaansmuseum-nieuws-pers",
+      "naam": "zaansmuseum-nieuws-pers",
+      "type": "wp-rest",
+      "soort": "nieuws",
+      "url": "https://zaansmuseum.nl/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+      "status": "gezond",
+      "sinds": "2026-12-15T16:00:58.252Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 20,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Tentoonstelling Ruige hommels, bonte bijen en alle stuifmeelvreters",
+        "url": "https://zaansmuseum.nl/persbericht-ruige-hommels-bonte-bijen-en-alle-stuifmeelvreters/",
+        "tijd": "2026-07-14T15:32:14.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zvh-nieuws": {
+      "id": "zvh-nieuws",
+      "naam": "zvh-nieuws",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://zvh.nl/nieuws",
+      "status": "gezond",
+      "sinds": "2026-12-15T16:00:58.252Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 19,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Wonen in Jonker Juffer? Nieuwbouwappartementen voor 55-plussers",
+        "url": "https://zvh.nl/nieuws/wonen-in-jonker-juffer-nieuwbouwappartementen-voor-55plussers",
+        "tijd": "2026-11-24T11:28:47.490Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "hvcgroep-ons-verhaal": {
+      "id": "hvcgroep-ons-verhaal",
+      "naam": "hvcgroep-ons-verhaal",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://www.hvcgroep.nl/ons-verhaal/nieuws",
+      "status": "gezond",
+      "sinds": "2026-12-15T16:00:58.252Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 9,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Geen flesjes meer tellen: bulkmachine in Schagen geopend",
+        "url": "https://www.hvcgroep.nl/ons-verhaal/nieuws/geen-flesjes-meer-tellen-bulkmachine-schagen-geopend",
+        "tijd": "2026-12-17T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "archief-zaanstad-nieuws": {
+      "id": "archief-zaanstad-nieuws",
+      "naam": "archief-zaanstad-nieuws",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://archief.zaanstad.nl/nieuws",
+      "status": "stuk",
+      "sinds": "2026-12-16T10:00:49.890Z",
+      "reden": {
+        "categorie": "geblokkeerd",
+        "tekst": "De site weigert ons (HTTP 401 of 403): we zijn waarschijnlijk geblokkeerd.",
+        "tijdelijk": false,
+        "nu": "Generieke lijst-scraper mislukt: HTTP 403 voor https://archief.zaanstad.nl/nieuws — oorzaak: De server weigert dit verzoek (HTTP 403) zonder verdere aanwijzing, meestal een botregel op de webserver. …",
+        "aantal": 28,
+        "oorzaak": "Botbeveiliging, of de pagina is niet meer openbaar.",
+        "actie": "Open de bron in je browser. Werkt die daar wel, dan weert de site onze scraper. Start \"Bron toevoegen\" opnieuw met vervang: die probeert dan ook de feed, een andere route en (als die is ingesteld) de relay en zegt welke soort blokkade het is. Of vraag de beheerder om toegang."
+      },
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 28,
+      "opeenvolgendFout": 28,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": null
+      },
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
+    },
+    "zaanprimair-actueel": {
+      "id": "zaanprimair-actueel",
+      "naam": "zaanprimair-actueel",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://www.zaanprimair.nl/actueel/",
+      "status": "letop",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": {
+        "categorie": "serverfout",
+        "tekst": "De site meldt een storing aan haar kant (HTTP 5xx).",
+        "tijdelijk": true,
+        "nu": "Generieke lijst-scraper mislukt: HTTP 520 voor https://www.zaanprimair.nl/actueel/ — oorzaak: De site meldt te veel verzoeken (HTTP 520, probeer opnieuw na 60). Dit verdwijnt meestal vanzelf; minder …",
+        "aantal": 2,
+        "oorzaak": "Storing of onderhoud bij de site zelf.",
+        "actie": "Nog niets: wacht de volgende runs af."
+      },
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 46,
+      "opeenvolgendFout": 2,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T12:01:09.808Z"
+      },
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
+    },
+    "pactzaandamoost-nieuws": {
+      "id": "pactzaandamoost-nieuws",
+      "naam": "pactzaandamoost-nieuws",
+      "type": "wp-rest",
+      "soort": "nieuws",
+      "url": "https://www.pactzaandamoost.nl/wp-json/wp/v2/news?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 20,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Vertrek programmadirecteuren Pact Zaandam-Oost",
+        "url": "https://www.pactzaandamoost.nl/nieuws/vertrek-programmadirecteuren-pact-zaandam-oost/",
+        "tijd": "2026-12-03T13:56:26.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "regiozaanstad": {
+      "id": "regiozaanstad",
+      "naam": "regiozaanstad",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://regiozaanstad.nl/",
+      "status": "gezond",
+      "sinds": "2026-12-16T08:00:52.091Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 27,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Cadeaukaarten na hack tot na jaarwisseling niet bruikbaar",
+        "url": "https://regiozaanstad.nl/cadeaukaarten-na-hack-tot-na-jaarwisseling-niet-bruikbaar/",
+        "tijd": "2026-12-21T16:00:26.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 3,
+        "laatsteNieuw": "2026-12-21T16:00:52.313Z",
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaansactueel": {
+      "id": "zaansactueel",
+      "naam": "zaansactueel",
+      "type": "wp-rest",
+      "soort": "nieuws",
+      "url": "https://zaansactueel.nl/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+      "status": "gezond",
+      "sinds": "2026-12-19T02:00:54.870Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 20,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Bestelbus rijdt zich klem onder Anton de Kombrug in Zaandam (video)",
+        "url": "https://zaansactueel.nl/nieuws/bestelbus-rijdt-zich-klem-onder-anton-de-kombrug-in-zaandam/",
+        "tijd": "2026-12-21T16:41:23.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 1,
+        "laatsteNieuw": "2026-12-21T17:01:18.533Z",
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "dekrommenieer": {
+      "id": "dekrommenieer",
+      "naam": "dekrommenieer",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://www.dekrommenieer.nl/feed/rss/",
+      "status": "gezond",
+      "sinds": "2026-12-16T08:00:52.091Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 50,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Winterse kerstklanken in de Nicolaaskerk",
+        "url": "https://www.dekrommenieer.nl/nieuws/algemeen/15447/winterse-kerstklanken-in-de-nicolaaskerk",
+        "tijd": "2026-12-21T12:16:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 8,
+        "laatsteNieuw": "2026-12-21T12:01:09.808Z",
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "d66-zaanstad": {
+      "id": "d66-zaanstad",
+      "naam": "D66",
+      "type": "wp-rest",
+      "soort": "nieuws",
+      "url": "https://d66.nl/zaanstad/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+      "status": "gezond",
+      "sinds": "2026-12-16T20:00:44.971Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 20,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Brief aan alle Zaankanters",
+        "url": "https://d66.nl/zaanstad/nieuws/brief-aan-alle-zaankanters",
+        "tijd": "2026-03-14T07:47:26.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstad-christenunie-nieuws": {
+      "id": "zaanstad-christenunie-nieuws",
+      "naam": "CU Zaanstad",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://zaanstad.christenunie.nl/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-21T18:00:51.622Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 91,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Internationale Dag van de Rechten van het Kind",
+        "url": "https://zaanstad.christenunie.nl/nieuws/2026/11/20/internationale-dag-van-de-rechten-van-het-kind/",
+        "tijd": "2026-11-20T09:44:11.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstreek-sp-nieuws": {
+      "id": "zaanstreek-sp-nieuws",
+      "naam": "SP Zaanstad",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://zaanstreek.sp.nl/nieuws",
+      "status": "stuk",
+      "sinds": "2026-12-18T12:00:50.024Z",
+      "reden": {
+        "categorie": "vaste-blokkade",
+        "tekst": "Cloudflare blokkeert ons met een regel voor bots of datacenter-adressen, al 6 runs achter elkaar sinds 2026-12-20. Dit gaat niet vanzelf over.",
+        "tijdelijk": false,
+        "nu": "Generieke lijst-scraper mislukt: HTTP 403 voor https://zaanstreek.sp.nl/nieuws — oorzaak: Cloudflare weigert dit verzoek (HTTP 403), waarschijnlijk een regel voor bots of datacenter-adressen. Probeer…",
+        "aantal": 20,
+        "blokkade": {
+          "soort": "cloudflare-regel",
+          "leverancier": "Cloudflare",
+          "zekerheid": "waarschijnlijk",
+          "bewijs": "HTTP 403; server: cloudflare; cf-ray: a6d922b47c996911-IAD",
+          "routes": [
+            "direct",
+            "browser-headers",
+            "relay"
+          ],
+          "sinds": "2026-12-20T12:50:05.819Z",
+          "opeenvolgend": 6,
+          "aanhoudend": true
+        },
+        "oorzaak": "Bewuste bot-beveiliging van de site. Dit is geen storing en gaat niet vanzelf over.",
+        "actie": "Dit is een bewuste bot-beveiliging, geen storing: opnieuw proberen of herstellen lost het niet op. Vraag de beheerder van de site om een feed of om toelating, of kies een andere ophaalroute. De bron wordt regelmatig opnieuw geprobeerd (bij blijvende fouten minder vaak) en herstelt vanzelf als de blokkade verdwijnt."
+      },
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 20,
+      "opeenvolgendFout": 20,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": null
+      },
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
+    },
+    "cda-noord-holland": {
+      "id": "cda-noord-holland",
+      "naam": "CDA Zaanstad",
+      "type": "gemini-recept",
+      "soort": "nieuws",
+      "url": "https://www.cda.nl/noord-holland/zaanstad/nieuws/",
+      "status": "gezond",
+      "sinds": "2026-12-18T10:00:51.906Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 18,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "CDA Zaanstad wil slimmer en toegankelijker afvalbeleid",
+        "url": "https://www.cda.nl/noord-holland/zaanstad/nieuws/cda-zaanstad-wil-slimmer-en-toegankelijker-afvalbeleid/",
+        "tijd": "2026-12-10T23:00:00.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "lokaalzaans-berichten": {
+      "id": "lokaalzaans-berichten",
+      "naam": "Lokaal Zaans",
+      "type": "rss",
+      "soort": "nieuws",
+      "url": "https://www.lokaalzaans.nl/feed/",
+      "status": "gezond",
+      "sinds": "2026-12-19T18:16:38.718Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 45,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Beloofd is beloofd: bestuursopdracht alternatief plan Zaanse Schans goedgekeurd!",
+        "url": "https://www.lokaalzaans.nl/beloofd-is-beloofd-bestuursopdracht-alternatief-plan-zaanse-schans-goedgekeurd/",
+        "tijd": "2026-12-04T14:18:20.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    },
+    "zaanstad-progressiefnederland-nieuws": {
+      "id": "zaanstad-progressiefnederland-nieuws",
+      "naam": "PRO Zaanstad",
+      "type": "generieke-lijst",
+      "soort": "nieuws",
+      "url": "https://zaanstad.progressiefnederland.nl/nieuws/",
+      "status": "stuk",
+      "sinds": "2026-12-19T20:00:53.091Z",
+      "reden": {
+        "categorie": "vaste-blokkade",
+        "tekst": "Cloudflare blokkeert ons met een bot-controle (JavaScript-uitdaging), al 6 runs achter elkaar sinds 2026-12-20. Dit gaat niet vanzelf over.",
+        "tijdelijk": false,
+        "nu": "Generieke lijst-scraper mislukt: HTTP 403 voor https://zaanstad.progressiefnederland.nl/nieuws/ — oorzaak: Cloudflare vraagt een bot-controle (JavaScript-uitdaging) voordat de pagina getoond wordt. E…",
+        "aantal": 13,
+        "blokkade": {
+          "soort": "cloudflare-uitdaging",
+          "leverancier": "Cloudflare",
+          "zekerheid": "bevestigd",
+          "bewijs": "HTTP 403; server: cloudflare; cf-mitigated: challenge; cf-ray: a6d922b7a95d89b6-IAD; pagina bevat \"just a moment\"",
+          "routes": [
+            "direct",
+            "browser-headers",
+            "relay"
+          ],
+          "sinds": "2026-12-20T12:50:05.819Z",
+          "opeenvolgend": 6,
+          "aanhoudend": true
+        },
+        "oorzaak": "Bewuste bot-beveiliging van de site. Dit is geen storing en gaat niet vanzelf over.",
+        "actie": "Dit is een bewuste bot-beveiliging, geen storing: opnieuw proberen of herstellen lost het niet op. Vraag de beheerder van de site om een feed of om toelating, of kies een andere ophaalroute. De bron wordt regelmatig opnieuw geprobeerd (bij blijvende fouten minder vaak) en herstelt vanzelf als de blokkade verdwijnt."
+      },
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": null,
+      "gevonden": 0,
+      "opeenvolgendLeeg": 13,
+      "opeenvolgendFout": 13,
+      "laatsteBericht": null,
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": null
+      },
+      "kan": {
+        "herstellen": true,
+        "verwijderen": true
+      }
+    },
+    "vvd-lokaal-netwerk-zaanstad": {
+      "id": "vvd-lokaal-netwerk-zaanstad",
+      "naam": "TEMPLATE lokaal",
+      "type": "wp-rest",
+      "soort": "nieuws",
+      "url": "https://www.vvd.nl/lokaal-netwerk-zaanstad/wp-json/wp/v2/news?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+      "status": "gezond",
+      "sinds": "2026-12-19T18:16:38.718Z",
+      "reden": null,
+      "laatsteScrape": "2026-12-21T19:00:54.506Z",
+      "laatsteSucces": "2026-12-21T19:00:54.506Z",
+      "gevonden": 20,
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0,
+      "laatsteBericht": {
+        "kop": "Verslag Raadsvergadering 17 december 2026",
+        "url": "https://www.vvd.nl/lokaal-netwerk-zaanstad/nieuws/verslag-raadsvergadering-17-december-2026/",
+        "tijd": "2026-12-17T21:36:46.000Z"
+      },
+      "ritme": {
+        "niveau": "actief",
+        "snelheidPerDag": null,
+        "nieuwLaatste2Dagen": 0,
+        "laatsteNieuw": null,
+        "sindsNiveau": "2026-12-21T08:00:50.331Z"
+      },
+      "kan": null
+    }
+  }
+}

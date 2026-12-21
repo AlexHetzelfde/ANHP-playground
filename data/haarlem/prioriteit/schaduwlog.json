@@ -1,0 +1,1287 @@
+{
+  "gegenereerdOp": "2026-12-21T19:00:54.684Z",
+  "modus": "schaduw",
+  "stempel": "v4-22806000",
+  "tau": 0.5,
+  "stats": {
+    "modus": "schaduw",
+    "ai": true,
+    "routesModus": "aan",
+    "formule": "v4-22806000",
+    "routes": "r1-d87012d6",
+    "tekst": {
+      "werklijst": 0,
+      "lokaal": 0,
+      "opgehaald": 0,
+      "mislukt": 0,
+      "uitgesteld": 0
+    },
+    "bewijsNieuw": 0,
+    "vergeten": 0,
+    "tekstenOpgeruimd": 0,
+    "tekstDekkingPct": 100,
+    "stukken": 57,
+    "bewijsStukken": 0,
+    "kandidaten": 2,
+    "metAnker": 1,
+    "zonderAnker": 1,
+    "afgelast": 0,
+    "dubbel": 0,
+    "tau": 0.5,
+    "besluit": {
+      "boven": 0,
+      "wacht": 0,
+      "onderdrukt": 0,
+      "veto": 0,
+      "nieuwRood": 0,
+      "noodrem": false
+    },
+    "rood": 0,
+    "verhalen": {
+      "stukken": 47,
+      "verhalen": 47,
+      "metMeerStukken": 0,
+      "bijgesneden": 0,
+      "teGroot": 0,
+      "aiGevraagd": 0,
+      "aiBanden": 0,
+      "metRoute": 0,
+      "nieuwRood": 0,
+      "zonderDoel": 0,
+      "routeRood": 0
+    }
+  },
+  "top": [
+    {
+      "key": "n:https://haarlem.nl/noodfonds-energie-open-op-4-januari-2027",
+      "soort": "nieuws",
+      "kop": "Noodfonds Energie open op 4 januari 2027",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "nodfond",
+        "energi",
+        "nodfondsenergi",
+        "check"
+      ],
+      "bewijs": []
+    }
+  ],
+  "formule": {
+    "geheugenDagen": 30,
+    "tekstBewaarDagen": 14,
+    "halfwaardeDagen": 7,
+    "roodBewaarDagen": 30,
+    "nieuwsVersUren": 48,
+    "agendaVooruitDagen": 14,
+    "nieuwsTopicUren": 168,
+    "queryMax": 12,
+    "queryTekstTermen": 8,
+    "ankerRelatief": 0.6,
+    "ankerDfRelatief": 0.06,
+    "ankerDfMin": 4,
+    "ankerMinGewicht": 1,
+    "dekkingMin": 0.3,
+    "minCentraliteit": 0.25,
+    "templateMinDocs": 15,
+    "templateAandeel": 0.3,
+    "templateMinTreffers": 8,
+    "ankerMinLetters": 4,
+    "reeksJaccard": 0.4,
+    "soortAandeel": 0.025,
+    "soortMin": 3,
+    "termenPerDoc": 100,
+    "kVolume": 4,
+    "kDuur": 3,
+    "kDiepte": 1000,
+    "kBreedte": 1.5,
+    "kPiek": 3,
+    "weegBreedte": 0.3,
+    "weegImpact": 0.3,
+    "weegImpactPiek": 0.6,
+    "impactDrempelPiek": 0.3,
+    "pieksVensterDagen": 2,
+    "tauMin": 0.5,
+    "tauMax": 0.8,
+    "tauMadFactor": 3,
+    "tauMinItems": 12,
+    "bevestigRuns": 2,
+    "hysterese": 0.05,
+    "noodremMax": 10,
+    "aiVerzoekenMax": 2,
+    "aiPerVerzoek": 6
+  },
+  "dagen": {
+    "2026-12-08": {
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-08-40d6eb": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0.3,
+        "route": "aanhoudend",
+        "K": 0.79,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-08-c0ec33": {
+        "kop": "Stroomstoring in Zuidoostbeemster",
+        "S": 0.3,
+        "route": "aanhoudend",
+        "K": 0.79,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
+        "kop": "Technische vragen 2e bestuursrapportage 2026",
+        "S": 0.3,
+        "route": "aanhoudend",
+        "K": 0.86,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-08-a42bdf": {
+        "kop": "Stroomstoring in Beets",
+        "S": 0.29,
+        "route": "aanhoudend",
+        "K": 0.79,
+        "n": 3,
+        "bronnen": 1
+      },
+      "a:bdbf0273df": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-08-c592b9": {
+        "kop": "Stroomstoring in Amsterdam en Wormerveer",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.76,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4a650af269": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ecaa1399ea": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:7f6f06db81": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen": {
+        "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://odnzkg.nl/nieuws/van-rioolslib-naar-stadionwarmte-achter-de-vergunning-van-een-duurzame-innovatie/": {
+        "kop": "Van rioolslib naar stadionwarmte: achter de vergunning van een duurzame innovatie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.1,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-08-6d4237": {
+        "kop": "Stroomstoring in Zuidoostbeemster",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-03fabf": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-62a511": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/burgemeester-sluit-woning-na-vondst-drugs": {
+        "kop": "Burgemeester sluit woning na vondst drugs",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven": {
+        "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
+        "S": 0,
+        "route": "geen",
+        "K": 0.26,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Kabinet_wil_samen_met_provincie_overvolle_stroomnet_aanpakken": {
+        "kop": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa": {
+        "kop": "Metrostoring 2 oktober 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.68,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vergunningsaanvraag_voorbereidende_werkzaamheden_Brug_Krommenie": {
+        "kop": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord": {
+        "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Toekomstbeeld_Economie_richting_voor_een_sterk_en_weerbaar_Noord_Holland": {
+        "kop": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Nachtbus_N50_blijft_rijden": {
+        "kop": "Nachtbus N50 blijft rijden",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-09": {
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
+        "kop": "Technische vragen 2e bestuursrapportage 2026",
+        "S": 0.28,
+        "route": "aanhoudend",
+        "K": 0.84,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:bdbf0273df": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4a650af269": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ecaa1399ea": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:7f6f06db81": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/help-een-kind-aan-een-fiets": {
+        "kop": "Help een kind aan een fiets",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-08-6d4237": {
+        "kop": "Stroomstoring in Zuidoostbeemster",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-03fabf": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-62a511": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-08-c592b9": {
+        "kop": "Stroomstoring in Amsterdam en Wormerveer",
+        "S": 0,
+        "route": "geen",
+        "K": 0.61,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-08-40d6eb": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen": {
+        "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://odnzkg.nl/nieuws/van-rioolslib-naar-stadionwarmte-achter-de-vergunning-van-een-duurzame-innovatie/": {
+        "kop": "Van rioolslib naar stadionwarmte: achter de vergunning van een duurzame innovatie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.1,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/burgemeester-sluit-woning-na-vondst-drugs": {
+        "kop": "Burgemeester sluit woning na vondst drugs",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven": {
+        "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
+        "S": 0,
+        "route": "geen",
+        "K": 0.26,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Kabinet_wil_samen_met_provincie_overvolle_stroomnet_aanpakken": {
+        "kop": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa": {
+        "kop": "Metrostoring 2 oktober 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.68,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vergunningsaanvraag_voorbereidende_werkzaamheden_Brug_Krommenie": {
+        "kop": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord": {
+        "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Toekomstbeeld_Economie_richting_voor_een_sterk_en_weerbaar_Noord_Holland": {
+        "kop": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Nachtbus_N50_blijft_rijden": {
+        "kop": "Nachtbus N50 blijft rijden",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_verleent_ontheffing_voor_datacenter_in_Aalsmeer": {
+        "kop": "Provincie verleent ontheffing voor datacenter in Aalsmeer",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-10": {
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
+        "kop": "Technische vragen 2e bestuursrapportage 2026",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0.83,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:bdbf0273df": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:f381bea7ec": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4a650af269": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ecaa1399ea": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:7f6f06db81": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/help-een-kind-aan-een-fiets": {
+        "kop": "Help een kind aan een fiets",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-08-6d4237": {
+        "kop": "Stroomstoring in Zuidoostbeemster",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-03fabf": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-62a511": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-12-08-c592b9": {
+        "kop": "Stroomstoring in Amsterdam en Wormerveer",
+        "S": 0,
+        "route": "geen",
+        "K": 0.61,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-08-40d6eb": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen": {
+        "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://odnzkg.nl/nieuws/van-rioolslib-naar-stadionwarmte-achter-de-vergunning-van-een-duurzame-innovatie/": {
+        "kop": "Van rioolslib naar stadionwarmte: achter de vergunning van een duurzame innovatie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.1,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/burgemeester-sluit-woning-na-vondst-drugs": {
+        "kop": "Burgemeester sluit woning na vondst drugs",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven": {
+        "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
+        "S": 0,
+        "route": "geen",
+        "K": 0.26,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Kabinet_wil_samen_met_provincie_overvolle_stroomnet_aanpakken": {
+        "kop": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa": {
+        "kop": "Metrostoring 2 oktober 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.68,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vergunningsaanvraag_voorbereidende_werkzaamheden_Brug_Krommenie": {
+        "kop": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord": {
+        "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
+        "S": 0,
+        "route": "geen",
+        "K": 0.34,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Toekomstbeeld_Economie_richting_voor_een_sterk_en_weerbaar_Noord_Holland": {
+        "kop": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-11": {
+      "a:f381bea7ec": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.16,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:7f6f06db81": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/landelijk-vuurwerkverbod-van-kracht": {
+        "kop": "Landelijk vuurwerkverbod van kracht",
+        "S": 0,
+        "route": "geen",
+        "K": 0.49,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-12": {
+      "a:f381bea7ec": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:7f6f06db81": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/landelijk-vuurwerkverbod-van-kracht": {
+        "kop": "Landelijk vuurwerkverbod van kracht",
+        "S": 0,
+        "route": "geen",
+        "K": 0.49,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-13": {
+      "a:f381bea7ec": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:7f6f06db81": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-14": {
+      "a:f381bea7ec": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/wat-u-moet-weten-over-de-feestdagen-en-de-jaarwisseling": {
+        "kop": "Wat u moet weten over de feestdagen en de jaarwisseling",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/cultuurstimuleringsfonds-ondersteunt-24-projecten": {
+        "kop": "Cultuurstimuleringsfonds ondersteunt 24 projecten",
+        "S": 0,
+        "route": "geen",
+        "K": 0.25,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-15": {
+      "a:f381bea7ec": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:1a53b4f3c6": {
+        "kop": "Wonderkarton &#8211; Kinderen",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/cultuurstimuleringsfonds-ondersteunt-24-projecten": {
+        "kop": "Cultuurstimuleringsfonds ondersteunt 24 projecten",
+        "S": 0,
+        "route": "geen",
+        "K": 0.25,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/wat-u-moet-weten-over-de-feestdagen-en-de-jaarwisseling": {
+        "kop": "Wat u moet weten over de feestdagen en de jaarwisseling",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:2ebe46e485": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/turnhuis-haarlem-feestelijk-geopend": {
+        "kop": "Turnhuis Haarlem feestelijk geopend",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-16": {
+      "a:2ebe46e485": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:0e7bcdca8d": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d20450858b": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a3e79058c7": {
+        "kop": "Maak nu je eigen kerstkriebels!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/turnhuis-haarlem-feestelijk-geopend": {
+        "kop": "Turnhuis Haarlem feestelijk geopend",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/cultuurstimuleringsfonds-ondersteunt-24-projecten": {
+        "kop": "Cultuurstimuleringsfonds ondersteunt 24 projecten",
+        "S": 0,
+        "route": "geen",
+        "K": 0.25,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/wat-u-moet-weten-over-de-feestdagen-en-de-jaarwisseling": {
+        "kop": "Wat u moet weten over de feestdagen en de jaarwisseling",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://devolharding.org/programma/theatergroep/": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://devolharding.org/programma/wonder-karton-met-nieke-koek/": {
+        "kop": "Wonderkarton &#8211; Volwassenen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/bewoners-haarlem-noord-kiezen-12-plannen-voor-hun-wijk": {
+        "kop": "Bewoners Haarlem Noord kiezen 12 plannen voor hun wijk",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-17": {
+      "n:https://devolharding.org/programma/theatergroep/": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/bewoners-haarlem-noord-kiezen-12-plannen-voor-hun-wijk": {
+        "kop": "Bewoners Haarlem Noord kiezen 12 plannen voor hun wijk",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/turnhuis-haarlem-feestelijk-geopend": {
+        "kop": "Turnhuis Haarlem feestelijk geopend",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/college-wil-opvangplek-wilhelminastraat-kopen": {
+        "kop": "College wil opvangplek Wilhelminastraat kopen",
+        "S": 0,
+        "route": "geen",
+        "K": 0.38,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/op-stap-met-de-haarlempas": {
+        "kop": "Op stap met de HaarlemPas",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/prins-bernhardlaan-weer-open": {
+        "kop": "Prins Bernhardlaan weer open",
+        "S": 0,
+        "route": "geen",
+        "K": 0.19,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-18": {
+      "n:https://haarlem.nl/college-wil-opvangplek-wilhelminastraat-kopen": {
+        "kop": "College wil opvangplek Wilhelminastraat kopen",
+        "S": 0,
+        "route": "geen",
+        "K": 0.38,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/op-stap-met-de-haarlempas": {
+        "kop": "Op stap met de HaarlemPas",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://devolharding.org/programma/theatergroep/": {
+        "kop": "Theatergroep &#8216;De Volharding&#8217;",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/prins-bernhardlaan-weer-open": {
+        "kop": "Prins Bernhardlaan weer open",
+        "S": 0,
+        "route": "geen",
+        "K": 0.19,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/bewoners-haarlem-noord-kiezen-12-plannen-voor-hun-wijk": {
+        "kop": "Bewoners Haarlem Noord kiezen 12 plannen voor hun wijk",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/burgemeester-sluit-woning-vanwege-drugshandel": {
+        "kop": "Burgemeester sluit woning vanwege drugshandel",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/haarlem-biedt-vanaf-2027-weer-starterslening-aan": {
+        "kop": "Haarlem biedt vanaf 2027 weer Starterslening aan",
+        "S": 0,
+        "route": "geen",
+        "K": 0.38,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-19": {
+      "n:https://haarlem.nl/burgemeester-sluit-woning-vanwege-drugshandel": {
+        "kop": "Burgemeester sluit woning vanwege drugshandel",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/haarlem-biedt-vanaf-2027-weer-starterslening-aan": {
+        "kop": "Haarlem biedt vanaf 2027 weer Starterslening aan",
+        "S": 0,
+        "route": "geen",
+        "K": 0.38,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/college-wil-opvangplek-wilhelminastraat-kopen": {
+        "kop": "College wil opvangplek Wilhelminastraat kopen",
+        "S": 0,
+        "route": "geen",
+        "K": 0.38,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/op-stap-met-de-haarlempas": {
+        "kop": "Op stap met de HaarlemPas",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/prins-bernhardlaan-weer-open": {
+        "kop": "Prins Bernhardlaan weer open",
+        "S": 0,
+        "route": "geen",
+        "K": 0.19,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-20": {
+      "n:https://haarlem.nl/burgemeester-sluit-woning-vanwege-drugshandel": {
+        "kop": "Burgemeester sluit woning vanwege drugshandel",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://haarlem.nl/haarlem-biedt-vanaf-2027-weer-starterslening-aan": {
+        "kop": "Haarlem biedt vanaf 2027 weer Starterslening aan",
+        "S": 0,
+        "route": "geen",
+        "K": 0.38,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-21": {
+      "n:https://haarlem.nl/noodfonds-energie-open-op-4-januari-2027": {
+        "kop": "Noodfonds Energie open op 4 januari 2027",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      }
+    }
+  }
+}

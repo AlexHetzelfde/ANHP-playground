@@ -1,0 +1,28 @@
+{
+  "versie": 1,
+  "vergaderingen": {
+    "00b47192-c923-41a5-9d23-82b5e62be223": {
+      "id": "00b47192-c923-41a5-9d23-82b5e62be223",
+      "kop": "Raadsvergadering",
+      "start": "2026-12-17T17:00:00.000Z",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/00b47192-c923-41a5-9d23-82b5e62be223",
+      "status": "mislukt",
+      "gezien": "2026-12-08T09:25:06.487Z",
+      "laatsteCheck": "2026-12-18T03:00:54.422Z",
+      "pogingenPdf": 4,
+      "fout": "HTTP 403 voor https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/00b47192-c923-41a5-9d23-82b5e62be223"
+    },
+    "76120168-27be-4e71-a3ff-d08f7ca8ceda": {
+      "id": "76120168-27be-4e71-a3ff-d08f7ca8ceda",
+      "kop": "Raadsvergadering",
+      "start": "2026-12-17T17:00:00.000Z",
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/76120168-27be-4e71-a3ff-d08f7ca8ceda",
+      "status": "wacht",
+      "gezien": "2026-12-11T09:41:04.037Z",
+      "laatsteCheck": "2026-12-21T19:00:54.506Z",
+      "pogingenPdf": 0
+    }
+  },
+  "bijgewerkt": "2026-12-21T19:00:54.506Z",
+  "modus": "schaduw"
+}

@@ -1,0 +1,120 @@
+name: Bron verwijderen
+
+# Haalt een of meer bronnen (nieuws of agenda) echt uit de repo. Er zijn twee manieren om dit te starten:
+#
+#  1. Het invulformulier "Bron verwijderen" (.github/ISSUE_TEMPLATE/bron-verwijderen.yml), ook bereikbaar
+#     vanuit de popup op de website. Kies de bronnen in de lijst. Alleen de eigenaar of een medewerker van
+#     de repo kan dit starten.
+#  2. Handmatig vanuit de Actions-tab, met de bron-id's.
+#
+# Een verwijdering gaat direct door: de wijziging wordt op main gecommit, zoals bij "Bron toevoegen". Het
+# vinkje in het formulier is de bevestiging. Een vergissing is terug te draaien met een git revert van de
+# commit "Bron verwijderd ...", of door de bron opnieuw toe te voegen. Is alles gelukt, dan sluit het issue vanzelf.
+#
+# Wat er verdwijnt en wat niet, staat in kern/gereedschap/verwijder-bron.js: de bron, zijn regel in
+# zijn bestand gemeenten/<map>/bronnen/<id>.json (met scraper, instellingen en koppeling) en zijn plek in het
+# menu gemeenten.json. De oude berichten in data/ blijven staan. Bronnen met een eigen scraper, uit de lijst
+# signalering of bewijs, met een rol of die de code bij naam noemt, worden geweigerd.
+#
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      bron_ids:
+        description: "Bron-id's die weg moeten, gescheiden door komma's, spaties of regels (de ids zijn de bestandsnamen in gemeenten/*/bronnen/)"
+        required: true
+        type: string
+
+permissions:
+  contents: write # de verwijdering terug committen
+  issues: write # de uitkomst als reactie onder het issue zetten en het issue sluiten
+
+concurrency:
+  group: bron-verwijderen
+  cancel-in-progress: false
+
+jobs:
+  verwijder-bron:
+    runs-on: ubuntu-latest
+    # Een issue telt alleen mee als het met het formulier is gemaakt (de titel begint met "Bron verwijderen")
+    # en van de eigenaar of een medewerker komt. In een openbare repo kan iedereen een issue openen.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (startsWith(github.event.issue.title, 'Bron verwijderen') &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association))
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Node.js instellen
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Dependencies installeren
+        working-directory: kern
+        run: npm install
+
+      # De invoer gaat via omgevingsvariabelen en niet rechtstreeks in het commando, zodat een vreemd
+      # teken in een id of issue-tekst nooit als shell-commando kan worden uitgevoerd.
+      - name: Bronnen weghalen
+        id: verwijderen
+        working-directory: kern
+        env:
+          RESULTAAT_BESTAND: ${{ runner.temp }}/resultaat.md
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          VERWIJDER_BRONNEN: ${{ inputs.bron_ids }}
+        run: node gereedschap/verwijder-bron.js
+
+      # Pushen met rebase en nieuwe pogingen, want de NH-ANP-run kan tussentijds hebben gepusht.
+      - name: Verwijdering committen
+        id: opslaan
+        env:
+          BRONNEN: ${{ steps.verwijderen.outputs.bronnen }}
+          ISSUE_NUMMER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "nieuwsaggregator-bot"
+          git config user.email "actions@users.noreply.github.com"
+          # Het formulier meteen opnieuw maken, zodat de keuzelijst de bron niet meer toont. Een push met het
+          # standaardtoken start de workflow "Formulier bijwerken" niet (GitHub doet dat bewust niet).
+          # Mislukt dit, dan wordt de verwijdering toch opgeslagen en zet de volgende handmatige push het recht.
+          node kern/gereedschap/bron-formulier.js --schrijf || echo "::warning::Formulier bijwerken mislukte; start de workflow Formulier bijwerken handmatig."
+          git add gemeenten gemeenten.json .github/ISSUE_TEMPLATE
+          if [ -n "$ISSUE_NUMMER" ]; then bericht="Bron verwijderd via formulier (issue #$ISSUE_NUMMER): $BRONNEN"; else bericht="Bron verwijderd via workflow: $BRONNEN"; fi
+          git diff --quiet --cached || git commit -m "$bericht"
+          gelukt=0
+          for poging in 1 2 3 4; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push; then gelukt=1; break; fi
+            echo "Push mislukte (poging $poging van 4), opnieuw proberen..."
+            sleep $((poging * 5))
+          done
+          if [ "$gelukt" != "1" ]; then
+            echo "::error::Pushen mislukte na 4 pogingen"
+            exit 1
+          fi
+
+      # De uitkomst per bron onder het issue, ook als een eerdere stap faalde. Het issue wordt alleen
+      # gesloten als elke bron verwijderd is en het opslaan geslaagd is.
+      - name: Uitkomst onder het issue zetten
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE_NUMMER: ${{ github.event.issue.number }}
+          VERWIJDEREN: ${{ steps.verwijderen.outcome }}
+          OPSLAAN: ${{ steps.opslaan.outcome }}
+          ALLES_GELUKT: ${{ steps.verwijderen.outputs.alles_gelukt }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          bestand="$RUNNER_TEMP/resultaat.md"
+          if [ ! -s "$bestand" ]; then
+            printf '### ✗ Er is geen uitkomst gemaakt\n\nDe run is eerder gestopt. Zie de run: %s\n' "$RUN_URL" > "$bestand"
+          fi
+          if [ "$VERWIJDEREN" = "success" ] && [ "$OPSLAAN" != "success" ]; then
+            printf '\n\n**Let op:** de bronnen zijn gevonden, maar opslaan in de repo is niet gelukt. Er is dus niets veranderd. Zie de run: %s\n' "$RUN_URL" >> "$bestand"
+          fi
+          gh issue comment "$ISSUE_NUMMER" --body-file "$bestand"
+          if [ "$ALLES_GELUKT" = "true" ] && [ "$OPSLAAN" = "success" ]; then
+            gh issue close "$ISSUE_NUMMER" --reason completed
+          fi

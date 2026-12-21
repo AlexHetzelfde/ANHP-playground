@@ -1,0 +1,24 @@
+{
+  "id": "d66-zaanstad",
+  "lijst": "nieuws",
+  "volgorde": 470,
+  "dekking": "zaanstad",
+  "profiel": {
+    "rubriek": "GEM",
+    "herkomst": "officieel",
+    "prio": 3,
+    "herschrijf": true
+  },
+  "scraper": {
+    "naam": "D66",
+    "categorie": "lokaal",
+    "type": "wp-rest",
+    "url": "https://d66.nl/zaanstad/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date_gmt,date,link,title,excerpt",
+    "detailSelector": "main.main-content",
+    "_opmerking": "Toegevoegd via \"Bron toevoegen\" op 2026-12-19; platform WordPress; gekozen uit 5 werkende methodes door Gemini: K1 (wp-rest) heeft de hoogste score, levert volledige tekst bij alle berichten en haalt meer recente berichten op dan de RSS-feed, via een stabiele WordPress API..",
+    "eersteRun": {
+      "issue": 57,
+      "sinds": "2026-12-19"
+    }
+  }
+}
