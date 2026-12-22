@@ -17,6 +17,8 @@
 
 "use strict";
 
+const { kalenderdagAmsterdam } = require("../basis/hulpmiddelen");
+
 const VEILIGHEIDSMARGE = 0.75; // Gemini mag alleen kiezen uit kandidaten met minstens dit deel van de hoogste score
 const MAX_VOORBEELDEN = 3;
 
@@ -127,7 +129,7 @@ function beschrijfKandidaat(k) {
   const voorbeelden = (o.geldig || [])
     .slice(0, MAX_VOORBEELDEN)
     .map((b) => {
-      const datum = b.gepubliceerdOp ? String(b.gepubliceerdOp).slice(0, 10) : "geen datum";
+      const datum = b.gepubliceerdOp ? kalenderdagAmsterdam(b.gepubliceerdOp) || "geen datum";
       let pad = "";
       try {
         pad = new URL(b.url).pathname;
