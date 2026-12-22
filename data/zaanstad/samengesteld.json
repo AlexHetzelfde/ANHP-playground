@@ -707,6 +707,70 @@
       "aangemaaktOp": "2026-12-20T08:01:00.336Z",
       "bijgewerktOp": "2026-12-20T08:01:00.336Z",
       "model": "gemini-3.8-flash"
+    },
+    "s-d08c2ad94a": {
+      "id": "s-d08c2ad94a",
+      "versie": 1,
+      "kop": "Extern advies over teruggekeerde hobbel bij Zaanbrug in Wormerveer",
+      "alineas": [
+        "Het college van Zaanstad vraagt een extern bureau om advies over een definitieve oplossing voor een opnieuw verschenen hobbel op de oprit naar de Zaanbrug in Wormerveer. De gemeente monitort de situatie maandelijks en heeft Wormerland over deze aanpak geïnformeerd.",
+        "De verzakking ontstond eerder door het inklinken van de bodem na de vervanging van de brug, maar keerde na wegwerkzaamheden onverwacht terug. Zolang de oorzaak van het probleem niet vaststaat, kan er nog geen blijvende oplossing worden gekozen. Aannemer Reimert Bouw en Infrastructuur meldde na eerder herstel al dat de verzakking groter was dan berekend, al was het inklinken toen volgens het bedrijf grotendeels voorbij."
+      ],
+      "tekst": "Het college van Zaanstad vraagt een extern bureau om advies over een definitieve oplossing voor een opnieuw verschenen hobbel op de oprit naar de Zaanbrug in Wormerveer. De gemeente monitort de situatie maandelijks en heeft Wormerland over deze aanpak geïnformeerd.\n\nDe verzakking ontstond eerder door het inklinken van de bodem na de vervanging van de brug, maar keerde na wegwerkzaamheden onverwacht terug. Zolang de oorzaak van het probleem niet vaststaat, kan er nog geen blijvende oplossing worden gekozen. Aannemer Reimert Bouw en Infrastructuur meldde na eerder herstel al dat de verzakking groter was dan berekend, al was het inklinken toen volgens het bedrijf grotendeels voorbij.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/actueel/oorzaak-teruggekeerde-hobbel-bij-zaanbrug-nog-in-onderzoek",
+          "titel": "Oorzaak teruggekeerde hobbel bij Zaanbrug nog in onderzoek",
+          "datum": "2026-12-21T16:30:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/oorzaak-nieuwe-hobbel-zaanbrug-nog-onderzocht/",
+          "titel": "Oorzaak nieuwe hobbel bij Zaanbrug nog onderzocht",
+          "datum": "2026-12-22T12:00:27.000Z"
+        }
+      ],
+      "eerste": "2026-12-21T16:30:00.000Z",
+      "laatste": "2026-12-22T12:00:27.000Z",
+      "aangemaaktOp": "2026-12-22T12:02:50.563Z",
+      "bijgewerktOp": "2026-12-22T12:02:50.563Z",
+      "model": "gemini-3.8-flash"
+    },
+    "s-28a4e685ad": {
+      "id": "s-28a4e685ad",
+      "versie": 1,
+      "kop": "Monitor MRA: werkgelegenheid groeit maar ruimte op bedrijventerreinen raakt op",
+      "alineas": [
+        "Op bedrijventerreinen in de Metropoolregio Amsterdam ontbreekt voldoende ruimte voor bedrijven om zich te vestigen, uit te breiden of te verplaatsen, blijkt uit de nieuwe Monitor Werklocaties MRA 2025 - 2026. In 2025 kwamen er op de terreinen circa 1.500 banen bij, terwijl de gemiddelde leegstand met 3,1 procent laag is. Het gebrek aan grond bemoeilijkt ook de verduurzaming en herstructurering van werklocaties.",
+        "In het Noordzeekanaalgebied is nog ongeveer 300 hectare grond uitgeefbaar, vooral aan de westkant van het Amsterdamse havengebied. In Zaanstad steeg het uitgegeven areaal in 2025 met circa dertien procent, vooral door uitgiften op bedrijventerrein HoogTij. De werkgelegenheid in Zaanstad groeide sinds 2016 met circa zestien procent naar ruwweg 12.100 banen."
+      ],
+      "tekst": "Op bedrijventerreinen in de Metropoolregio Amsterdam ontbreekt voldoende ruimte voor bedrijven om zich te vestigen, uit te breiden of te verplaatsen, blijkt uit de nieuwe Monitor Werklocaties MRA 2025 - 2026. In 2025 kwamen er op de terreinen circa 1.500 banen bij, terwijl de gemiddelde leegstand met 3,1 procent laag is. Het gebrek aan grond bemoeilijkt ook de verduurzaming en herstructurering van werklocaties.\n\nIn het Noordzeekanaalgebied is nog ongeveer 300 hectare grond uitgeefbaar, vooral aan de westkant van het Amsterdamse havengebied. In Zaanstad steeg het uitgegeven areaal in 2025 met circa dertien procent, vooral door uitgiften op bedrijventerrein HoogTij. De werkgelegenheid in Zaanstad groeide sinds 2016 met circa zestien procent naar ruwweg 12.100 banen.",
+      "rubriek": "BED",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/werkgelegenheid-groeit-maar-ruimte-voor-werken-slibt-dicht",
+          "titel": "Werkgelegenheid groeit, maar ruimte voor werken slibt dicht",
+          "datum": "2026-12-22T11:00:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/werkgelegenheid-groeit-ruimte-bedrijven-krimpt/",
+          "titel": "Werkgelegenheid groeit, maar ruimte voor bedrijven krimpt",
+          "datum": "2026-12-22T11:31:15.000Z"
+        }
+      ],
+      "eerste": "2026-12-22T11:00:00.000Z",
+      "laatste": "2026-12-22T11:31:15.000Z",
+      "aangemaaktOp": "2026-12-22T12:02:50.563Z",
+      "bijgewerktOp": "2026-12-22T12:02:50.563Z",
+      "model": "gemini-3.8-flash"
     }
   },
   "afgewezen": {
@@ -763,6 +827,6 @@
       ]
     }
   },
-  "bijgewerkt": "2026-12-21T11:01:10.380Z",
-  "modus": "aan"
+  "bijgewerkt": "2026-12-22T12:02:50.563Z",
+  "modus": "schaduw"
 }

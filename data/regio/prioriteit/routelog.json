@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-21T19:00:51.990Z",
-  "modus": "aan",
-  "stempel": "r1-f5d2c26a",
+  "gegenereerdOp": "2026-12-22T12:02:36.924Z",
+  "modus": "schaduw",
+  "stempel": "r1-4edd5e7c",
   "stats": {
-    "stukken": 121,
-    "verhalen": 111,
+    "stukken": 127,
+    "verhalen": 117,
     "metMeerStukken": 3,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 0,
+    "aiGevraagd": 6,
     "aiBanden": 0,
     "metRoute": 0,
     "nieuwRood": 0,
@@ -18,7 +18,9 @@
   "verhalen": [],
   "aiVeto": {},
   "routes": {
-    "mediaBronnen": [],
+    "mediaBronnen": [
+      "hhnk-ibabs"
+    ],
     "hulpdienstBronnen": [
       "veiligheidsregio-nieuws",
       "stroomstoringkaart"
@@ -69,59 +71,7 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-08": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-09": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-10": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-11": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-12": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-13": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-14": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-15": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-16": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-17": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-18": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-19": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-20": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
-    "2026-12-21": {
+    "2026-12-22": {
       "nieuwRood": [],
       "zonderDoel": []
     }

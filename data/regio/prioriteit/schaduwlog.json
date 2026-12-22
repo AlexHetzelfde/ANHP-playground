@@ -1,29 +1,30 @@
 {
-  "gegenereerdOp": "2026-12-21T19:00:51.990Z",
+  "gegenereerdOp": "2026-12-22T12:02:36.924Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
   "stats": {
     "modus": "schaduw",
     "ai": true,
-    "routesModus": "aan",
+    "routesModus": "schaduw",
     "formule": "v4-22806000",
-    "routes": "r1-f5d2c26a",
+    "routeRoodGewist": 0,
+    "routes": "r1-4edd5e7c",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 6,
+      "lokaal": 4,
       "opgehaald": 0,
-      "mislukt": 0,
+      "mislukt": 2,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
     "vergeten": 0,
-    "tekstenOpgeruimd": 0,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 122,
+    "stukken": 128,
     "bewijsStukken": 0,
-    "kandidaten": 8,
-    "metAnker": 8,
+    "kandidaten": 14,
+    "metAnker": 14,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +39,12 @@
     },
     "rood": 0,
     "verhalen": {
-      "stukken": 121,
-      "verhalen": 111,
+      "stukken": 127,
+      "verhalen": 117,
       "metMeerStukken": 3,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 0,
+      "aiGevraagd": 6,
       "aiBanden": 0,
       "metRoute": 0,
       "nieuwRood": 0,
@@ -56,12 +57,12 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_fietspad_langs_Vreelandseweg_in_Kortenhoef",
       "soort": "nieuws",
       "kop": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
-      "S": 0.27,
-      "Sa": 0.27,
+      "S": 0.26,
+      "Sa": 0.26,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.65,
-      "Kp": 0.44,
+      "K": 0.64,
+      "Kp": 0.43,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -86,12 +87,12 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_aan_fietstunnel_in_Heerhugowaard",
       "soort": "nieuws",
       "kop": "Provincie zoekt vrouwen voor locatiebezoek aan fietstunnel in Heerhugowaard",
-      "S": 0.27,
-      "Sa": 0.27,
+      "S": 0.26,
+      "Sa": 0.26,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.65,
-      "Kp": 0.44,
+      "K": 0.64,
+      "Kp": 0.43,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -116,12 +117,12 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_bushalte_Vurige_Staart_in_Purmerend",
       "soort": "nieuws",
       "kop": "Provincie zoekt vrouwen voor locatiebezoek bij bushalte Vurige Staart in Purmerend",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.65,
-      "Kp": 0.45,
+      "Kp": 0.44,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -146,8 +147,8 @@
       "key": "n:https://www.landschapnoordholland.nl/nieuws/programma-natuurherstel-en-stikstofvermindering",
       "soort": "nieuws",
       "kop": "Programma Natuurherstel en stikstofvermindering",
-      "S": 0.18,
-      "Sa": 0.18,
+      "S": 0.17,
+      "Sa": 0.17,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -171,6 +172,119 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-22-c928f6",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Zaandam",
+      "S": 0.07,
+      "Sa": 0.07,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.62,
+      "Kp": 0.48,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "burcht",
+        "zuiddijk"
+      ],
+      "bewijs": [
+        {
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-15T10:45:00.000Z",
+          "c": 0.73,
+          "plek": "intro",
+          "titel": "Stroomstoring in Zuidoostbeemster"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.hhnk.nl/uitvoeringsprogramma-uitvoering-en-handhaving-2027-vastgesteld",
+      "soort": "nieuws",
+      "kop": "Uitvoeringsprogramma Uitvoering en Handhaving 2027 vastgesteld",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.3,
+      "Kp": 0.15,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "handhaving",
+        "uitvoering",
+        "uitvoeringsprogramma",
+        "toezicht"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://vng.nl/nieuws/3e-tussentijdse-wijziging-cao-gemeenten-en-cao-sgo-2025-2027",
+      "soort": "nieuws",
+      "kop": "3e tussentijdse wijziging Cao Gemeenten en Cao SGO 2025-2027",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "tussentijds",
+        "wijziging",
+        "randwijkma",
+        "2027marlie",
+        "tussentijd",
+        "betreft",
+        "reservistenverlof",
+        "angemeld"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N242_bij_Winkel_en_Nieuwe_Niedorp_omleiding_van_4_op_5_januari",
+      "soort": "nieuws",
+      "kop": "N242 bij Winkel en Nieuwe Niedorp: omleiding van 4 op 5 januari",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.47,
+      "Kp": 0.3,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "winkel",
+        "niedorp",
+        "omleiding",
+        "alkmarseweg"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-21-3babb0",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Broek in Waterland",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.61,
+      "Kp": 0.49,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "venderijgouw",
+        "wagengouw"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Onderzoek_naar_natuur_op_locaties_in_de_Oostelijke_Vechtplassen_afgerond",
       "soort": "nieuws",
       "kop": "Onderzoek naar natuur op locaties in de Oostelijke Vechtplassen afgerond",
@@ -192,6 +306,27 @@
         "vuntus",
         "losdrecht",
         "werslot"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://vng.nl/nieuws/nieuwe-routekaart-helpt-gemeenten-bij-digitale-autonomie",
+      "soort": "nieuws",
+      "kop": "Nieuwe routekaart helpt gemeenten bij digitale autonomie",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "routekart",
+        "autonomi",
+        "helpt",
+        "digital"
       ],
       "bewijs": []
     },
@@ -266,9 +401,9 @@
         "camping",
         "uitbreiding",
         "industrieterrein",
-        "wijziging",
         "honderd",
-        "angebracht"
+        "angebracht",
+        "gehor"
       ],
       "bewijs": []
     }
@@ -318,88 +453,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-12-08": {
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
-        "kop": "Technische vragen 2e bestuursrapportage 2026",
-        "S": 0.36,
-        "route": "aanhoudend",
-        "K": 0.5,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-08-40d6eb": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.14,
-        "route": "aanhoudend",
-        "K": 0.67,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/watergang-2026-12-08-fffced": {
-        "kop": "Stroomstoring in Watergang",
-        "S": 0.13,
-        "route": "aanhoudend",
-        "K": 0.67,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-08-a6d60a": {
-        "kop": "Stroomstoring in Middenbeemster",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-03fabf": {
-        "kop": "Stroomstoring in Krommenie",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-12-08-62a511": {
-        "kop": "Stroomstoring in Krommenie",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8": {
-        "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
-        "S": 0,
-        "route": "geen",
-        "K": 0.19,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d7200b55-370c-46d5-b9ad-2b3a23ae6807": {
-        "kop": "Prioritering EBS van buslijnen tijdens stakingen",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen": {
-        "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://odnzkg.nl/nieuws/van-rioolslib-naar-stadionwarmte-achter-de-vergunning-van-een-duurzame-innovatie/": {
-        "kop": "Van rioolslib naar stadionwarmte: achter de vergunning van een duurzame innovatie",
-        "S": 0,
-        "route": "geen",
-        "K": 0.1,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-12-09": {
       "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
         "kop": "Technische vragen 2e bestuursrapportage 2026",
@@ -2030,6 +2083,120 @@
         "S": 0,
         "route": "geen",
         "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-22": {
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_fietspad_langs_Vreelandseweg_in_Kortenhoef": {
+        "kop": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0.64,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_aan_fietstunnel_in_Heerhugowaard": {
+        "kop": "Provincie zoekt vrouwen voor locatiebezoek aan fietstunnel in Heerhugowaard",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0.64,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_bushalte_Vurige_Staart_in_Purmerend": {
+        "kop": "Provincie zoekt vrouwen voor locatiebezoek bij bushalte Vurige Staart in Purmerend",
+        "S": 0.24,
+        "route": "aanhoudend",
+        "K": 0.65,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.landschapnoordholland.nl/nieuws/programma-natuurherstel-en-stikstofvermindering": {
+        "kop": "Programma Natuurherstel en stikstofvermindering",
+        "S": 0.17,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-22-c928f6": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.62,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.hhnk.nl/uitvoeringsprogramma-uitvoering-en-handhaving-2027-vastgesteld": {
+        "kop": "Uitvoeringsprogramma Uitvoering en Handhaving 2027 vastgesteld",
+        "S": 0,
+        "route": "geen",
+        "K": 0.3,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/3e-tussentijdse-wijziging-cao-gemeenten-en-cao-sgo-2025-2027": {
+        "kop": "3e tussentijdse wijziging Cao Gemeenten en Cao SGO 2025-2027",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N242_bij_Winkel_en_Nieuwe_Niedorp_omleiding_van_4_op_5_januari": {
+        "kop": "N242 bij Winkel en Nieuwe Niedorp: omleiding van 4 op 5 januari",
+        "S": 0,
+        "route": "geen",
+        "K": 0.47,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-21-3babb0": {
+        "kop": "Stroomstoring in Broek in Waterland",
+        "S": 0,
+        "route": "geen",
+        "K": 0.61,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Onderzoek_naar_natuur_op_locaties_in_de_Oostelijke_Vechtplassen_afgerond": {
+        "kop": "Onderzoek naar natuur op locaties in de Oostelijke Vechtplassen afgerond",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/nieuwe-routekaart-helpt-gemeenten-bij-digitale-autonomie": {
+        "kop": "Nieuwe routekaart helpt gemeenten bij digitale autonomie",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.hhnk.nl/aangepaste-openingstijden-hoofdkantoor-op-24-en-31-december": {
+        "kop": "Aangepaste openingstijden hoofdkantoor op 24 en 31 december",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.landschapnoordholland.nl/nieuws/natuurorganisaties-vragen-ondergrondse-aanleg-380-kv-door-werelderfgoed": {
+        "kop": "Natuurorganisaties vragen ondergrondse aanleg 380-KV door Werelderfgoed",
+        "S": 0,
+        "route": "geen",
+        "K": 0.54,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.landschapnoordholland.nl/nieuws/nieuwe-omgevingsvisie-van-provincie-noord-holland-aangepast-na-massale-steun-voor-zienswijze": {
+        "kop": "Nieuwe omgevingsvisie van provincie Noord-Holland is aangepast na massale steun voor zienswijze",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
         "n": 0,
         "bronnen": 0
       }

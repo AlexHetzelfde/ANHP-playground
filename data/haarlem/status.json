@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-21T19:00:54.684Z",
-  "alertModus": "aan",
+  "gegenereerdOp": "2026-12-22T12:02:38.278Z",
+  "alertModus": "log",
   "bronnen": {
     "haarlem-nieuws-en-mededelingen": {
-      "laatsteScrape": "2026-12-21T19:00:54.684Z",
+      "laatsteScrape": "2026-12-22T12:02:38.278Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:52.381Z",
@@ -25,11 +25,30 @@
           "211321ab06": "2026-12-21"
         },
         "laatsteNieuw": "2026-12-21T09:00:58.981Z",
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 1
       },
       "gevonden": 10,
-      "laatsteSucces": "2026-12-21T19:00:54.684Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:38.278Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 10,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 10,
+          "uniekNaSamenvoegen": 10,
+          "naAgendaFilter": 10,
+          "binnenPublicatievenster": 1,
+          "naToekomstfilter": 1,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:38.278Z",
       "laatsteBericht": {
         "kop": "Noodfonds Energie open op 4 januari 2027",
         "url": "https://haarlem.nl/noodfonds-energie-open-op-4-januari-2027",
@@ -46,15 +65,13 @@
   },
   "bronnenZonderRubriek": [],
   "gemini": {
-    "dag": "2026-12-21",
-    "gebruikt": 2,
+    "dag": "2026-12-22",
+    "gebruikt": 0,
     "wachtTot": null,
     "modellen": {
       "gemini-3.5-flash-lite": {
-        "gebruikt": 2,
-        "wachtTot": null,
-        "tokensIn": 2909,
-        "tokensUit": 246
+        "gebruikt": 0,
+        "wachtTot": null
       },
       "gemini-3.1-flash-lite": {
         "gebruikt": 0,
@@ -193,15 +210,15 @@
     "agenda": {
       "nieuw": 0,
       "bijgewerkt": 0,
-      "behouden": 2,
+      "behouden": 1,
       "verdwenen": 0,
-      "verlopen": 0,
-      "uitBerichten": 1,
+      "verlopen": 1,
+      "uitBerichten": 0,
       "uitCamera": 0,
       "dubbelVerwijderd": 0,
-      "metNieuwsSamengevoegd": 1,
-      "zichtbaar": 2,
-      "verborgen": 1,
+      "metNieuwsSamengevoegd": 0,
+      "zichtbaar": 1,
+      "verborgen": 0,
       "inAfwachting": 0
     },
     "berichten": {
@@ -240,7 +257,7 @@
       "fouten": 0,
       "mislukt": 0,
       "geenTekst": 0,
-      "verlopen": 0,
+      "verlopen": 2,
       "aiReden": null,
       "nogOpen": 0
     },
@@ -258,7 +275,7 @@
     "prioriteit": {
       "modus": "schaduw",
       "ai": true,
-      "routesModus": "aan",
+      "routesModus": "schaduw",
       "formule": "v4-22806000",
       "routes": "r1-d87012d6",
       "tekst": {
@@ -270,7 +287,7 @@
       },
       "bewijsNieuw": 0,
       "vergeten": 0,
-      "tekstenOpgeruimd": 0,
+      "tekstenOpgeruimd": 1,
       "tekstDekkingPct": 100,
       "stukken": 57,
       "bewijsStukken": 0,
@@ -322,7 +339,7 @@
       "alRood": 0
     },
     "samengesteld": {
-      "modus": "aan",
+      "modus": "schaduw",
       "stukken": 0,
       "groepen": 0,
       "nieuw": 0,

@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-21T19:00:54.506Z",
-  "modus": "aan",
+  "gegenereerdOp": "2026-12-22T12:02:50.563Z",
+  "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 582,
-    "verhalen": 421,
-    "metMeerStukken": 79,
+    "stukken": 600,
+    "verhalen": 431,
+    "metMeerStukken": 83,
     "bijgesneden": 2,
     "teGroot": 0,
-    "aiGevraagd": 11,
+    "aiGevraagd": 18,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 4
@@ -203,90 +203,60 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
-      "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+      "id": "n:https://www.deorkaan.nl/kerst-2026-de-stadhuisplein-boom/",
+      "kop": "Kerst 2026: de Stadhuisplein boom",
       "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
+        "stukken": 5,
+        "media": 1,
+        "mediaStukken": 5,
         "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-08T23:00:00.000Z",
-        "laatste": "2026-12-21T11:01:10.380Z"
+        "onafhankelijk": 1,
+        "dagen": 5,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-22T12:02:50.563Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 13 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 16 dagen met stukken op 5 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
-          "bron": "ibabs-ingekomen-stukken",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-de-stadhuisplein-boom/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Kerst 2026: de Stadhuisplein boom"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kerst-2026-rataplankerstmanpakken/",
+          "bron": "DeOrkaan",
           "datum": "2026-12-08T23:00:00.000Z",
           "type": null,
-          "titel": "Bekijk onze nieuwsbrief Jeugd 0-4"
+          "titel": "Kerst 2026: Rataplankerstmanpakken"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-14T16:00:00.000Z",
-          "type": null,
-          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-kattegatkerst/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-21T11:01:10.380Z",
+          "datum": "2026-12-10T23:00:00.000Z",
           "type": null,
-          "titel": "Waarheen kerstvakantie kinder-special ✨"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/bulle-kerst/",
-      "kop": "KerstBull",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-11T23:00:00.000Z",
-        "laatste": "2026-12-21T10:58:00.000Z"
-      },
-      "routes": [
+          "titel": "Kerst 2026: Kattegatkerst"
+        },
         {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 9 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-hohoho/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
+          "datum": "2026-12-13T23:00:00.000Z",
           "type": null,
-          "titel": "KerstBull"
+          "titel": "Kerst 2026: hohoho…"
         },
         {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:34:00.000Z",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-vuilnisvreugd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-22T12:02:50.563Z",
           "type": null,
-          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-21T10:58:00.000Z",
-          "type": null,
-          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
+          "titel": "Kerst 2026: vuilnisvreugd…"
         }
       ]
     },
@@ -407,6 +377,13 @@
           "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerko…"
         },
         {
+          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
+        },
+        {
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f7aa0447-81ca-491e-b6d6-018fed315d6f",
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-14T23:00:00.000Z",
@@ -419,13 +396,6 @@
           "datum": "2026-12-14T23:00:00.000Z",
           "type": "overig",
           "titel": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerko…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T10:00:46.661Z",
-          "type": null,
-          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
         },
         {
           "k": "b:https://zaanstad.nieuws.nl/gemeente/brandbrief-westerkogers-over-kap-78-volwassen-bomen",
@@ -700,10 +670,48 @@
       ]
     },
     {
+      "id": "n:https://zaansactueel.nl/nieuws/tien-nieuwe-huurwoningen-geven-jonge-oostzaners-kans-op-een-eigen-plek/",
+      "kop": "Tien nieuwe huurwoningen geven jonge Oostzaners kans op een eigen plek",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-18T14:21:20.000Z",
+        "laatste": "2026-12-22T02:47:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaansactueel.nl/nieuws/tien-nieuwe-huurwoningen-geven-jonge-oostzaners-kans-op-een-eigen-plek/",
+          "bron": "zaansactueel",
+          "datum": "2026-12-18T14:21:20.000Z",
+          "type": null,
+          "titel": "Tien nieuwe huurwoningen geven jonge Oostzaners kans op een eigen plek"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/tien-sociale-starterswoningen-opgeleverd-in-oostzaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-19T15:00:57.380Z",
+          "type": null,
+          "titel": "Tien ‘sociale starterswoningen’ opgeleverd in Oostzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/tien-nieuwe-sociale-gezinswoningen-voor-starters-in-oostzaan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T02:47:00.000Z",
+          "type": null,
+          "titel": "Tien nieuwe sociale gezinswoningen voor starters in Oostzaan"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
       "kop": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost",
       "meting": {
-        "stukken": 11,
+        "stukken": 12,
         "media": 2,
         "mediaStukken": 6,
         "echo": 0,
@@ -748,6 +756,13 @@
           "datum": "2026-12-08T09:25:26.447Z",
           "type": null,
           "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
         },
         {
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
@@ -988,6 +1003,44 @@
       ]
     },
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-08T23:00:00.000Z",
+        "laatste": "2026-12-21T11:01:10.380Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Bekijk onze nieuwsbrief Jeugd 0-4"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-14T16:00:00.000Z",
+          "type": null,
+          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-21T11:01:10.380Z",
+          "type": null,
+          "titel": "Waarheen kerstvakantie kinder-special ✨"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zorg-en-de-buurt-krijgen-centrale-plek-in-jonker-juffer",
       "kop": "Zorg en de buurt krijgen centrale plek in Jonker Juffer",
       "meting": {
@@ -1060,6 +1113,44 @@
           "datum": "2026-12-19T11:11:00.000Z",
           "type": null,
           "titel": "Parkeerverbod in zeven straten Westzaan: borden staan er eind 2026"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/bulle-kerst/",
+      "kop": "KerstBull",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-11T23:00:00.000Z",
+        "laatste": "2026-12-21T10:58:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "KerstBull"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:34:00.000Z",
+          "type": null,
+          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-21T10:58:00.000Z",
+          "type": null,
+          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
         }
       ]
     },
@@ -1317,68 +1408,6 @@
           "titel": "127 woningen aan de Kolksloot in Oostzaan"
         }
       ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
-      "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-10T16:00:00.000Z",
-        "laatste": "2026-12-12T12:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-10T16:00:00.000Z",
-          "type": null,
-          "titel": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven pos…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-12T12:00:00.000Z",
-          "type": null,
-          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/beelden-geblinddoekt-om-cultuurbezuinigingen/",
-      "kop": "Beelden geblinddoekt om cultuurbezuinigingen",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-12T23:00:00.000Z",
-        "laatste": "2026-12-13T14:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/beelden-geblinddoekt-om-cultuurbezuinigingen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Beelden geblinddoekt om cultuurbezuinigingen"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/actie-van-rosa-tegen-blindheid-college-voor-waarde-cultuur",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-13T14:00:00.000Z",
-          "type": null,
-          "titel": "Actie van Rosa tegen 'blindheid' college voor waarde cultuur"
-        }
-      ]
     }
   ],
   "aiVeto": {},
@@ -1618,6 +1647,18 @@
           "route": "breed",
           "reden": "Breed opgepikt: 3 media in 27 uur (Zaanstad.nieuws.nl, regiozaanstad, De Orkaan)",
           "sinds": "2026-12-20T23:00:50.025Z"
+        }
+      ]
+    },
+    "2026-12-22": {
+      "nieuwRood": [],
+      "zonderDoel": [
+        {
+          "verhaal": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+          "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 27 uur (Zaanstad.nieuws.nl, regiozaanstad, De Orkaan)",
+          "sinds": "2026-12-22T12:02:50.563Z"
         }
       ]
     }

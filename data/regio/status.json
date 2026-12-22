@@ -1,15 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-21T19:00:51.990Z",
-  "alertModus": "aan",
+  "gegenereerdOp": "2026-12-22T12:02:36.924Z",
+  "alertModus": "log",
   "bronnen": {
     "nh-actueel": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
         "sindsNiveau": "2026-12-21T08:00:58.109Z",
         "dagen": {
-          "2026-12-21": 4
+          "2026-12-21": 4,
+          "2026-12-22": 1
         },
         "sleutels": {
           "99cccc1a04": "2026-12-21",
@@ -30,14 +31,43 @@
           "5e8653fdfa": "2026-12-21",
           "ff6f48e44b": "2026-12-21",
           "2230b46283": "2026-12-21",
-          "faff29026c": "2026-12-21"
+          "faff29026c": "2026-12-21",
+          "bd4a2697a2": "2026-12-22"
         },
-        "laatsteNieuw": "2026-12-21T16:01:15.597Z",
-        "snelheid": null,
-        "nieuw48u": 4
+        "laatsteNieuw": "2026-12-22T12:02:36.924Z",
+        "snelheid": 1.841,
+        "nieuw48u": 5
       },
       "gevonden": 15,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 15,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 15,
+          "uniekNaSamenvoegen": 15,
+          "naAgendaFilter": 15,
+          "binnenPublicatievenster": 5,
+          "naToekomstfilter": 5,
+          "detailNodig": 4,
+          "detailBinnenLimiet": 4,
+          "inBerichtplanning": 1,
+          "ongewijzigd": 3
+        },
+        "nieuwsDetail": {
+          "totaal": 4,
+          "opgehaald": 4,
+          "metTekst": 4,
+          "geenTekst": 0,
+          "fouten": 0,
+          "overgeslagen": 0,
+          "metFoto": 4
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_fietspad_langs_Vreelandseweg_in_Kortenhoef",
@@ -47,7 +77,7 @@
       "opeenvolgendFout": 0
     },
     "nh-cultuur": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -80,11 +110,30 @@
           "faff29026c": "2026-12-21"
         },
         "laatsteNieuw": "2026-12-21T16:01:15.597Z",
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 4
       },
       "gevonden": 3,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 3,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 3,
+          "uniekNaSamenvoegen": 3,
+          "naAgendaFilter": 3,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
         "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
@@ -99,7 +148,7 @@
       }
     },
     "omgevingsdienstnoordzeekanaal": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T09:00:54.346Z",
@@ -118,11 +167,30 @@
           "b25b8a77eb": "2026-12-21"
         },
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 10,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 10,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 10,
+          "uniekNaSamenvoegen": 10,
+          "naAgendaFilter": 10,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "Tata Steel vraagt uitstel; planning verduurzamingsproject schuift opnieuw op",
         "url": "https://odnzkg.nl/nieuws/tata-steel-vraagt-uitstel-planning-verduurzamingsproject-schuift-opnieuw-op/",
@@ -137,7 +205,7 @@
       }
     },
     "rechtspraak-noord-holland": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -150,11 +218,30 @@
           "7fa91ba2fe": "2026-12-21"
         },
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 4,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 4,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 4,
+          "uniekNaSamenvoegen": 4,
+          "naAgendaFilter": 4,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "ECLI:NL:RBNHO:2026:17336 Rechtbank Noord-Holland, 11-12-2026, HAA 25/5089",
         "url": "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:17336&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken",
@@ -164,7 +251,7 @@
       "opeenvolgendFout": 0
     },
     "vervoerregio-aanbesteding": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -172,15 +259,34 @@
         "dagen": {},
         "sleutels": {},
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 0,
-      "opeenvolgendLeeg": 52,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "geen-resultaten",
+        "ruweBerichten": 0,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 0,
+          "uniekNaSamenvoegen": 0,
+          "naAgendaFilter": 0,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "opeenvolgendLeeg": 53,
       "opeenvolgendFout": 0
     },
     "veiligheidsregio-nieuws": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T09:00:54.346Z",
@@ -199,11 +305,30 @@
           "8d66878bfe": "2026-12-21"
         },
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 10,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 10,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 10,
+          "uniekNaSamenvoegen": 10,
+          "naAgendaFilter": 10,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "Brand en stroomstoring in Volendam: samen zorgen voor de veiligheid van bewoners",
         "url": "https://www.veiligheidsregiozaanstreekwaterland.nl/nieuws/nieuwsbericht/artikel/brand-en-stroomstoring-in-volendam-samen-zorgen-voor-de-veiligheid-van-bewoners",
@@ -218,7 +343,7 @@
       }
     },
     "rekenkamer-amsterdam-zaanstad": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -327,11 +452,30 @@
           "03d7ab2e36": "2026-12-21"
         },
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 100,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 100,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 100,
+          "uniekNaSamenvoegen": 100,
+          "naAgendaFilter": 100,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "We gaan onderzoek doen naar het aardgasvrij maken van bestaande woningen",
         "url": "https://www.rekenkamer.amsterdam.nl/nieuws/we-gaan-onderzoek-doen-naar-het-aardgasvrij-maken-van-bestaande-woningen/",
@@ -346,13 +490,33 @@
       }
     },
     "vervoerregio-overzichten": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "gevonden": 2,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 2,
+        "lijstRijen": 10,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 2,
+          "uniekNaSamenvoegen": 2,
+          "naAgendaFilter": 2,
+          "binnenPublicatievenster": 2,
+          "naToekomstfilter": 2,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
       "meldtLijst": true,
       "gezien": 10,
-      "laatsteLijstGelezen": "2026-12-21T19:00:51.990Z",
+      "laatsteLijstGelezen": "2026-12-22T12:02:36.924Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
         "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
@@ -362,19 +526,47 @@
       "opeenvolgendFout": 0
     },
     "stroomstoringkaart": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
-      "gevonden": 0,
-      "laatsteSucces": "2026-12-21T18:01:09.713Z",
-      "laatsteBericht": {
-        "kop": "Stroomstoring in Wormer",
-        "url": "https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-12-21-e05cc1",
-        "tijd": "2026-12-21T16:26:00.000Z"
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
+      "gevonden": 2,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 2,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 2,
+          "uniekNaSamenvoegen": 2,
+          "naAgendaFilter": 2,
+          "binnenPublicatievenster": 2,
+          "naToekomstfilter": 2,
+          "detailNodig": 2,
+          "detailBinnenLimiet": 2,
+          "inBerichtplanning": 2,
+          "ongewijzigd": 0
+        },
+        "nieuwsDetail": {
+          "totaal": 2,
+          "opgehaald": 0,
+          "metTekst": 0,
+          "geenTekst": 0,
+          "fouten": 0,
+          "overgeslagen": 0,
+          "metFoto": 0
+        }
       },
-      "opeenvolgendLeeg": 1,
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
+      "laatsteBericht": {
+        "kop": "Stroomstoring in Zaandam",
+        "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-22-c928f6",
+        "tijd": "2026-12-22T10:04:00.000Z"
+      },
+      "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
     },
     "noordholland-bestuurlijkeinformatie-reports": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -385,15 +577,35 @@
           "1546b5f217": "2026-12-21"
         },
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 1,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 1,
+        "lijstRijen": 100,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 1,
+          "uniekNaSamenvoegen": 1,
+          "naAgendaFilter": 1,
+          "binnenPublicatievenster": 1,
+          "naToekomstfilter": 1,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
       "meldtLijst": true,
       "gezien": 100,
-      "laatsteLijstGelezen": "2026-12-21T19:00:51.990Z",
+      "laatsteLijstGelezen": "2026-12-22T12:02:36.924Z",
       "opeenvolgendZonderLijst": 0,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "Damhertenafschot in de duinen",
         "url": "https://noordholland.bestuurlijkeinformatie.nl/Document/View/7d6a520a-c1d4-4487-a092-31409febadcb",
@@ -408,7 +620,7 @@
       }
     },
     "landschapnoordholland-nieuws": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -505,27 +717,56 @@
           "3872a852c2": "2026-12-21"
         },
         "laatsteNieuw": "2026-12-21T14:00:53.331Z",
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 3
       },
       "gevonden": 80,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 80,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 80,
+          "uniekNaSamenvoegen": 80,
+          "naAgendaFilter": 80,
+          "binnenPublicatievenster": 3,
+          "naToekomstfilter": 3,
+          "detailNodig": 1,
+          "detailBinnenLimiet": 1,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 1
+        },
+        "nieuwsDetail": {
+          "totaal": 1,
+          "opgehaald": 1,
+          "metTekst": 1,
+          "geenTekst": 0,
+          "fouten": 0,
+          "overgeslagen": 0,
+          "metFoto": 1
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
         "kop": "Een duurzaam kerstcadeau",
         "url": "https://www.landschapnoordholland.nl/natuurfonds/geef-natuur-cadeau",
-        "tijd": "2026-12-21T19:01:18.140Z"
+        "tijd": "2026-12-22T12:03:00.006Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
     },
     "hhnk-nieuws": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
         "sindsNiveau": "2026-12-21T08:00:58.109Z",
         "dagen": {
-          "2026-12-21": 1
+          "2026-12-21": 1,
+          "2026-12-22": 1
         },
         "sleutels": {
           "3f12007164": "2026-12-21",
@@ -544,18 +785,47 @@
           "d965d39373": "2026-12-21",
           "731bbfe102": "2026-12-21",
           "e85ceb41f5": "2026-12-21",
-          "1e80abb94e": "2026-12-21"
+          "1e80abb94e": "2026-12-21",
+          "5daa42b587": "2026-12-22"
         },
-        "laatsteNieuw": "2026-12-21T11:00:49.562Z",
-        "snelheid": null,
-        "nieuw48u": 1
+        "laatsteNieuw": "2026-12-22T12:02:36.924Z",
+        "snelheid": 1.841,
+        "nieuw48u": 2
       },
-      "gevonden": 15,
-      "laatsteSucces": "2026-12-21T19:00:51.990Z",
+      "gevonden": 16,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 16,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 16,
+          "uniekNaSamenvoegen": 16,
+          "naAgendaFilter": 16,
+          "binnenPublicatievenster": 2,
+          "naToekomstfilter": 2,
+          "detailNodig": 1,
+          "detailBinnenLimiet": 1,
+          "inBerichtplanning": 1,
+          "ongewijzigd": 0
+        },
+        "nieuwsDetail": {
+          "totaal": 1,
+          "opgehaald": 1,
+          "metTekst": 1,
+          "geenTekst": 0,
+          "fouten": 0,
+          "overgeslagen": 0,
+          "metFoto": 1
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
       "laatsteBericht": {
-        "kop": "Aangepaste openingstijden hoofdkantoor op 24 en 31 december",
-        "url": "https://www.hhnk.nl/aangepaste-openingstijden-hoofdkantoor-op-24-en-31-december",
-        "tijd": "2026-12-21T00:00:00.000Z"
+        "kop": "Uitvoeringsprogramma Uitvoering en Handhaving 2027 vastgesteld",
+        "url": "https://www.hhnk.nl/uitvoeringsprogramma-uitvoering-en-handhaving-2027-vastgesteld",
+        "tijd": "2026-12-22T00:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
@@ -566,7 +836,7 @@
       }
     },
     "evean-nieuws": {
-      "laatsteScrape": "2026-12-21T19:00:51.990Z",
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:58.109Z",
@@ -574,35 +844,245 @@
         "dagen": {},
         "sleutels": {},
         "laatsteNieuw": null,
-        "snelheid": null,
+        "snelheid": 0,
         "nieuw48u": 0
       },
       "gevonden": 0,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "geen-resultaten",
+        "ruweBerichten": 0,
+        "lijstRijen": 12,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 0,
+          "uniekNaSamenvoegen": 0,
+          "naAgendaFilter": 0,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
       "meldtLijst": true,
       "gezien": 12,
-      "laatsteLijstGelezen": "2026-12-21T19:00:51.990Z",
+      "laatsteLijstGelezen": "2026-12-22T12:02:36.924Z",
       "opeenvolgendZonderLijst": 0,
-      "opeenvolgendLeeg": 55,
+      "opeenvolgendLeeg": 56,
+      "opeenvolgendFout": 0
+    },
+    "hhnk-ibabs": {
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
+      "ritme": {
+        "niveau": "actief",
+        "sinds": "2026-12-22T12:02:36.924Z",
+        "sindsNiveau": "2026-12-22T12:02:36.924Z",
+        "dagen": {},
+        "sleutels": {
+          "ace90d2ff1": "2026-12-22",
+          "352e154015": "2026-12-22",
+          "c2e1fdb48f": "2026-12-22",
+          "c277ec804f": "2026-12-22",
+          "4bf04b46c9": "2026-12-22",
+          "2c0bbba0d1": "2026-12-22",
+          "5dd12c8d78": "2026-12-22",
+          "b1f6623abe": "2026-12-22",
+          "f6402415af": "2026-12-22",
+          "cd1d0f2f75": "2026-12-22",
+          "e490730f59": "2026-12-22",
+          "e47248f5a8": "2026-12-22",
+          "52989ca6a1": "2026-12-22",
+          "3ef1101e71": "2026-12-22",
+          "2476685fde": "2026-12-22",
+          "f82098fb3e": "2026-12-22",
+          "7ee30d329c": "2026-12-22",
+          "ca84ce5888": "2026-12-22",
+          "004d664eba": "2026-12-22",
+          "ce895ab6f8": "2026-12-22"
+        },
+        "laatsteNieuw": null,
+        "snelheid": null,
+        "nieuw48u": 0
+      },
+      "gevonden": 20,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 20,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 20,
+          "uniekNaSamenvoegen": 20,
+          "naAgendaFilter": 0,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
+      "laatsteBericht": {
+        "kop": "Commissie Bestuur, Middelen en Waterketen (Heerhugowaard - Waterland)",
+        "url": "https://hhnk.bestuurlijkeinformatie.nl/Agenda/Index/6f1fbbaa-2041-4536-b409-1ab8f9b2f4e7",
+        "tijd": "2027-02-16T23:00:00.000Z"
+      },
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0
+    },
+    "vng-nieuws": {
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
+      "ritme": {
+        "niveau": "actief",
+        "sinds": "2026-12-22T12:02:36.924Z",
+        "sindsNiveau": "2026-12-22T12:02:36.924Z",
+        "dagen": {},
+        "sleutels": {
+          "ffb613b58b": "2026-12-22",
+          "6a54d7f254": "2026-12-22",
+          "c7cf780e02": "2026-12-22",
+          "0259f91f56": "2026-12-22",
+          "6bfa5d40ad": "2026-12-22",
+          "9788d5d02c": "2026-12-22",
+          "25f643da2b": "2026-12-22",
+          "7b06978197": "2026-12-22",
+          "221a1191fa": "2026-12-22",
+          "5aba867f34": "2026-12-22",
+          "51611553d9": "2026-12-22",
+          "b3a192cfae": "2026-12-22",
+          "8477a0d487": "2026-12-22",
+          "e7c5ecf29f": "2026-12-22",
+          "936865b2a1": "2026-12-22",
+          "67bd755274": "2026-12-22",
+          "dfd03fea92": "2026-12-22",
+          "67704f7f98": "2026-12-22",
+          "32b6885310": "2026-12-22",
+          "45ede376a0": "2026-12-22",
+          "8cf66ae24b": "2026-12-22",
+          "d9b4e848bf": "2026-12-22",
+          "0c48ae2edb": "2026-12-22"
+        },
+        "laatsteNieuw": null,
+        "snelheid": null,
+        "nieuw48u": 0
+      },
+      "gevonden": 23,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 23,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 23,
+          "uniekNaSamenvoegen": 23,
+          "naAgendaFilter": 23,
+          "binnenPublicatievenster": 2,
+          "naToekomstfilter": 2,
+          "detailNodig": 2,
+          "detailBinnenLimiet": 2,
+          "inBerichtplanning": 2,
+          "ongewijzigd": 0
+        },
+        "nieuwsDetail": {
+          "totaal": 2,
+          "opgehaald": 0,
+          "metTekst": 0,
+          "geenTekst": 0,
+          "fouten": 0,
+          "overgeslagen": 0,
+          "metFoto": 2
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
+      "laatsteBericht": {
+        "kop": "3e tussentijdse wijziging Cao Gemeenten en Cao SGO 2025-2027",
+        "url": "https://vng.nl/nieuws/3e-tussentijdse-wijziging-cao-gemeenten-en-cao-sgo-2025-2027",
+        "tijd": "2026-12-21T14:35:03.000Z"
+      },
+      "opeenvolgendLeeg": 0,
+      "opeenvolgendFout": 0
+    },
+    "vrk-nieuws": {
+      "laatsteScrape": "2026-12-22T12:02:36.924Z",
+      "ritme": {
+        "niveau": "actief",
+        "sinds": "2026-12-22T12:02:36.924Z",
+        "sindsNiveau": "2026-12-22T12:02:36.924Z",
+        "dagen": {},
+        "sleutels": {
+          "85559d934f": "2026-12-22",
+          "1330981cef": "2026-12-22",
+          "271d096d96": "2026-12-22",
+          "b17ebe0e95": "2026-12-22",
+          "559b8277b6": "2026-12-22",
+          "d39c772f27": "2026-12-22",
+          "17030b1fdd": "2026-12-22",
+          "6243cf295d": "2026-12-22",
+          "b9b98a8a02": "2026-12-22",
+          "544321599f": "2026-12-22",
+          "8b6edbaeef": "2026-12-22",
+          "831a3ef249": "2026-12-22"
+        },
+        "laatsteNieuw": null,
+        "snelheid": null,
+        "nieuw48u": 0
+      },
+      "gevonden": 12,
+      "diagnostiek": {
+        "laatstePoging": "2026-12-22T12:02:36.924Z",
+        "uitkomst": "berichten-gevonden",
+        "ruweBerichten": 12,
+        "pogingen": 1,
+        "meldingen": [],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "verwerking": {
+          "opgehaald": 12,
+          "uniekNaSamenvoegen": 12,
+          "naAgendaFilter": 12,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
+          "ongewijzigd": 0
+        }
+      },
+      "laatsteSucces": "2026-12-22T12:02:36.924Z",
+      "laatsteBericht": {
+        "kop": "Raadsbijeenkomst Beverwijk",
+        "url": "https://www.vrk.nl/nieuws/raadsbijeenkomst-beverwijk-17-september-2026",
+        "tijd": "2026-09-17T22:00:00.000Z"
+      },
+      "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
     }
   },
   "bronnenZonderRubriek": [],
   "gemini": {
-    "dag": "2026-12-21",
-    "gebruikt": 12,
+    "dag": "2026-12-22",
+    "gebruikt": 3,
     "wachtTot": null,
     "modellen": {
       "gemini-3.5-flash-lite": {
-        "gebruikt": 10,
-        "wachtTot": null,
-        "tokensIn": 18217,
-        "tokensUit": 2300
-      },
-      "gemini-3.1-flash-lite": {
         "gebruikt": 2,
         "wachtTot": null,
-        "tokensIn": 2145,
-        "tokensUit": 146
+        "tokensIn": 2813,
+        "tokensUit": 250
+      },
+      "gemini-3.1-flash-lite": {
+        "gebruikt": 1,
+        "wachtTot": null,
+        "tokensIn": 3103,
+        "tokensUit": 822
       },
       "gemini-2.5-flash-lite": {
         "gebruikt": 0,
@@ -620,7 +1100,7 @@
     "aliassen": {},
     "dagcap": 26,
     "runcap": 25,
-    "verzoekenDezeRun": 0
+    "verzoekenDezeRun": 3
   },
   "clusterBeslissingen": {},
   "kwaliteit": {
@@ -788,6 +1268,21 @@
       "tagBron": 0,
       "tagGeen": 0,
       "runs": 4
+    },
+    "2026-12-22": {
+      "verzoeken": 1,
+      "berichten": 4,
+      "ok": 4,
+      "analyseOk": 0,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 3,
+      "tagTrefwoord": 1,
+      "tagBron": 0,
+      "tagGeen": 0,
+      "runs": 1
     }
   },
   "laatsteRun": {
@@ -797,23 +1292,23 @@
       "behouden": 0,
       "verdwenen": 0,
       "verlopen": 0,
-      "uitBerichten": 4,
+      "uitBerichten": 5,
       "uitCamera": 0,
       "dubbelVerwijderd": 0,
       "metNieuwsSamengevoegd": 0,
-      "zichtbaar": 4,
+      "zichtbaar": 5,
       "verborgen": 0,
       "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 0,
+      "nieuw": 6,
       "update": 0,
       "opnieuw": 0,
-      "ongewijzigd": 8,
+      "ongewijzigd": 4,
       "seed": 0
     },
     "cluster": {
-      "vergeleken": 28,
+      "vergeleken": 91,
       "automatisch": 0,
       "aiGevraagd": 0,
       "aiJa": 0,
@@ -823,25 +1318,25 @@
     },
     "alerts": 0,
     "stroomOpgelost": {
-      "gecontroleerd": 2,
-      "opgelost": 2,
+      "gecontroleerd": 0,
+      "opgelost": 0,
       "teOud": 0,
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 0,
-      "metSignaal": 0,
-      "zonderSignaal": 0,
+      "nieuw": 4,
+      "metSignaal": 1,
+      "zonderSignaal": 3,
       "wachtendVooraf": 0,
-      "aanAI": 0,
-      "klaar": 0,
-      "punten": 0,
+      "aanAI": 1,
+      "klaar": 1,
+      "punten": 1,
       "verledenGefilterd": 0,
       "teruggezet": 0,
       "fouten": 0,
       "mislukt": 0,
       "geenTekst": 0,
-      "verlopen": 0,
+      "verlopen": 6,
       "aiReden": null,
       "nogOpen": 0
     },
@@ -859,24 +1354,25 @@
     "prioriteit": {
       "modus": "schaduw",
       "ai": true,
-      "routesModus": "aan",
+      "routesModus": "schaduw",
       "formule": "v4-22806000",
-      "routes": "r1-f5d2c26a",
+      "routeRoodGewist": 0,
+      "routes": "r1-4edd5e7c",
       "tekst": {
-        "werklijst": 0,
-        "lokaal": 0,
+        "werklijst": 6,
+        "lokaal": 4,
         "opgehaald": 0,
-        "mislukt": 0,
+        "mislukt": 2,
         "uitgesteld": 0
       },
       "bewijsNieuw": 0,
       "vergeten": 0,
-      "tekstenOpgeruimd": 0,
+      "tekstenOpgeruimd": 1,
       "tekstDekkingPct": 100,
-      "stukken": 122,
+      "stukken": 128,
       "bewijsStukken": 0,
-      "kandidaten": 8,
-      "metAnker": 8,
+      "kandidaten": 14,
+      "metAnker": 14,
       "zonderAnker": 0,
       "afgelast": 0,
       "dubbel": 0,
@@ -891,12 +1387,12 @@
       },
       "rood": 0,
       "verhalen": {
-        "stukken": 121,
-        "verhalen": 111,
+        "stukken": 127,
+        "verhalen": 117,
         "metMeerStukken": 3,
         "bijgesneden": 0,
         "teGroot": 0,
-        "aiGevraagd": 0,
+        "aiGevraagd": 6,
         "aiBanden": 0,
         "metRoute": 0,
         "nieuwRood": 0,
@@ -913,7 +1409,7 @@
     },
     "stroomErnst": {
       "rood": 0,
-      "nietRood": 0,
+      "nietRood": 2,
       "onbekend": 0,
       "piek": 500,
       "nieuwePiek": false
@@ -923,7 +1419,7 @@
       "alRood": 0
     },
     "samengesteld": {
-      "modus": "aan",
+      "modus": "schaduw",
       "stukken": 0,
       "groepen": 0,
       "nieuw": 0,
@@ -962,9 +1458,9 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 0,
+      "stubsNieuw": 6,
       "stubsVerlopen": 0,
-      "stubsTotaal": 122,
+      "stubsTotaal": 128,
       "stubsSignalering": 0,
       "stubsRegio": 0,
       "verhalen": 0,
@@ -982,6 +1478,20 @@
       "agendaToegevoegd": 0,
       "regioItemsToegevoegd": 0,
       "dossiersActief": 0
+    },
+    "kwaliteit": {
+      "verzoeken": 1,
+      "berichten": 4,
+      "ok": 4,
+      "analyseOk": 0,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 3,
+      "tagTrefwoord": 1,
+      "tagBron": 0,
+      "tagGeen": 0
     }
   }
 }
