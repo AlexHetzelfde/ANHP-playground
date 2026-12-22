@@ -620,7 +620,7 @@ function bouwFeedback({ poging, model, v, resultaat, $, url, verwacht, padKandid
     aantalGevonden: oordeel ? oordeel.aantal : null,
     aantalVerwacht: verwacht.length || null,
     totaalGezien: v.totaalGezien || null,
-    voorbeeldGevonden: oordeel ? oordeel.geldig.slice(0, 3).map((b) => ({ titel: b.titel, url: b.url, datum: b.gepubliceerdOp ? kalenderdagAmsterdam(b.gepubliceerdOp) })) : [],
+    voorbeeldGevonden: oordeel ? oordeel.geldig.slice(0, 3).map((b) => ({ titel: b.titel, url: b.url, datum: kalenderdagAmsterdam(b.gepubliceerdOp) })) : [],
     ontbrekend: [],
   };
   if (v.kandidaat && v.kandidaat.selectors) {
