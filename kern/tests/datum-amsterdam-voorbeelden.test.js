@@ -20,6 +20,10 @@ test("kalenderdagAmsterdam gebruikt de Nederlandse kalenderdag rond middernacht"
   assert.equal(kalenderdagAmsterdam("2026-12-21T23:30:00.000Z"), "2026-12-22");
   // Ook in de zomertijd wordt de lokale kalenderdag gebruikt (UTC+2).
   assert.equal(kalenderdagAmsterdam("2026-07-14T22:30:00.000Z"), "2026-07-15");
+  // Jaarwisseling: de lokale datum wordt 1 januari, ook al is het in UTC nog 31 december.
+  assert.equal(kalenderdagAmsterdam("2026-12-31T23:30:00.000Z"), "2027-01-01");
+  // Een expliciete tijdzone-offset wordt als hetzelfde tijdstip geïnterpreteerd.
+  assert.equal(kalenderdagAmsterdam("2027-01-01T00:30:00+01:00"), "2027-01-01");
   // Een datum zonder tijd blijft dezelfde kalenderdatum.
   assert.equal(kalenderdagAmsterdam("2026-12-22"), "2026-12-22");
   assert.equal(kalenderdagAmsterdam("geen datum"), null);
