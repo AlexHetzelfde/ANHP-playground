@@ -129,7 +129,7 @@ function beschrijfKandidaat(k) {
   const voorbeelden = (o.geldig || [])
     .slice(0, MAX_VOORBEELDEN)
     .map((b) => {
-      const datum = b.gepubliceerdOp ? kalenderdagAmsterdam(b.gepubliceerdOp) || "geen datum";
+      const datum = kalenderdagAmsterdam(b.gepubliceerdOp) || "geen datum";
       let pad = "";
       try {
         pad = new URL(b.url).pathname;
