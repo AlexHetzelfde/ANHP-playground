@@ -18,6 +18,7 @@
 
 const { scraperVoorType } = require("../scrapers/scraper-register");
 const {
+  kalenderdagAmsterdam,
   isNetwerkFout,
   oorzaakTekst,
   vulBerichtenAanMetTekst,
@@ -558,7 +559,7 @@ function voorbeeldRegels(oordeel, aantal = 3) {
   return oordeel.geldig
     .slice(0, aantal)
     .map((b, i) => {
-      const delen = [`datum: ${b.gepubliceerdOp ? String(b.gepubliceerdOp).slice(0, 10) : "geen"}`];
+      const delen = [`datum: ${b.gepubliceerdOp ? kalenderdagAmsterdam(b.gepubliceerdOp) || "geen"}`];
       if (b.tekstTekens !== undefined) delen.push(`tekst: ${b.tekstTekens} tekens`);
       delen.push(`foto: ${b.foto ? "ja" : "nee"}`);
       return `  ${i + 1}. "${b.titel}" (${delen.join(", ")}) ${b.url}`;
