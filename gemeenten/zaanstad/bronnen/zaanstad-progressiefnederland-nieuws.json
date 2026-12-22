@@ -1,0 +1,44 @@
+{
+  "id": "zaanstad-progressiefnederland-nieuws",
+  "lijst": "nieuws",
+  "volgorde": 610,
+  "dekking": "zaanstad",
+  "profiel": {
+    "rubriek": "GEM",
+    "herkomst": "officieel",
+    "prio": 3,
+    "herschrijf": true
+  },
+  "scraper": {
+    "naam": "PRO Zaanstad",
+    "categorie": "lokaal",
+    "type": "gemini-recept",
+    "url": "https://zaanstad.progressiefnederland.nl/nieuws/",
+    "ophaalroute": "firefox",
+    "ophaalrouteDomeinen": [
+      "progressiefnederland.nl"
+    ],
+    "browser": {
+      "meerLadenMax": 5
+    },
+    "selectors": {
+      "itemSelector": ".news-grid .grid-item",
+      "titelSelector": "h2",
+      "linkSelector": "a.clickable",
+      "datumSelector": ".post-meta",
+      "datumAttribuut": null,
+      "samenvattingSelector": null,
+      "fotoSelector": "img",
+      "fotoAttribuut": "src"
+    },
+    "paginering": {
+      "soort": "volgende-link",
+      "selector": "a.pagination__next"
+    },
+    "_opmerking": "Toegevoegd via \"Bron toevoegen\" op 2026-12-22; platform WordPress; de site liet zich alleen lezen via de route \"firefox\" (ophaalroute).",
+    "eersteRun": {
+      "issue": 10,
+      "sinds": "2026-12-22"
+    }
+  }
+}
