@@ -43,7 +43,7 @@ test("speciale routes en bronsoorten zijn begrensd en expliciet vastgelegd", () 
 
   const hhnk = leesBron(bestanden[4][0]);
   assert.equal(hhnk.lijst, "signalering");
-  assert.equal(hhnk.alleenAgenda, true);
+  assert.equal(hhnk.scraper.alleenAgenda, true);
 
   const vng = leesBron(bestanden[5][0]);
   assert.equal(vng.scraper.type, "rss");
