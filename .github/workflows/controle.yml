@@ -85,3 +85,53 @@ jobs:
       - name: Tests
         working-directory: kern
         run: npm test
+
+  # Tijdelijke echte NH-ANP-run voor de PRO Zaanstad Firefox-her-test.
+  # Alleen op deze diagnostische PR; uitvoer wordt als kortlevend artefact bewaard.
+  pro-zaanstad-live-run:
+    if: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'diagnostiek/pro-zaanstad-run-20261222' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Amsterdam
+      NHANP_GEMEENTE: zaanstad
+      NHANP_APART: "1"
+      NHANP_AI_DEELS: "1"
+      NHANP_ALLES: "1"
+      NHANP_DAGCAP: "4"
+      NHANP_RUNCAP: "2"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NHANP_RELAY_URL: ${{ secrets.NHANP_RELAY_URL }}
+      NHANP_RELAY_TOKEN: ${{ secrets.NHANP_RELAY_TOKEN }}
+      ALERT_MODUS: "log"
+      NHANP_DOSSIER_MODUS: "uit"
+      NHANP_SAMENGESTELD_MODUS: "uit"
+      NHANP_BESLUITENLIJST_MODUS: "uit"
+      NHANP_VERSLAG_MODUS: "uit"
+      NHANP_PRIORITEIT_MODUS: "uit"
+      NHANP_ROOD_ROUTES: "uit"
+      NHANP_ROOD_AI_VETO: "0"
+      NHANP_VERHAAL_AI: "0"
+      NHANP_BEWIJS: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Dependencies installeren
+        working-directory: kern
+        run: npm install --no-audit --no-fund
+      - name: Firefox installeren voor opgeslagen bronroutes
+        working-directory: kern
+        run: npx playwright install --with-deps firefox
+      - name: Echte NH-ANP-run voor Zaanstad
+        working-directory: kern
+        run: node nh-anp.js
+      - name: Testdata bewaren
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nh-anp-pro-zaanstad-data
+          path: data/zaanstad/
+          if-no-files-found: warn
+          retention-days: 1
