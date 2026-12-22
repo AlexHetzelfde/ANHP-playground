@@ -85,3 +85,62 @@ jobs:
       - name: Tests
         working-directory: kern
         run: npm test
+
+  # Alleen op de tijdelijke diagnostische PR: echte scrapeproef voor de nieuwe
+  # Zaanse en regionale bronnen. Resultaten blijven als Actions-artefact op deze
+  # testbranch; er wordt niets naar main gecommit of gepusht.
+  live-smoke:
+    if: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'diagnostiek/volledige-ci-20261222' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        gemeente: [zaanstad, regio]
+    env:
+      TZ: Europe/Amsterdam
+      NHANP_GEMEENTE: ${{ matrix.gemeente }}
+      NHANP_APART: "1"
+      NHANP_AI_DEELS: "2"
+      NHANP_ALLES: "1"
+      NHANP_DAGCAP: "4"
+      NHANP_RUNCAP: "2"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ALERT_MODUS: "log"
+      NHANP_DOSSIER_MODUS: "uit"
+      NHANP_SAMENGESTELD_MODUS: "uit"
+      NHANP_BESLUITENLIJST_MODUS: "uit"
+      NHANP_VERSLAG_MODUS: "uit"
+      NHANP_PRIORITEIT_MODUS: "uit"
+      NHANP_ROOD_ROUTES: "uit"
+      NHANP_ROOD_AI_VETO: "0"
+      NHANP_VERHAAL_AI: "0"
+      NHANP_BEWIJS: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Installeer dependencies
+        working-directory: kern
+        run: npm install --no-audit --no-fund
+      - name: Firefox installeren als een bron die route gebruikt
+        working-directory: kern
+        shell: bash
+        run: |
+          if grep -R --include='*.json' -E '"ophaalroute"[[:space:]]*:[[:space:]]*"firefox"' "../gemeenten/$NHANP_GEMEENTE/bronnen" "../gemeenten/_regio/bronnen" >/dev/null 2>&1; then
+            npx playwright install --with-deps firefox
+          else
+            echo "Geen Firefox-route voor $NHANP_GEMEENTE; browserinstallatie overgeslagen."
+          fi
+      - name: NH-ANP live-run
+        working-directory: kern
+        run: node nh-anp.js
+      - name: Bewaar testdata als artefact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-run-data-${{ matrix.gemeente }}
+          path: data/${{ matrix.gemeente }}/
+          if-no-files-found: warn
+          retention-days: 1
