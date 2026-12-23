@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-22T12:02:36.924Z",
+  "bijgewerkt": "2026-12-23T11:48:56.187Z",
   "items": {
     "41f091e340": {
       "g": "41f091e340",
@@ -1409,6 +1409,83 @@
       "t": "2026-12-21T10:25:45.000Z",
       "c": null,
       "r": "GEM"
+    },
+    "f40b4b9c89": {
+      "g": "f40b4b9c89",
+      "u": "https://vng.nl/nieuws/tarieven-curatoren-bewindvoerders-en-mentoren-gepubliceerd",
+      "k": "Tarieven curatoren, bewindvoerders en mentoren stijgen per 1 januari 2027",
+      "bt": "Tarieven curatoren, bewindvoerders en mentoren gepubliceerd",
+      "b": "vng-nieuws",
+      "n": "VNG",
+      "t": "2026-12-22T15:42:24.000Z",
+      "c": null,
+      "r": "GEM"
+    },
+    "2dc0550d9a": {
+      "g": "2dc0550d9a",
+      "u": "https://vng.nl/nieuws/woo-documenten-publiceren-via-het-handmatig-aanleverloket",
+      "k": "Ongeveer 15 organisaties melden zich aan voor Handmatig Aanleverloket Woo-documenten",
+      "bt": "Woo-documenten publiceren via het Handmatig Aanleverloket",
+      "b": "vng-nieuws",
+      "n": "VNG",
+      "t": "2026-12-22T13:34:19.000Z",
+      "c": null,
+      "r": "GEM"
+    },
+    "45f66f3c00": {
+      "g": "45f66f3c00",
+      "u": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/45_000_beschikbaar_voor_groene_vrijwilligersprojecten_Betrekken_bij_Groen_Fonds_2027",
+      "k": "Provincie stelt 45.000 euro beschikbaar voor groene vrijwilligersprojecten",
+      "bt": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027",
+      "b": "nh-actueel",
+      "n": "Provincie Noord-Holland — Actueel",
+      "t": "2026-12-22T13:28:40.000Z",
+      "c": "45f66f3c00",
+      "r": "PRV"
+    },
+    "fd933035f2": {
+      "g": "fd933035f2",
+      "u": "https://vng.nl/nieuws/conceptoverzicht-waarderingen-en-bewaartermijnen-2027",
+      "k": "VNG publiceert conceptoverzicht waarderingen en bewaartermijnen 2027",
+      "bt": "Conceptoverzicht waarderingen en bewaartermijnen 2027",
+      "b": "vng-nieuws",
+      "n": "VNG",
+      "t": "2026-12-22T12:34:27.000Z",
+      "c": null,
+      "r": "GEM"
+    },
+    "224552b207": {
+      "g": "224552b207",
+      "u": "https://vng.nl/nieuws/nieuwe-handreiking-ondersteunt-bij-aanwijzing-lokale-omroep",
+      "k": "VNG ontwikkelt handreiking ter ondersteuning bij aanwijzing lokale omroep",
+      "bt": "Nieuwe handreiking ondersteunt bij aanwijzing lokale omroep",
+      "b": "vng-nieuws",
+      "n": "VNG",
+      "t": "2026-12-22T10:53:00.000Z",
+      "c": null,
+      "r": "GEM"
+    },
+    "1a5a81dd42": {
+      "g": "1a5a81dd42",
+      "u": "https://www.landschapnoordholland.nl/nieuws/terugblik-14e-noord-hollandse-natuurdag",
+      "k": "Veertiende Noord-Hollandse Natuurdag trekt ongeveer 350 bezoekers in Amsterdam",
+      "bt": "Terugblik 14e Noord-Hollandse Natuurdag",
+      "b": "landschapnoordholland-nieuws",
+      "n": "landschapnoordholland-nieuws",
+      "t": "2026-12-21T23:00:00.000Z",
+      "c": null,
+      "r": "CUL"
+    },
+    "86abeff038": {
+      "g": "86abeff038",
+      "u": "https://www.landschapnoordholland.nl/nieuws/eur45000-beschikbaar-voor-groene-vrijwilligersprojecten",
+      "k": "Provincie Noord-Holland stelt 45.000 euro beschikbaar voor groene vrijwilligersprojecten",
+      "bt": "€45.000 beschikbaar voor groene vrijwilligersprojecten",
+      "b": "landschapnoordholland-nieuws",
+      "n": "landschapnoordholland-nieuws",
+      "t": "2026-12-21T23:00:00.000Z",
+      "c": "45f66f3c00",
+      "r": "PRV"
     }
   }
 }

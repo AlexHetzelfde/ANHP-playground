@@ -1,301 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-6f86b2c07d": {
-      "id": "s-6f86b2c07d",
-      "versie": 2,
-      "kop": "Vishandel Plat kan zeven maanden langer op Zuiderhout blijven",
-      "alineas": [
-        "Vishandel Plat kan zeven maanden langer op de huidige standplaats op Zuiderhout blijven dan eerder werd gevreesd. Het huurcontract met bouwmarkt Praxis loopt nog door tot januari of februari.",
-        "Naast Praxis sluit ook een nabijgelegen vestiging van Leen Bakker, waarna de toekomst van beide winkelpanden onbekend is. De viszaak bedient al twee decennia klanten op het bedrijventerrein en hoopt met medewerking van de gemeente op de huidige plek te blijven of een standplaats in de directe omgeving te krijgen."
-      ],
-      "tekst": "Vishandel Plat kan zeven maanden langer op de huidige standplaats op Zuiderhout blijven dan eerder werd gevreesd. Het huurcontract met bouwmarkt Praxis loopt nog door tot januari of februari.\n\nNaast Praxis sluit ook een nabijgelegen vestiging van Leen Bakker, waarna de toekomst van beide winkelpanden onbekend is. De viszaak bedient al twee decennia klanten op het bedrijventerrein en hoopt met medewerking van de gemeente op de huidige plek te blijven of een standplaats in de directe omgeving te krijgen.",
-      "rubriek": "VER",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
-          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout",
-          "datum": "2026-12-12T12:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/vishandel-plat-blijft-voorlopig-op-zuiderhout/",
-          "titel": "Vishandel Plat blijft voorlopig op Zuiderhout",
-          "datum": "2026-12-12T12:31:12.000Z"
-        }
-      ],
-      "eerste": "2026-12-12T12:00:00.000Z",
-      "laatste": "2026-12-12T12:31:12.000Z",
-      "aangemaaktOp": "2026-12-14T08:19:29.919Z",
-      "bijgewerktOp": "2026-12-16T10:00:49.890Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-275e633a21": {
-      "id": "s-275e633a21",
-      "versie": 1,
-      "kop": "Gemeente Zaanstad verleent vergunning voor kappen van 78 bomen in Westerkoog",
-      "alineas": [
-        "B&W van Zaanstad heeft een omgevingsvergunning verleend voor het kappen van 78 bomen aan De Wildeman en De Glazenmaker op de rondweg in Westerkoog. De vergunning is op 9 december verzonden. De bomenkap staat gepland voor februari 2027 en maakt deel uit van de herinrichting van de rondweg.",
-        "Van de bomen worden er zeven verplant en er worden 76 bomen herplant. Belanghebbenden kunnen binnen zes weken vanaf 9 december een bezwaarschrift indienen. Vijftien bewoners en Stichting Verkeersveilig & Gezond Westerkoog maken zich onder meer zorgen over de verkeersveiligheid en lopend natuuronderzoek."
-      ],
-      "tekst": "B&W van Zaanstad heeft een omgevingsvergunning verleend voor het kappen van 78 bomen aan De Wildeman en De Glazenmaker op de rondweg in Westerkoog. De vergunning is op 9 december verzonden. De bomenkap staat gepland voor februari 2027 en maakt deel uit van de herinrichting van de rondweg.\n\nVan de bomen worden er zeven verplant en er worden 76 bomen herplant. Belanghebbenden kunnen binnen zes weken vanaf 9 december een bezwaarschrift indienen. Vijftien bewoners en Stichting Verkeersveilig & Gezond Westerkoog maken zich onder meer zorgen over de verkeersveiligheid en lopend natuuronderzoek.",
-      "rubriek": "GEM",
-      "bronnen": [
-        {
-          "bronId": "rodi-zaanstad",
-          "bronNaam": "Rodi",
-          "url": "https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
-          "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerkoog",
-          "datum": "2026-12-14T10:51:00.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
-          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?",
-          "datum": "2026-12-14T23:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-14T10:51:00.000Z",
-      "laatste": "2026-12-14T23:00:00.000Z",
-      "aangemaaktOp": "2026-12-15T14:00:49.969Z",
-      "bijgewerktOp": "2026-12-15T14:00:49.969Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-cda6f573f9": {
-      "id": "s-cda6f573f9",
-      "versie": 1,
-      "kop": "Anouk Hoogendijk verrast inloophuis De Bron in Poelenburg met Geluksbus",
-      "alineas": [
-        "Oud-profvoetbalster Anouk Hoogendijk heeft op 15 december namens de Staatsloterij Geluksbus en het Kansfonds een bezoek gebracht aan inloophuis De Bron in Poelenburg. De vrijwilligers van de ontmoetingsplek ontvingen daarbij een nieuwe vaatwasser en een telefoon.",
-        "Coördinator Annemarie van Amerongen wil dat De Bron wordt opgenomen in de buurthuisregeling van de gemeente Zaanstad. Wethouder Rob Karst heeft toegezegd dat Zaanstad in 2028 en 2029 geld aan het inloophuis overmaakt, maar het exacte bedrag is nog onbekend."
-      ],
-      "tekst": "Oud-profvoetbalster Anouk Hoogendijk heeft op 15 december namens de Staatsloterij Geluksbus en het Kansfonds een bezoek gebracht aan inloophuis De Bron in Poelenburg. De vrijwilligers van de ontmoetingsplek ontvingen daarbij een nieuwe vaatwasser en een telefoon.\n\nCoördinator Annemarie van Amerongen wil dat De Bron wordt opgenomen in de buurthuisregeling van de gemeente Zaanstad. Wethouder Rob Karst heeft toegezegd dat Zaanstad in 2028 en 2029 geld aan het inloophuis overmaakt, maar het exacte bedrag is nog onbekend.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/anouk-hoogendijk-met-cadeaus-op-bezoek-bij-inloophuis-de-bron",
-          "titel": "Anouk Hoogendijk met cadeaus op bezoek bij inloophuis De Bron",
-          "datum": "2026-12-15T16:30:00.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/staatsloterij-geluksbus-rijdt-langs-bij-inloophuis-de-bron-in-poelenburg/",
-          "titel": "Staatsloterij Geluksbus rijdt langs bij inloophuis De Bron in Poelenburg",
-          "datum": "2026-12-15T23:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-15T16:30:00.000Z",
-      "laatste": "2026-12-15T23:00:00.000Z",
-      "aangemaaktOp": "2026-12-16T08:00:52.091Z",
-      "bijgewerktOp": "2026-12-16T08:00:52.091Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-8907169f31": {
-      "id": "s-8907169f31",
-      "versie": 1,
-      "kop": "Provincie neemt permanente kruising N203 bij Marslaan in Krommenie mee in ontwerp",
-      "alineas": [
-        "De provincie Noord-Holland neemt een permanente kruising bij de Marslaan in Krommenie mee in de verdere uitwerking van het ontwerp voor de N203. Daardoor kan een tijdelijke bouwaansluiting mogelijk worden omgezet in een volledige aansluiting. De provincie en de gemeente Zaanstad moeten nog wel afspraken maken over de verdeling van de kosten.",
-        "Zaanstad is als bevoegd gezag verantwoordelijk voor de benodigde procedures, onderzoeken, overleg met de omgeving en de aansluiting op het lokale wegennet. Een eventuele onderdoorgang voor verkeer bij het Vlietsend wordt niet in het project opgenomen, omdat meenemen daarvan de realisatie volgens Gedeputeerde Staten met enkele jaren zou vertragen."
-      ],
-      "tekst": "De provincie Noord-Holland neemt een permanente kruising bij de Marslaan in Krommenie mee in de verdere uitwerking van het ontwerp voor de N203. Daardoor kan een tijdelijke bouwaansluiting mogelijk worden omgezet in een volledige aansluiting. De provincie en de gemeente Zaanstad moeten nog wel afspraken maken over de verdeling van de kosten.\n\nZaanstad is als bevoegd gezag verantwoordelijk voor de benodigde procedures, onderzoeken, overleg met de omgeving en de aansluiting op het lokale wegennet. Een eventuele onderdoorgang voor verkeer bij het Vlietsend wordt niet in het project opgenomen, omdat meenemen daarvan de realisatie volgens Gedeputeerde Staten met enkele jaren zou vertragen.",
-      "rubriek": "VER",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/provincie-ziet-meerwaarde-permanente-kruising-n203-marslaan",
-          "titel": "Provincie ziet meerwaarde permanente kruising N203 - Marslaan",
-          "datum": "2026-12-15T13:30:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/provincie-ziet-kansen-vaste-kruising-n203-marslaan/",
-          "titel": "Provincie ziet kansen voor vaste kruising N203 en Marslaan",
-          "datum": "2026-12-15T14:03:22.000Z"
-        }
-      ],
-      "eerste": "2026-12-15T13:30:00.000Z",
-      "laatste": "2026-12-15T14:03:22.000Z",
-      "aangemaaktOp": "2026-12-16T08:00:52.091Z",
-      "bijgewerktOp": "2026-12-16T08:00:52.091Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-51ccb54ca7": {
-      "id": "s-51ccb54ca7",
-      "versie": 1,
-      "kop": "Provinciale subsidie voor restauratie Raadhuis Zaandijk en drie Zaanse kerken",
-      "alineas": [
-        "Vier Zaanse rijksmonumenten krijgen dit jaar subsidie van de provincie Noord-Holland voor restauratiewerkzaamheden. Het voormalige raadhuis in Zaandijk ontvangt met een half miljoen euro het grootste bedrag. Daarnaast gaat er subsidie naar de Sint Odulphuskerk in Assendelft, de Bullekerk in Zaandam en een kerk in Westzaan.",
-        "In totaal verdeelt Noord-Holland bijna 4,7 miljoen euro over 38 rijksmonumenten die niet als woonhuis zijn gebouwd of gebruikt. De provincie wil met de regeling het behoud van erfgoed stimuleren, de werkgelegenheid ondersteunen en vakmanschap in de restauratiesector behouden."
-      ],
-      "tekst": "Vier Zaanse rijksmonumenten krijgen dit jaar subsidie van de provincie Noord-Holland voor restauratiewerkzaamheden. Het voormalige raadhuis in Zaandijk ontvangt met een half miljoen euro het grootste bedrag. Daarnaast gaat er subsidie naar de Sint Odulphuskerk in Assendelft, de Bullekerk in Zaandam en een kerk in Westzaan.\n\nIn totaal verdeelt Noord-Holland bijna 4,7 miljoen euro over 38 rijksmonumenten die niet als woonhuis zijn gebouwd of gebruikt. De provincie wil met de regeling het behoud van erfgoed stimuleren, de werkgelegenheid ondersteunen en vakmanschap in de restauratiesector behouden.",
-      "rubriek": "PRV",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/geld-voor-restauratie-drie-kerken-en-raadhuis-zaandijk",
-          "titel": "Geld voor restauratie drie kerken en Raadhuis Zaandijk",
-          "datum": "2026-12-14T11:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/subsidie-restauratie-kerken-raadhuis-zaandijk/",
-          "titel": "Subsidie voor drie kerken en Raadhuis Zaandijk",
-          "datum": "2026-12-14T11:30:36.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/half-miljoen-euro-voor-restauratie-voormalig-raadhuis-zaandijk/",
-          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk",
-          "datum": "2026-12-14T23:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-14T11:00:00.000Z",
-      "laatste": "2026-12-14T23:00:00.000Z",
-      "aangemaaktOp": "2026-12-16T08:00:52.091Z",
-      "bijgewerktOp": "2026-12-16T08:00:52.091Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-8ea7cf340d": {
-      "id": "s-8ea7cf340d",
-      "versie": 1,
-      "kop": "Stichting S4R start petitie voor volledige nachtsluiting Schiphol",
-      "alineas": [
-        "Stichting S4R is een petitie gestart voor een volledige nachtsluiting van Schiphol tussen 23.00 en 07.00 uur. De organisatie reageert daarmee op plannen in het coalitieakkoord, waarin staat dat de luchthaven in 2030 tussen die uren 50 procent stiller moet worden en een sluiting tussen 00.00 en 05.00 uur wordt genoemd. Volgens de stichting leidt een halvering van de geluidsproductie niet automatisch tot minder slaapverstoring voor omwonenden.",
-        "Volgens cijfers waar de organisatie naar verwijst, valt in 2025 ongeveer vier op de vijf nachtvluchten buiten de sluiting van 00.00 tot 05.00 uur. S4R wil daarom dat de geluidsvermindering boven op de normale vlootvernieuwing komt en vraagt om duidelijkheid of de nachtsluiting daadwerkelijk wordt ingevoerd."
-      ],
-      "tekst": "Stichting S4R is een petitie gestart voor een volledige nachtsluiting van Schiphol tussen 23.00 en 07.00 uur. De organisatie reageert daarmee op plannen in het coalitieakkoord, waarin staat dat de luchthaven in 2030 tussen die uren 50 procent stiller moet worden en een sluiting tussen 00.00 en 05.00 uur wordt genoemd. Volgens de stichting leidt een halvering van de geluidsproductie niet automatisch tot minder slaapverstoring voor omwonenden.\n\nVolgens cijfers waar de organisatie naar verwijst, valt in 2025 ongeveer vier op de vijf nachtvluchten buiten de sluiting van 00.00 tot 05.00 uur. S4R wil daarom dat de geluidsvermindering boven op de normale vlootvernieuwing komt en vraagt om duidelijkheid of de nachtsluiting daadwerkelijk wordt ingevoerd.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/stiller-vliegen-betekent-niet-automatisch-minder-slaapverstoring",
-          "titel": "'Stiller vliegen betekent niet automatisch minder slaapverstoring'",
-          "datum": "2026-12-14T12:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/stiller-vliegen-niet-automatisch-minder-slaapverstoring/",
-          "titel": "Stiller vliegen betekent niet automatisch minder slaapverstoring",
-          "datum": "2026-12-14T12:30:52.000Z"
-        }
-      ],
-      "eerste": "2026-12-14T12:00:00.000Z",
-      "laatste": "2026-12-14T12:30:52.000Z",
-      "aangemaaktOp": "2026-12-16T09:00:48.075Z",
-      "bijgewerktOp": "2026-12-16T09:00:48.075Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-0619e91ebc": {
-      "id": "s-0619e91ebc",
-      "versie": 1,
-      "kop": "Aanpak Zaanse vergunningplicht voor glazenwassers op landelijke agenda",
-      "alineas": [
-        "De aanpak van malafide glazenwassers via een vergunningplicht in Zaandam Oost staat landelijk op de agenda bij een speciale fenomeentafel in opdracht van de minister van Justitie en Veiligheid. Burgemeester Jan Hamming zet in op landelijke wetgeving en samenwerking met andere overheidsinstanties, omdat glazenwassers over gemeentegrenzen heen werken en de lokale regels beperkt blijven tot Zaanstad.",
-        "Sinds de invoering op 1 juli 2024 ontving Zaanstad 138 vergunningaanvragen, waarvan er 75 zijn verleend, zeven geweigerd en drie nog in behandeling zijn. De juridische houdbaarheid van het stelsel wordt momenteel nog door de rechter beoordeeld naar aanleiding van dwangsommen die de gemeente oplegde aan overtreders."
-      ],
-      "tekst": "De aanpak van malafide glazenwassers via een vergunningplicht in Zaandam Oost staat landelijk op de agenda bij een speciale fenomeentafel in opdracht van de minister van Justitie en Veiligheid. Burgemeester Jan Hamming zet in op landelijke wetgeving en samenwerking met andere overheidsinstanties, omdat glazenwassers over gemeentegrenzen heen werken en de lokale regels beperkt blijven tot Zaanstad.\n\nSinds de invoering op 1 juli 2024 ontving Zaanstad 138 vergunningaanvragen, waarvan er 75 zijn verleend, zeven geweigerd en drie nog in behandeling zijn. De juridische houdbaarheid van het stelsel wordt momenteel nog door de rechter beoordeeld naar aanleiding van dwangsommen die de gemeente oplegde aan overtreders.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/aanpak-glazenwassers-nu-landelijk-op-tafel-na-zaanse-primeur",
-          "titel": "Aanpak glazenwassers nu landelijk op tafel na Zaanse primeur",
-          "datum": "2026-12-13T09:58:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/zaanse-vergunningplicht-glazenwassers-landelijk-besproken/",
-          "titel": "Zaanse vergunningplicht glazenwassers landelijk besproken",
-          "datum": "2026-12-14T05:01:23.000Z"
-        }
-      ],
-      "eerste": "2026-12-13T09:58:00.000Z",
-      "laatste": "2026-12-14T05:01:23.000Z",
-      "aangemaaktOp": "2026-12-16T09:00:48.075Z",
-      "bijgewerktOp": "2026-12-16T09:00:48.075Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-97a6b62b04": {
-      "id": "s-97a6b62b04",
-      "versie": 1,
-      "kop": "Rosa blinddoekt 23 standbeelden in Zaanstad uit protest tegen cultuurbezuinigingen",
-      "alineas": [
-        "Politieke partij Rosa heeft op zondag 13 december 23 standbeelden in Zaanstad voorzien van een blinddoek uit protest tegen aangekondigde bezuinigingen op kunst en cultuur. De partij wil daarmee aandacht vragen voor de gevolgen van het gemeentelijke beleid voor de culturele sector.",
-        "Volgens de plannen wil het college in 2028 ruim 1,36 miljoen euro bezuinigen op cultuur, wat in 2029 en 2030 oploopt tot ruim 1,9 miljoen euro per jaar. Waar de bezuinigingen precies gaan vallen, is nog onduidelijk."
-      ],
-      "tekst": "Politieke partij Rosa heeft op zondag 13 december 23 standbeelden in Zaanstad voorzien van een blinddoek uit protest tegen aangekondigde bezuinigingen op kunst en cultuur. De partij wil daarmee aandacht vragen voor de gevolgen van het gemeentelijke beleid voor de culturele sector.\n\nVolgens de plannen wil het college in 2028 ruim 1,36 miljoen euro bezuinigen op cultuur, wat in 2029 en 2030 oploopt tot ruim 1,9 miljoen euro per jaar. Waar de bezuinigingen precies gaan vallen, is nog onduidelijk.",
-      "rubriek": "CUL",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/actie-van-rosa-tegen-blindheid-college-voor-waarde-cultuur",
-          "titel": "Actie van Rosa tegen 'blindheid' college voor waarde cultuur",
-          "datum": "2026-12-13T14:00:00.000Z"
-        },
-        {
-          "bronId": "zaansactueel",
-          "bronNaam": "zaansactueel",
-          "url": "https://zaansactueel.nl/nieuws/rosa-blinddoekt-23-standbeelden-uit-protest-tegen-cultuurbezuinigingen/",
-          "titel": "ROSA blinddoekt 23 standbeelden uit protest tegen cultuurbezuinigingen",
-          "datum": "2026-12-13T15:00:25.000Z"
-        }
-      ],
-      "eerste": "2026-12-13T14:00:00.000Z",
-      "laatste": "2026-12-13T15:00:25.000Z",
-      "aangemaaktOp": "2026-12-16T09:00:48.075Z",
-      "bijgewerktOp": "2026-12-16T09:00:48.075Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-5bddb01a61": {
-      "id": "s-5bddb01a61",
-      "versie": 1,
-      "kop": "Eenrichtingsverkeer voor gemotoriseerd verkeer op Ebbehout in Zaandam",
-      "alineas": [
-        "De gemeente Zaanstad stelt eenrichtingsverkeer in voor gemotoriseerd verkeer op de Ebbehout in Zaandam. Volgens de gemeente is de straat erg smal en is het niet langer verantwoord dat het autoverkeer er in beide richtingen rijdt.",
-        "De maatregel geldt niet voor fietsers en bromfietsers, die de straat in beide richtingen kunnen blijven gebruiken. Wanneer het eenrichtingsverkeer ingaat staat niet in het besluit vermeld. Belanghebbenden hebben zes weken de tijd om bezwaar te maken tegen het verkeersbesluit."
-      ],
-      "tekst": "De gemeente Zaanstad stelt eenrichtingsverkeer in voor gemotoriseerd verkeer op de Ebbehout in Zaandam. Volgens de gemeente is de straat erg smal en is het niet langer verantwoord dat het autoverkeer er in beide richtingen rijdt.\n\nDe maatregel geldt niet voor fietsers en bromfietsers, die de straat in beide richtingen kunnen blijven gebruiken. Wanneer het eenrichtingsverkeer ingaat staat niet in het besluit vermeld. Belanghebbenden hebben zes weken de tijd om bezwaar te maken tegen het verkeersbesluit.",
-      "rubriek": "VER",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/ebbehout-met-eenrichtingsverkeer-voor-gemotoriseerd-verkeer",
-          "titel": "Ebbehout met eenrichtingsverkeer voor gemotoriseerd verkeer",
-          "datum": "2026-12-12T16:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/ebbehout-eenrichtingsverkeer-gemotoriseerd-verkeer/",
-          "titel": "Ebbehout krijgt eenrichtingsverkeer voor auto’s",
-          "datum": "2026-12-12T16:42:42.000Z"
-        }
-      ],
-      "eerste": "2026-12-12T16:00:00.000Z",
-      "laatste": "2026-12-12T16:42:42.000Z",
-      "aangemaaktOp": "2026-12-16T10:00:49.890Z",
-      "bijgewerktOp": "2026-12-16T10:00:49.890Z",
-      "model": "gemini-3.6-flash"
-    },
     "s-5a0ba8ec09": {
       "id": "s-5a0ba8ec09",
       "versie": 1,
@@ -771,6 +476,38 @@
       "aangemaaktOp": "2026-12-22T12:02:50.563Z",
       "bijgewerktOp": "2026-12-22T12:02:50.563Z",
       "model": "gemini-3.8-flash"
+    },
+    "s-2688004b64": {
+      "id": "s-2688004b64",
+      "versie": 1,
+      "kop": "Burgemeester sluit berging en appartement in Zaandam na drugsvondsten",
+      "alineas": [
+        "De burgemeester heeft in Zaandam een berging aan de Klaverweg en een appartement aan Aan de Vaart gesloten na drugsvondsten. Aan de Klaverweg is op maandag 21 december een berging gesloten nadat er zeker 270 wikkels met vermoedelijk harddrugs en een handelshoeveelheid vapes werden ontdekt na een melding via Meld Misdaad Anoniem. Hoe lang deze berging dicht blijft, is nog niet bekend.",
+        "Het appartement aan Aan de Vaart is op dinsdag 22 december voor drie maanden gesloten, nadat de politie er op 11 november een hennepplantage met 76 planten aantrof. Tussen beide locaties is geen verband."
+      ],
+      "tekst": "De burgemeester heeft in Zaandam een berging aan de Klaverweg en een appartement aan Aan de Vaart gesloten na drugsvondsten. Aan de Klaverweg is op maandag 21 december een berging gesloten nadat er zeker 270 wikkels met vermoedelijk harddrugs en een handelshoeveelheid vapes werden ontdekt na een melding via Meld Misdaad Anoniem. Hoe lang deze berging dicht blijft, is nog niet bekend.\n\nHet appartement aan Aan de Vaart is op dinsdag 22 december voor drie maanden gesloten, nadat de politie er op 11 november een hennepplantage met 76 planten aantrof. Tussen beide locaties is geen verband.",
+      "rubriek": "112",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
+          "titel": "Drugs aan de Klaverweg, hennep Aan de Vaart",
+          "datum": "2026-12-21T23:00:00.000Z"
+        },
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/gemeente/hennepplantage-in-wooncomplex-drugs-en-vapes-in-berging",
+          "titel": "Hennepplantage in wooncomplex; drugs en vapes in berging",
+          "datum": "2026-12-22T16:00:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-21T23:00:00.000Z",
+      "laatste": "2026-12-22T16:00:00.000Z",
+      "aangemaaktOp": "2026-12-23T11:49:03.385Z",
+      "bijgewerktOp": "2026-12-23T11:49:03.385Z",
+      "model": "gemini-3.8-flash"
     }
   },
   "afgewezen": {
@@ -825,8 +562,20 @@
         "Oostzaan neemt extra maatregelen voor veilige jaarwisseling",
         "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht en cameratoezicht"
       ]
+    },
+    "https://regiozaanstad.nl/oorzaak-nieuwe-hobbel-zaanbrug-nog-onderzocht/|https://regiozaanstad.nl/werkgelegenheid-groeit-ruimte-bedrijven-krimpt/|https://www.deorkaan.nl/the-city-zaandam-nadert-voltooiing-bouwmarathon/|https://zaanstad.nieuws.nl/actueel/oorzaak-teruggekeerde-hobbel-bij-zaanbrug-nog-in-onderzoek|https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer": {
+      "op": "2026-12-23T11:49:03.385Z",
+      "permanent": true,
+      "reden": "De aangeleverde stukken gaan over uiteenlopende onderwerpen, waaronder een verzakking bij de Zaanbrug, werkgelegenheid op bedrijventerreinen, horeca bij Zwaansmeer en een nieuwbouwproject in Zaandam.",
+      "koppen": [
+        "Oorzaak teruggekeerde hobbel bij Zaanbrug nog in onderzoek",
+        "Werkgelegenheid groeit, maar ruimte voor bedrijven krimpt",
+        "Oorzaak nieuwe hobbel bij Zaanbrug nog onderzocht",
+        "Foodtruck of mobiele horeca gezocht voor Zwaansmeer",
+        "The City (Zaandam) nadert voltooiing #bouwmarathon"
+      ]
     }
   },
-  "bijgewerkt": "2026-12-22T12:02:50.563Z",
+  "bijgewerkt": "2026-12-23T11:49:03.385Z",
   "modus": "schaduw"
 }

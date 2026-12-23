@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-22T12:02:38.278Z",
+  "gegenereerdOp": "2026-12-23T11:48:58.546Z",
   "alertModus": "log",
   "bronnen": {
     "haarlem-nieuws-en-mededelingen": {
-      "laatsteScrape": "2026-12-22T12:02:38.278Z",
+      "laatsteScrape": "2026-12-23T11:48:58.546Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:52.381Z",
@@ -28,20 +28,22 @@
         "snelheid": 0,
         "nieuw48u": 1
       },
-      "gevonden": 10,
+      "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2026-12-22T12:02:38.278Z",
-        "uitkomst": "berichten-gevonden",
-        "ruweBerichten": 10,
-        "pogingen": 1,
-        "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51052314820",
+        "laatstePoging": "2026-12-23T11:48:58.546Z",
+        "uitkomst": "scrape-fout",
+        "ruweBerichten": 0,
+        "pogingen": 2,
+        "meldingen": [
+          "Generieke lijst-scraper mislukt: fetch failed — oorzaak: AggregateError [ETIMEDOUT]"
+        ],
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51324674353",
         "verwerking": {
-          "opgehaald": 10,
-          "uniekNaSamenvoegen": 10,
-          "naAgendaFilter": 10,
-          "binnenPublicatievenster": 1,
-          "naToekomstfilter": 1,
+          "opgehaald": 0,
+          "uniekNaSamenvoegen": 0,
+          "naAgendaFilter": 0,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
           "detailNodig": 0,
           "detailBinnenLimiet": 0,
           "inBerichtplanning": 0,
@@ -54,10 +56,11 @@
         "url": "https://haarlem.nl/noodfonds-energie-open-op-4-januari-2027",
         "tijd": "2026-12-21T12:00:00.000Z"
       },
-      "opeenvolgendLeeg": 0,
-      "opeenvolgendFout": 0,
+      "pogingen": 2,
+      "opeenvolgendLeeg": 1,
+      "opeenvolgendFout": 1,
       "laatsteFout": {
-        "tijd": "2026-12-21T16:01:10.266Z",
+        "tijd": "2026-12-23T11:48:58.546Z",
         "bericht": "Generieke lijst-scraper mislukt: fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
         "duurSec": null
       }
@@ -65,7 +68,7 @@
   },
   "bronnenZonderRubriek": [],
   "gemini": {
-    "dag": "2026-12-22",
+    "dag": "2026-12-23",
     "gebruikt": 0,
     "wachtTot": null,
     "modellen": {
@@ -212,7 +215,7 @@
       "bijgewerkt": 0,
       "behouden": 1,
       "verdwenen": 0,
-      "verlopen": 1,
+      "verlopen": 0,
       "uitBerichten": 0,
       "uitCamera": 0,
       "dubbelVerwijderd": 0,
@@ -257,7 +260,7 @@
       "fouten": 0,
       "mislukt": 0,
       "geenTekst": 0,
-      "verlopen": 2,
+      "verlopen": 1,
       "aiReden": null,
       "nogOpen": 0
     },
@@ -291,9 +294,9 @@
       "tekstDekkingPct": 100,
       "stukken": 57,
       "bewijsStukken": 0,
-      "kandidaten": 2,
-      "metAnker": 1,
-      "zonderAnker": 1,
+      "kandidaten": 0,
+      "metAnker": 0,
+      "zonderAnker": 0,
       "afgelast": 0,
       "dubbel": 0,
       "tau": 0.5,
@@ -307,8 +310,8 @@
       },
       "rood": 0,
       "verhalen": {
-        "stukken": 47,
-        "verhalen": 47,
+        "stukken": 46,
+        "verhalen": 46,
         "metMeerStukken": 0,
         "bijgesneden": 0,
         "teGroot": 0,

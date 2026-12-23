@@ -1,21 +1,128 @@
 {
-  "gegenereerdOp": "2026-12-22T12:02:50.563Z",
+  "gegenereerdOp": "2026-12-23T11:49:03.385Z",
   "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 600,
-    "verhalen": 431,
-    "metMeerStukken": 83,
+    "stukken": 652,
+    "verhalen": 456,
+    "metMeerStukken": 97,
     "bijgesneden": 2,
     "teGroot": 0,
-    "aiGevraagd": 18,
-    "aiBanden": 0,
-    "metRoute": 4,
-    "nieuwRood": 0,
-    "zonderDoel": 1,
-    "routeRood": 4
+    "aiGevraagd": 24,
+    "aiBanden": 1,
+    "metRoute": 5,
+    "nieuwRood": 1,
+    "zonderDoel": 0,
+    "routeRood": 5
   },
   "verhalen": [
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
+      "kop": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-15T23:00:00.000Z",
+        "laatste": "2026-12-23T11:49:03.385Z"
+      },
+      "routes": [
+        {
+          "route": "uitkomst",
+          "reden": "Uitkomst: Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4 december 2026; eerder 2 stukken in 2 media (Zaanstad.nieuws.nl, regiozaanstad)",
+          "doel": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c"
+        },
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 8 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": "gepland",
+          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarde…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T13:00:00.000Z",
+          "type": null,
+          "titel": "Foodtruck of mobiele horeca gezocht voor Zwaansmeer"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/mobiele-horeca-gezocht-zwaansmeer-uitgeest/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-22T13:30:53.000Z",
+          "type": null,
+          "titel": "Mobiele horeca gezocht voor Zwaansmeer in Uitgeest"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-23T11:49:03.385Z",
+          "type": "uitkomst",
+          "titel": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/illegale-kamerverhuur-aan-weverstraat-eigenaar-verliest-hoger-beroep/",
+      "kop": "Illegale kamerverhuur aan Weverstraat: eigenaar verliest hoger beroep",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-08T23:00:00.000Z",
+        "laatste": "2026-12-22T15:34:03.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/illegale-kamerverhuur-aan-weverstraat-eigenaar-verliest-hoger-beroep/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Illegale kamerverhuur aan Weverstraat: eigenaar verliest hoger beroep"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/pandjesbaas-vangt-bot-bij-rvs-regels-negeren-kost-geld",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-12T14:00:00.000Z",
+          "type": null,
+          "titel": "Pandjesbaas vangt bot bij RvS: regels negeren kost geld"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/kamerverhuur-wormerveer-gaat-door-ondanks-uitspraak-rvs",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T15:00:00.000Z",
+          "type": null,
+          "titel": "Kamerverhuur Wormerveer gaat door ondanks uitspraak RvS"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/kamerverhuur-wormerveer-blijft-ondanks-uitspraak-doorgaan/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-22T15:34:03.000Z",
+          "type": null,
+          "titel": "Kamerverhuur Wormerveer blijft ondanks uitspraak doorgaan"
+        }
+      ]
+    },
     {
       "id": "a:e6273eef19",
       "kop": "Sluiting woning in Assendelft na aantreffen verdovende middelen",
@@ -34,11 +141,6 @@
           "route": "gepland",
           "reden": "Gepland: Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maande… op 23 december; 5 stukken in 2 media (Zaanstad.nieuws.nl, De Orkaan)",
           "doel": "a:e6273eef19"
-        },
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 11 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
         }
       ],
       "leden": [
@@ -90,115 +192,6 @@
           "datum": "2026-12-21T13:00:59.462Z",
           "type": null,
           "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
-      "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
-      "meting": {
-        "stukken": 4,
-        "media": 4,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 3,
-        "eerste": "2026-12-17T09:13:00.000Z",
-        "laatste": "2026-12-20T14:00:49.316Z"
-      },
-      "routes": [
-        {
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 27 uur (Zaanstad.nieuws.nl, regiozaanstad, De Orkaan)",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-17T09:13:00.000Z",
-          "type": null,
-          "titel": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaand…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/meester-klokkengieter-live-aan-het-werk-op-de-burcht",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-19T10:53:00.000Z",
-          "type": null,
-          "titel": "Meester klokkengieter live aan het werk op de Burcht"
-        },
-        {
-          "k": "n:https://regiozaanstad.nl/klokkengieter-de-burcht-zaandam-nieuw-carillon/",
-          "bron": "regiozaanstad",
-          "datum": "2026-12-19T11:01:26.000Z",
-          "type": null,
-          "titel": "Klokkengieter werkt op De Burcht aan nieuw carillon"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/uniek-moment-klokkengieten-op-de-burcht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T14:00:49.316Z",
-          "type": null,
-          "titel": "‘Uniek moment’: klokkengieten op De Burcht!"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
-      "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-21T15:00:49.754Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 15 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/292bfa3c-7546-491e-9837-87cbaf3ca6ef",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Uitkomst onderzoek Autoriteit Persoonsgegevens"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/41edb488-00ad-4c07-8e05-82e679735a81",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Uitkomst onderzoek Autoriteit Persoonsgegevens"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/tik-op-de-vingers-van-autoriteit-persoonsgegevens",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-08T13:43:00.000Z",
-          "type": null,
-          "titel": "Tik op de vingers van Autoriteit Persoonsgegevens"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanse-bijstandsschandpaal-vier-mensen-meldden-zich-na-publicatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-21T15:00:49.754Z",
-          "type": null,
-          "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
         }
       ]
     },
@@ -261,6 +254,57 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
+      "kop": "Opening Oostzijde bij Peperstraat weekje uitgesteld",
+      "meting": {
+        "stukken": 4,
+        "media": 1,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 4,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-23T11:49:03.385Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Kruising Peperstraat – Oostzijde weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fietsersbond-bezorgd-over-nieuwe-verkeerssituatie-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-23T11:49:03.385Z",
+          "type": null,
+          "titel": "Fietsersbond bezorgd over nieuwe verkeerssituatie Savornin Lohmanstra…"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/0a11fa62-9ef8-4328-806c-be1eeb2346f4",
       "kop": "Jaarwisseling 2026-2027",
       "meting": {
@@ -286,7 +330,7 @@
           "k": "n:https://www.zaanstad.nl/pers/persbericht-zaanstad-bereidt-zich-voor-op-eerste-jaarwisseling-met-vuurwerkverbod",
           "bron": "zaanstad-gemeente-pers",
           "datum": "2026-12-16T00:00:00.000Z",
-          "type": "gepland",
+          "type": null,
           "titel": "Persbericht: Zaanstad bereidt zich voor op eerste jaarwisseling met v…"
         },
         {
@@ -355,6 +399,51 @@
       ]
     },
     {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+      "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
+      "meting": {
+        "stukken": 4,
+        "media": 4,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-12-17T09:13:00.000Z",
+        "laatste": "2026-12-20T14:00:49.316Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-17T09:13:00.000Z",
+          "type": null,
+          "titel": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaand…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/meester-klokkengieter-live-aan-het-werk-op-de-burcht",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-19T10:53:00.000Z",
+          "type": null,
+          "titel": "Meester klokkengieter live aan het werk op de Burcht"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/klokkengieter-de-burcht-zaandam-nieuw-carillon/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-19T11:01:26.000Z",
+          "type": null,
+          "titel": "Klokkengieter werkt op De Burcht aan nieuw carillon"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/uniek-moment-klokkengieten-op-de-burcht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T14:00:49.316Z",
+          "type": null,
+          "titel": "‘Uniek moment’: klokkengieten op De Burcht!"
+        }
+      ]
+    },
+    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
       "kop": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerkoog",
       "meting": {
@@ -387,7 +476,7 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f7aa0447-81ca-491e-b6d6-018fed315d6f",
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-14T23:00:00.000Z",
-          "type": "uitkomst",
+          "type": null,
           "titel": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerko…"
         },
         {
@@ -429,7 +518,7 @@
         "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 3,
+        "dagen": 2,
         "eerste": "2026-12-15T12:30:00.000Z",
         "laatste": "2026-12-17T12:01:42.000Z"
       },
@@ -452,7 +541,7 @@
         {
           "k": "n:https://www.deorkaan.nl/raad-van-state-twaalf-appartementen-krommenie-mogen-komen/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T16:00:45.872Z",
+          "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Raad van State: twaalf appartementen Krommenie mogen komen"
         },
@@ -518,6 +607,44 @@
       ]
     },
     {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515200/annas-huis-ontvangt-eerste-cheque-van-zaan-de-wandel-zonder-hen-kunnen-we-niet-bestaan",
+      "kop": "Anna’s Huis ontvangt eerste cheque van Zaan de Wandel: ‘Zonder hen kunnen we niet bestaan’",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-10T09:35:00.000Z",
+        "laatste": "2026-12-23T05:00:18.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515200/annas-huis-ontvangt-eerste-cheque-van-zaan-de-wandel-zonder-hen-kunnen-we-niet-bestaan",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-10T09:35:00.000Z",
+          "type": null,
+          "titel": "Anna’s Huis ontvangt eerste cheque van Zaan de Wandel: ‘Zonder hen ku…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zaan-de-wandel-brengt-cheques-ter-waarde-van-135000-euro",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-23T03:00:00.000Z",
+          "type": null,
+          "titel": "[Z]aan de Wandel brengt cheques ter waarde van 135.000 euro"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/zaan-de-wandel-135000-euro-kankerzorg/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-23T05:00:18.000Z",
+          "type": null,
+          "titel": "[Z]aan de Wandel haalt 135.000 euro op voor kankerzorg"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
       "kop": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bestaan",
       "meting": {
@@ -526,8 +653,8 @@
         "mediaStukken": 3,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 1,
-        "eerste": "2026-12-16T14:00:47.099Z",
+        "dagen": 2,
+        "eerste": "2026-12-15T23:00:00.000Z",
         "laatste": "2026-12-16T16:03:05.000Z"
       },
       "routes": [],
@@ -535,7 +662,7 @@
         {
           "k": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T14:00:47.099Z",
+          "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bes…"
         },
@@ -781,7 +908,7 @@
         {
           "k": "n:https://www.deorkaan.nl/dz-en-rosa-willen-onafhankelijk-onderzoek-naar-pact/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T13:00:49.385Z",
+          "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "DZ en ROSA willen onafhankelijk onderzoek naar Pact"
         },
@@ -819,7 +946,7 @@
         "onafhankelijk": 3,
         "dagen": 4,
         "eerste": "2026-12-08T23:00:00.000Z",
-        "laatste": "2026-12-16T17:00:47.468Z"
+        "laatste": "2026-12-15T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -868,9 +995,61 @@
         {
           "k": "n:https://www.deorkaan.nl/rechter-fluit-zaanstad-terug-na-controle-interventieteam-zaandam-oost-op-glazenwasser/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T17:00:47.468Z",
+          "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Rechter fluit Zaanstad terug na controle Interventieteam Zaandam-Oost…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
+      "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-21T15:00:49.754Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/292bfa3c-7546-491e-9837-87cbaf3ca6ef",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Uitkomst onderzoek Autoriteit Persoonsgegevens"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/41edb488-00ad-4c07-8e05-82e679735a81",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Uitkomst onderzoek Autoriteit Persoonsgegevens"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/tik-op-de-vingers-van-autoriteit-persoonsgegevens",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-08T13:43:00.000Z",
+          "type": null,
+          "titel": "Tik op de vingers van Autoriteit Persoonsgegevens"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanse-bijstandsschandpaal-vier-mensen-meldden-zich-na-publicatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-21T15:00:49.754Z",
+          "type": null,
+          "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
         }
       ]
     },
@@ -885,7 +1064,7 @@
         "onafhankelijk": 2,
         "dagen": 4,
         "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-16T18:00:53.608Z"
+        "laatste": "2026-12-15T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -913,7 +1092,7 @@
         {
           "k": "n:https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T18:00:53.608Z",
+          "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt"
         }
@@ -1079,6 +1258,44 @@
       ]
     },
     {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
+      "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-10T16:00:00.000Z",
+        "laatste": "2026-12-18T10:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-10T16:00:00.000Z",
+          "type": null,
+          "titel": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven pos…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-12T12:00:00.000Z",
+          "type": null,
+          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vergunning-verleend-voor-vernieuwing-viskiosk-in-assendelft",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-18T10:30:00.000Z",
+          "type": null,
+          "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
+        }
+      ]
+    },
+    {
       "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
       "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan",
       "meting": {
@@ -1193,6 +1410,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
+      "kop": "Drugs aan de Klaverweg, hennep Aan de Vaart",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-21T23:00:00.000Z",
+        "laatste": "2026-12-22T16:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-21T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Drugs aan de Klaverweg, hennep Aan de Vaart"
+        },
+        {
+          "k": "n:https://www.zaanstad.nl/pers/twee-pandsluitingen-vanwege-drugsvondsten",
+          "bron": "zaanstad-gemeente-pers",
+          "datum": "2026-12-22T00:00:00.000Z",
+          "type": "incident",
+          "titel": "Twee pandsluitingen vanwege drugsvondsten"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/hennepplantage-in-wooncomplex-drugs-en-vapes-in-berging",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T16:00:00.000Z",
+          "type": null,
+          "titel": "Hennepplantage in wooncomplex; drugs en vapes in berging"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/nabrander-project-thorbeckeweg-in-meivakantie-2027",
       "kop": "Nabrander project Thorbeckeweg in mei(vakantie) 2027",
       "meting": {
@@ -1222,195 +1477,11 @@
           "titel": "Thorbeckeweg in 2027 ruim twee weken dicht"
         }
       ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/514583/lange-adem-en-doorzettingsvermogen-leveren-joost-kuipers-en-leon-hamming-uit-wormerveer-erepenning-op",
-      "kop": "Lange adem en doorzettingsvermogen leveren Joost Kuipers en Léon Hamming uit Wormerveer erepenning op",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-04T08:04:00.000Z",
-        "laatste": "2026-12-18T11:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514583/lange-adem-en-doorzettingsvermogen-leveren-joost-kuipers-en-leon-hamming-uit-wormerveer-erepenning-op",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-04T08:04:00.000Z",
-          "type": null,
-          "titel": "Lange adem en doorzettingsvermogen leveren Joost Kuipers en Léon Hamm…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/etalage-leegstaande-winkel-tijdelijk-visitekaartje-zaanbocht",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-18T11:30:00.000Z",
-          "type": null,
-          "titel": "Etalage leegstaande winkel tijdelijk visitekaartje Zaanbocht"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vernieuwde-en-vergrote-winkel-albert-heijn-open-in-wormerveer",
-      "kop": "Vernieuwde en vergrote winkel Albert Heijn open in Wormerveer",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-12-08T12:29:00.000Z",
-        "laatste": "2026-12-08T12:37:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vernieuwde-en-vergrote-winkel-albert-heijn-open-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-08T12:29:00.000Z",
-          "type": null,
-          "titel": "Vernieuwde en vergrote winkel Albert Heijn open in Wormerveer"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514895/albert-heijn-op-marktplein-in-wormerveer-is-weer-geopend-dit-is-er-veranderd",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-08T12:37:00.000Z",
-          "type": null,
-          "titel": "Albert Heijn op Marktplein in Wormerveer is weer geopend: dit is er v…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/onero-nieuwe-naam-drie-noord-hollandse-bergers",
-      "kop": "Onero nieuwe naam drie Noord-Hollandse bergers",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-08T12:10:00.000Z",
-        "laatste": "2026-12-20T09:01:11.195Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/onero-nieuwe-naam-drie-noord-hollandse-bergers",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-08T12:10:00.000Z",
-          "type": null,
-          "titel": "Onero nieuwe naam drie Noord-Hollandse bergers"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bergingsbedrijf-hoogwout-verder-als-onero/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T09:01:11.195Z",
-          "type": null,
-          "titel": "Bergingsbedrijf Hoogwout verder als Onero"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/garage-paltrok-al-weken-dicht-nu-dus-echt-failliet/",
-      "kop": "Garage Paltrok al weken dicht, nu dus echt failliet",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-08T23:00:00.000Z",
-        "laatste": "2026-12-11T13:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/garage-paltrok-al-weken-dicht-nu-dus-echt-failliet/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Garage Paltrok al weken dicht, nu dus echt failliet"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/garage-paltrok-in-zaandam-failliet-verklaard",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-11T13:30:00.000Z",
-          "type": null,
-          "titel": "Garage Paltrok in Zaandam failliet verklaard"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/al-600-winterjassen-binnen-bij-kledingbank-en-de-zeskanter",
-      "kop": "Al 600 winterjassen binnen bij Kledingbank en De Zeskanter",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-12-09T16:00:00.000Z",
-        "laatste": "2026-12-13T08:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/al-600-winterjassen-binnen-bij-kledingbank-en-de-zeskanter",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-09T16:00:00.000Z",
-          "type": null,
-          "titel": "Al 600 winterjassen binnen bij Kledingbank en De Zeskanter"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515288/kledingbank-zaanstreek-deelt-ruim-400-winterjassen-uit-en-hoopt-op-laatste-250-donaties",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-13T08:30:00.000Z",
-          "type": null,
-          "titel": "Kledingbank Zaanstreek deelt ruim 400 winterjassen uit en hoopt op la…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/kolksloot-bij-oostzaan-in-beeld-als-plek-voor-nieuwe-wijk",
-      "kop": "Kolksloot bij Oostzaan in beeld als plek voor nieuwe wijk",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-12-10T16:00:00.000Z",
-        "laatste": "2026-12-10T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/kolksloot-bij-oostzaan-in-beeld-als-plek-voor-nieuwe-wijk",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T16:00:00.000Z",
-          "type": null,
-          "titel": "Kolksloot bij Oostzaan in beeld als plek voor nieuwe wijk"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/127-woningen-aan-de-kolksloot-in-oostzaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "127 woningen aan de Kolksloot in Oostzaan"
-        }
-      ]
     }
   ],
-  "aiVeto": {},
+  "aiVeto": {
+    "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c": false
+  },
   "routes": {
     "mediaBronnen": [
       "DeOrkaan",
@@ -1661,6 +1732,22 @@
           "sinds": "2026-12-22T12:02:50.563Z"
         }
       ]
+    },
+    "2026-12-23": {
+      "nieuwRood": [
+        {
+          "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
+          "sinds": "2026-12-23T11:49:03.385Z",
+          "routes": [
+            "uitkomst"
+          ],
+          "label": "Uitkomst",
+          "reden": "Uitkomst: Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4 december 2026; eerder 2 stukken in 2 media (Zaanstad.nieuws.nl, regiozaanstad)",
+          "kop": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028",
+          "verhaal": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0"
+        }
+      ],
+      "zonderDoel": []
     }
   }
 }
