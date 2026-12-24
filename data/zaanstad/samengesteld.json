@@ -1,38 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-5a0ba8ec09": {
-      "id": "s-5a0ba8ec09",
-      "versie": 1,
-      "kop": "Frouk Segaar benoemd tot Lid in de Orde van Oranje-Nassau",
-      "alineas": [
-        "Burgemeester Jan Hamming heeft gisteren na de ledenvergadering van de Zaanlandsche Zeil Vereeniging een koninklijke onderscheiding uitgereikt aan Frouk Segaar. Zij is benoemd tot Lid in de Orde van Oranje-Nassau vanwege haar langdurige inzet voor de watersport, het verenigingsleven en maatschappelijke initiatieven.",
-        "Segaar is sinds 2007 voorzitter van het Algemeen Bestuur van de vereniging en gaf jarenlang zeillessen aan de jeugd in Zaandam en West-Knollendam. Daarnaast werkte zij mee aan de organisatie van internationale zeilwedstrijden en is zij sinds 2020 vrijwillig schipper bij Stichting Vaarwens voor terminale patiënten en hun naasten."
-      ],
-      "tekst": "Burgemeester Jan Hamming heeft gisteren na de ledenvergadering van de Zaanlandsche Zeil Vereeniging een koninklijke onderscheiding uitgereikt aan Frouk Segaar. Zij is benoemd tot Lid in de Orde van Oranje-Nassau vanwege haar langdurige inzet voor de watersport, het verenigingsleven en maatschappelijke initiatieven.\n\nSegaar is sinds 2007 voorzitter van het Algemeen Bestuur van de vereniging en gaf jarenlang zeillessen aan de jeugd in Zaandam en West-Knollendam. Daarnaast werkte zij mee aan de organisatie van internationale zeilwedstrijden en is zij sinds 2020 vrijwillig schipper bij Stichting Vaarwens voor terminale patiënten en hun naasten.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/lintje-voor-watersporter-in-hart-en-nieren-frouk-segaar",
-          "titel": "Lintje voor watersporter in hart en nieren Frouk Segaar",
-          "datum": "2026-12-16T15:30:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/lintje-voor-watersporter-frouk-segaar/",
-          "titel": "Lintje voor watersporter Frouk Segaar",
-          "datum": "2026-12-16T16:03:05.000Z"
-        }
-      ],
-      "eerste": "2026-12-16T15:30:00.000Z",
-      "laatste": "2026-12-16T16:03:05.000Z",
-      "aangemaaktOp": "2026-12-17T08:00:50.213Z",
-      "bijgewerktOp": "2026-12-17T08:00:50.213Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-bb5005f382": {
       "id": "s-bb5005f382",
       "versie": 2,
@@ -63,38 +31,6 @@
       "laatste": "2026-12-16T15:53:00.000Z",
       "aangemaaktOp": "2026-12-17T08:00:50.213Z",
       "bijgewerktOp": "2026-12-18T08:01:03.163Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-f975114ea2": {
-      "id": "s-f975114ea2",
-      "versie": 1,
-      "kop": "Op kerstavond 38e Zaanse fakkeloptocht tegen discriminatie",
-      "alineas": [
-        "Op kerstavond 24 december wordt vanuit Wormerveer en door Krommenie de 38e fakkeloptocht tegen discriminatie, haat en fascisme gehouden. De tocht start om 19.30 uur bij De Groote Weiver aan de Industrieweg 1a en voert langs de oude burgemeesterswoning aan de Zuiderhoofdstraat en de bevrijdingsboom op het H.D. Arinkplein.",
-        "Voormalig burgemeester van Wormerland Peter Tange houdt halverwege een toespraak bij de burgemeesterswoning, terwijl dichter Jacob Passander bij de start een voordracht verzorgt. Bij de bevrijdingsboom treedt het Alkmaars Straatorkest op en na afloop is er in De Groote Weiver muziek van Aura en een film van Selle Inti Sellink te zien. Politieke uitingen dienen tijdens de tocht achterwege te blijven."
-      ],
-      "tekst": "Op kerstavond 24 december wordt vanuit Wormerveer en door Krommenie de 38e fakkeloptocht tegen discriminatie, haat en fascisme gehouden. De tocht start om 19.30 uur bij De Groote Weiver aan de Industrieweg 1a en voert langs de oude burgemeesterswoning aan de Zuiderhoofdstraat en de bevrijdingsboom op het H.D. Arinkplein.\n\nVoormalig burgemeester van Wormerland Peter Tange houdt halverwege een toespraak bij de burgemeesterswoning, terwijl dichter Jacob Passander bij de start een voordracht verzorgt. Bij de bevrijdingsboom treedt het Alkmaars Straatorkest op en na afloop is er in De Groote Weiver muziek van Aura en een film van Selle Inti Sellink te zien. Politieke uitingen dienen tijdens de tocht achterwege te blijven.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
-          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie",
-          "datum": "2026-12-16T23:00:00.000Z"
-        },
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
-          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie",
-          "datum": "2026-12-17T02:30:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-16T23:00:00.000Z",
-      "laatste": "2026-12-17T02:30:00.000Z",
-      "aangemaaktOp": "2026-12-17T10:00:50.140Z",
-      "bijgewerktOp": "2026-12-17T10:00:50.140Z",
       "model": "gemini-3.8-flash"
     },
     "s-ed0eca0b01": {
@@ -508,6 +444,70 @@
       "aangemaaktOp": "2026-12-23T11:49:03.385Z",
       "bijgewerktOp": "2026-12-23T11:49:03.385Z",
       "model": "gemini-3.8-flash"
+    },
+    "s-db4cfab641": {
+      "id": "s-db4cfab641",
+      "versie": 1,
+      "kop": "Twee mannen uit Beverwijk opgepakt voor handel in harddrugs",
+      "alineas": [
+        "De politie heeft twee mannen uit Beverwijk van 25 en 37 jaar aangehouden op verdenking van drugshandel. Bij doorzoekingen van twee woningen in Beverwijk zijn ruim 5000 stuks harddrugs en contant geld in beslag genomen. De politie vermoedt dat een van de panden werd gebruikt als opslagplaats.",
+        "De verdachten kwamen in beeld na meerdere meldingen bij Meld Misdaad Anoniem. Vermoedelijk leverden zij harddrugs met bezorgauto's in onder meer Krommenie, Beverwijk, Heemskerk, Uitgeest, IJmuiden en Castricum. Honderden mensen ontvingen deze week een sms van de politie nadat hun telefoonnummer werd aangetroffen in de contactenlijst van mogelijke dealers."
+      ],
+      "tekst": "De politie heeft twee mannen uit Beverwijk van 25 en 37 jaar aangehouden op verdenking van drugshandel. Bij doorzoekingen van twee woningen in Beverwijk zijn ruim 5000 stuks harddrugs en contant geld in beslag genomen. De politie vermoedt dat een van de panden werd gebruikt als opslagplaats.\n\nDe verdachten kwamen in beeld na meerdere meldingen bij Meld Misdaad Anoniem. Vermoedelijk leverden zij harddrugs met bezorgauto's in onder meer Krommenie, Beverwijk, Heemskerk, Uitgeest, IJmuiden en Castricum. Honderden mensen ontvingen deze week een sms van de politie nadat hun telefoonnummer werd aangetroffen in de contactenlijst van mogelijke dealers.",
+      "rubriek": "112",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/112/verdachten-opgepakt-voor-runnen-bezorgservice-harddrugs",
+          "titel": "Verdachten opgepakt voor runnen 'bezorgservice' harddrugs",
+          "datum": "2026-12-24T10:12:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/verdachten-opgepakt-handel-harddrugs-beverwijk-krommenie/",
+          "titel": "Twee verdachten opgepakt voor handel in harddrugs",
+          "datum": "2026-12-24T10:30:58.000Z"
+        }
+      ],
+      "eerste": "2026-12-24T10:12:00.000Z",
+      "laatste": "2026-12-24T10:30:58.000Z",
+      "aangemaaktOp": "2026-12-24T11:55:53.520Z",
+      "bijgewerktOp": "2026-12-24T11:55:53.520Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-2e924b4bf0": {
+      "id": "s-2e924b4bf0",
+      "versie": 1,
+      "kop": "ProRail zoekt aannemer voor vernieuwing station Zaandam Kogerveld",
+      "alineas": [
+        "ProRail zoekt een aannemer voor een grootschalige vernieuwing van station Zaandam Kogerveld. De perrons worden vervangen en verhoogd naar 76 centimeter boven de spoorstaaf, zodat reizigers volgens de Europese norm op gelijke hoogte kunnen instappen. Het treinverkeer moet tijdens het werk zo veel mogelijk doorgaan.",
+        "Naast het werk aan de perrons worden voorzieningen zoals banken en afvalbakken vernieuwd, portalen voor de bovenleiding verplaatst en aanpassingen gedaan aan de stationstrap en de perronkap. Aannemers kunnen zich tot 14 januari melden voor de opdracht. Het contract start naar verwachting in april 2027 en ProRail rekent op een oplevering in het eerste kwartaal van 2028."
+      ],
+      "tekst": "ProRail zoekt een aannemer voor een grootschalige vernieuwing van station Zaandam Kogerveld. De perrons worden vervangen en verhoogd naar 76 centimeter boven de spoorstaaf, zodat reizigers volgens de Europese norm op gelijke hoogte kunnen instappen. Het treinverkeer moet tijdens het werk zo veel mogelijk doorgaan.\n\nNaast het werk aan de perrons worden voorzieningen zoals banken en afvalbakken vernieuwd, portalen voor de bovenleiding verplaatst en aanpassingen gedaan aan de stationstrap en de perronkap. Aannemers kunnen zich tot 14 januari melden voor de opdracht. Het contract start naar verwachting in april 2027 en ProRail rekent op een oplevering in het eerste kwartaal van 2028.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/aannemer-gezocht-voor-grote-opknapbeurt-station-kogerveld",
+          "titel": "Aannemer gezocht voor grote opknapbeurt station Kogerveld",
+          "datum": "2026-12-23T12:34:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/prorail-zoekt-aannemer-opknapbeurt-station-kogerveld/",
+          "titel": "ProRail zoekt aannemer voor opknapbeurt station Kogerveld",
+          "datum": "2026-12-23T13:01:29.000Z"
+        }
+      ],
+      "eerste": "2026-12-23T12:34:00.000Z",
+      "laatste": "2026-12-23T13:01:29.000Z",
+      "aangemaaktOp": "2026-12-24T11:55:53.520Z",
+      "bijgewerktOp": "2026-12-24T11:55:53.520Z",
+      "model": "gemini-3.6-flash"
     }
   },
   "afgewezen": {
@@ -574,8 +574,17 @@
         "Foodtruck of mobiele horeca gezocht voor Zwaansmeer",
         "The City (Zaandam) nadert voltooiing #bouwmarathon"
       ]
+    },
+    "https://www.dekrommenieer.nl/nieuws/algemeen/15461/sporting-krommenie-verlengt-samenwerking-met-trainersduo|https://www.rodi.nl/zaanstad/nieuws/516622/wormerse-voetbalvereniging-wsv30-verlengt-contract-van-hoofdtrainer-joep-groen": {
+      "op": "2026-12-24T11:55:53.520Z",
+      "permanent": true,
+      "reden": "De twee stukken behandelen contractverlengingen van trainers bij twee verschillende voetbalverenigingen in Wormer en Krommenie.",
+      "koppen": [
+        "Wormerse voetbalvereniging WSV’30 verlengt contract van hoofdtrainer Joep Groen",
+        "Sporting Krommenie verlengt samenwerking met trainersduo"
+      ]
     }
   },
-  "bijgewerkt": "2026-12-23T11:49:03.385Z",
+  "bijgewerkt": "2026-12-24T11:55:53.520Z",
   "modus": "schaduw"
 }

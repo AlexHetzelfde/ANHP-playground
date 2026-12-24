@@ -1,61 +1,7 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-23T11:48:56.187Z",
+  "bijgewerkt": "2026-12-24T11:55:26.682Z",
   "items": {
-    "ae4a7aa051-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T01:00:50.379Z",
-      "punten": 0
-    },
-    "5bf404339d-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T10:00:47.057Z",
-      "punten": 0
-    },
-    "d84097d87e-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T10:00:47.057Z",
-      "punten": 0
-    },
-    "16df724a2b-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T11:01:02.985Z",
-      "punten": 0
-    },
-    "0e884e63c8-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T13:00:44.480Z",
-      "punten": 0
-    },
-    "68e2808a5c-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T13:00:44.480Z",
-      "punten": 0
-    },
-    "2288012f01-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T13:00:44.480Z",
-      "punten": 0
-    },
-    "16df724a2b-v2": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-16T14:00:46.684Z",
-      "punten": 0
-    },
-    "2f26fddeed-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-16",
-      "laatsteOp": "2026-12-17T08:00:55.495Z",
-      "punten": 0
-    },
     "407c28d5a1-v1": {
       "status": "klaar",
       "publicatieDag": "2026-12-17",
@@ -196,6 +142,22 @@
       "status": "geen-signaal",
       "publicatieDag": "2026-12-22",
       "laatsteOp": "2026-12-23T11:48:56.187Z"
+    },
+    "894a205288-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-24T11:55:26.682Z",
+      "punten": 0
+    },
+    "1d546bffe9-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-23",
+      "laatsteOp": "2026-12-24T11:55:26.682Z"
+    },
+    "af83bd83f1-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-23",
+      "laatsteOp": "2026-12-24T11:55:26.682Z"
     }
   }
 }

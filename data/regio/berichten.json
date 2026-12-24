@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-23T11:48:56.187Z",
+  "gegenereerdOp": "2026-12-24T11:55:26.682Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -52,6 +52,156 @@
   "cameraReeksen": [],
   "berichten": [
     {
+      "id": "04907bc90b-v1",
+      "groepId": "04907bc90b",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zuiderwoude-2026-12-24-793d5c",
+      "kop": "Stroomstoring in Zuiderwoude",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-24T10:42:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-24T11:55:26.682Z",
+      "gecontroleerdOp": "2026-12-24T11:55:26.682Z",
+      "bronTitel": "Stroomstoring in Zuiderwoude",
+      "bronLengte": 311,
+      "huishoudens": 25,
+      "ernst": {
+        "huishoudens": 25,
+        "piek": 500,
+        "percentage": 5
+      }
+    },
+    {
+      "id": "894a205288-v1",
+      "groepId": "894a205288",
+      "versie": 1,
+      "url": "https://odnzkg.nl/nieuws/van-aanvraag-tot-show-zo-houden-we-vuurwerkshows-veilig/",
+      "kop": "Omgevingsdienst houdt toezicht op veiligheid van professionele vuurwerkshows rond jaarwisseling",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-24T08:03:52.000Z",
+      "heeftTijd": true,
+      "woorden": 496,
+      "afgekapt": false,
+      "bronId": "omgevingsdienstnoordzeekanaal",
+      "bronNaam": "Omgevingsdienst Noordzeekanaalgebied",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-24T11:55:26.682Z",
+      "gecontroleerdOp": "2026-12-24T11:55:26.682Z",
+      "bronTitel": "Van aanvraag tot show: zo houden we vuurwerkshows veilig",
+      "bronLengte": 3591,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
+      "id": "1d546bffe9-v1",
+      "groepId": "1d546bffe9",
+      "versie": 1,
+      "url": "https://vng.nl/nieuws/eerste-versie-van-de-verzuimnormberekenaar-voor-gemeenten",
+      "kop": "VNG ontwikkelt eerste versie van de verzuimnormberekenaar voor gemeenten",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "organisatie",
+      "prio": 4,
+      "tijd": "2026-12-23T14:47:50.000Z",
+      "heeftTijd": true,
+      "woorden": 79,
+      "afgekapt": false,
+      "bronId": "vng-nieuws",
+      "bronNaam": "VNG",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-24T11:55:26.682Z",
+      "gecontroleerdOp": "2026-12-24T11:55:26.682Z",
+      "bronTitel": "Eerste versie van de verzuimnormberekenaar voor gemeenten",
+      "bronLengte": 600,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
+      "id": "af83bd83f1-v1",
+      "groepId": "af83bd83f1",
+      "versie": 1,
+      "url": "https://vng.nl/nieuws/monitor-huisvesting-aandachtsgroepen-nu-ook-met-starters",
+      "kop": "Monitor Huisvesting Aandachtsgroepen toont voortaan ook cijfers over starters op woningmarkt",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "organisatie",
+      "prio": 4,
+      "tijd": "2026-12-23T10:07:01.000Z",
+      "heeftTijd": true,
+      "woorden": 85,
+      "afgekapt": false,
+      "bronId": "vng-nieuws",
+      "bronNaam": "VNG",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-24T11:55:26.682Z",
+      "gecontroleerdOp": "2026-12-24T11:55:26.682Z",
+      "bronTitel": "Monitor Huisvesting Aandachtsgroepen nu ook met starters",
+      "bronLengte": 600,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
       "id": "f40b4b9c89-v1",
       "groepId": "f40b4b9c89",
       "versie": 1,
@@ -90,7 +240,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Per 1 januari 2027 stijgen de tarieven voor curatoren, bewindvoerders en mentoren (CBM) met 3,6974%."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "2dc0550d9a-v1",
@@ -130,7 +281,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "45f66f3c00-v1",
@@ -172,7 +324,8 @@
         "soort": "gepland",
         "zin": "Van 4 januari tot 4 februari 2027 kan elk initiatief een plan insturen en in aanmerking komen voor subsidie."
       },
-      "clusterId": "45f66f3c00"
+      "clusterId": "45f66f3c00",
+      "tagVersie": 2
     },
     {
       "id": "fd933035f2-v1",
@@ -212,7 +365,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "224552b207-v1",
@@ -252,7 +406,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "5daa42b587-v1",
@@ -335,7 +490,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Op zaterdag 12 december 2026 vond de veertiende Noord-Hollandse Natuurdag plaats in de Aristo Zalen in Amsterdam."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "86abeff038-v1",
@@ -377,7 +533,8 @@
         "soort": "gepland",
         "zin": "Tot 4 februari 2027 kan elk initiatief een plan insturen en in aanmerking komen voor subsidie."
       },
-      "clusterId": "45f66f3c00"
+      "clusterId": "45f66f3c00",
+      "tagVersie": 2
     },
     {
       "id": "b9fa4ff01a-v1",
@@ -1071,339 +1228,6 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De rechtbank komt in deze uitspraak tot het oordeel dat het beroep gegrond is."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "407c28d5a1-v1",
-      "groepId": "407c28d5a1",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Definitieve_geluidproductieplafonds_provinciale_wegen_Noord_Holland_vastgesteld",
-      "kop": "Provincie Noord-Holland stelt definitieve geluidproductieplafonds voor provinciale wegen vast",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-17T11:45:25.000Z",
-      "heeftTijd": true,
-      "woorden": 399,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-17T11:00:42.193Z",
-      "gecontroleerdOp": "2026-12-18T10:46:19.392Z",
-      "bronTitel": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
-      "bronLengte": 2717,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": 20200,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "De provincie Noord-Holland heeft de definitieve geluidproductieplafonds (GPP’s) vastgesteld voor provinciale wegen."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "3a3ba9ced6-v1",
-      "groepId": "3a3ba9ced6",
-      "versie": 1,
-      "url": "https://www.rekenkamer.amsterdam.nl/nieuws/we-gaan-onderzoek-doen-naar-het-aardgasvrij-maken-van-bestaande-woningen/",
-      "kop": "Rekenkamer Amsterdam-Zaanstad start onderzoek naar aardgasvrij maken bestaande woningen",
-      "tekst": null,
-      "rubriek": "WON",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-17T09:00:50.000Z",
-      "heeftTijd": true,
-      "woorden": 165,
-      "afgekapt": false,
-      "bronId": "rekenkamer-amsterdam-zaanstad",
-      "bronNaam": "Rekenkamer Amsterdam-Zaanstad — Nieuws",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-17T11:00:42.193Z",
-      "gecontroleerdOp": "2026-12-18T05:01:36.993Z",
-      "bronTitel": "We gaan onderzoek doen naar het aardgasvrij maken van bestaande woningen",
-      "bronLengte": 1061,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "gepland",
-        "zin": "In dit onderzoek willen we nagaan hoe de gemeente leert over het omgaan met signalen bij het aardgasvrij maken van bestaande woningen."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "3f12007164-v1",
-      "groepId": "3f12007164",
-      "versie": 1,
-      "url": "https://www.hhnk.nl/nieuwe-koers-om-noord-holland-veilig-en-leefbaar-te-houden",
-      "kop": "Algemeen bestuur van HHNK stelt Toekomstvisie 2050+ vast voor waterbeheer",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-12-17T00:00:00.000Z",
-      "heeftTijd": true,
-      "woorden": 346,
-      "afgekapt": false,
-      "bronId": "hhnk-nieuws",
-      "bronNaam": "HHNK",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-17T15:00:45.424Z",
-      "gecontroleerdOp": "2026-12-18T13:00:48.593Z",
-      "bronTitel": "Nieuwe koers om Noord-Holland veilig en leefbaar te houden",
-      "bronLengte": 2239,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Ons algemeen bestuur heeft daarom op 16 december de Toekomstvisie 2050+ vastgesteld."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "2f26fddeed-v1",
-      "groepId": "2f26fddeed",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Procesupdate_Programma_Natuurherstel_en_stikstofvermindering",
-      "kop": "Provincie Noord-Holland werkt aan samenwerking voor natuurherstel en stikstofvermindering",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-16T17:13:03.000Z",
-      "heeftTijd": true,
-      "woorden": 502,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-17T08:00:55.495Z",
-      "gecontroleerdOp": "2026-12-17T22:01:17.266Z",
-      "bronTitel": "Procesupdate Programma Natuurherstel en stikstofvermindering",
-      "bronLengte": 3492,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "16df724a2b-v2",
-      "groepId": "16df724a2b",
-      "versie": 2,
-      "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/b54ccbc9-61cb-4370-8d32-894ff0a69791",
-      "kop": "Vervoerregio beantwoordt vragen over nachtverbinding Amstelveen en openbaar vervoer tijdens jaarwisseling",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-16T14:00:46.684Z",
-      "heeftTijd": true,
-      "woorden": 927,
-      "afgekapt": true,
-      "bronId": "vervoerregio-overzichten",
-      "bronNaam": "Vervoerregio: Overzichten (iBabs)",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-16T14:00:46.684Z",
-      "gecontroleerdOp": "2026-12-17T12:00:46.212Z",
-      "bronTitel": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026",
-      "bronLengte": 5996,
-      "ruimVenster": true,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "0e884e63c8-v1",
-      "groepId": "0e884e63c8",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
-      "kop": "Provincie Noord-Holland stelt bijna 1 miljoen euro beschikbaar voor coaching agrariërs",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-16T13:34:21.000Z",
-      "heeftTijd": true,
-      "woorden": 272,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-16T13:00:44.480Z",
-      "gecontroleerdOp": "2026-12-17T12:00:46.212Z",
-      "bronTitel": "Miljoen euro voor coaching agrariërs",
-      "bronLengte": 1834,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 1000000,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "68e2808a5c-v1",
-      "groepId": "68e2808a5c",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Onderzoek_geen_totaalverbod_op_gewasbeschermingsmiddelen_in_onderzochte_gebieden",
-      "kop": "Gedeputeerde Staten van Noord-Holland willen geen totaalverbod op gewasbeschermingsmiddelen",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-12-16T13:06:46.000Z",
-      "heeftTijd": true,
-      "woorden": 297,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-16T13:00:44.480Z",
-      "gecontroleerdOp": "2026-12-17T12:00:46.212Z",
-      "bronTitel": "Onderzoek: geen totaalverbod op gewasbeschermingsmiddelen in onderzochte gebieden",
-      "bronLengte": 2181,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Gedeputeerde Staten van Noord-Holland willen geen totaalverbod invoeren voor toegelaten gewasbeschermingsmiddelen en (kunst)mest in Natura 2000-gebieden en grondwaterbeschermingsgebieden."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "2288012f01-v1",
-      "groepId": "2288012f01",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Meer_onderzoek_nodig_voor_vervanging_Bernhardbrug",
-      "kop": "Provincie Noord-Holland en gemeente Waterland onderzoeken vervanging Bernhardbrug in Monnickendam",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-12-16T12:58:02.000Z",
-      "heeftTijd": true,
-      "woorden": 422,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-16T13:00:44.480Z",
-      "gecontroleerdOp": "2026-12-17T12:00:46.212Z",
-      "bronTitel": "Meer onderzoek nodig voor vervanging Bernhardbrug",
-      "bronLengte": 2875,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
       },
       "tagVersie": 2
     }

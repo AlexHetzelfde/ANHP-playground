@@ -2,7 +2,7 @@
   "versie": 2,
   "modus": "log",
   "gemeente": "zaanstad",
-  "bijgewerkt": "2026-12-23T11:49:03.385Z",
+  "bijgewerkt": "2026-12-24T11:55:53.520Z",
   "dossiers": [
     {
       "id": "da88d28a8",
@@ -19,8 +19,8 @@
       "herkomst": "regels",
       "regelVersie": 3,
       "aangemaaktOp": "2026-12-19T13:00:50.122Z",
-      "laatsteBericht": "2026-12-23T08:00:00.000Z",
-      "laatstToegevoegd": "2026-12-23T11:49:03.385Z",
+      "laatsteBericht": "2026-12-23T15:30:00.000Z",
+      "laatstToegevoegd": "2026-12-24T11:55:53.520Z",
       "uitgesloten": [],
       "items": [
         {
@@ -32,6 +32,15 @@
           "toegevoegdOp": "2026-12-21T15:00:49.754Z",
           "y": "agenda",
           "i": "a232447ed8"
+        },
+        {
+          "u": "https://zaanstad.nieuws.nl/bedrijvigheid/aanzienlijke-stijging-aantal-bezoekers-zaantheater-dit-jaar",
+          "k": "Aanzienlijke stijging aantal bezoekers Zaantheater dit jaar",
+          "n": "Zaanstad Nieuws",
+          "b": "zaanstad-nieuws",
+          "t": "2026-12-23T15:30:00.000Z",
+          "toegevoegdOp": "2026-12-24T11:55:53.520Z",
+          "s": 1
         },
         {
           "u": "https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
@@ -77,6 +86,83 @@
           "b": "zaantheater-nl",
           "t": "2026-12-11T12:00:00.000Z",
           "toegevoegdOp": "2026-12-11T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d83c87701",
+      "gemeente": "zaanstad",
+      "naam": "Merel Kingma wethouder D66",
+      "tag": "GEM",
+      "zoektermen": [
+        "kingma",
+        "wethouder"
+      ],
+      "anker": [
+        "kingma"
+      ],
+      "ankerBron": "kandidaat",
+      "herkomst": "ai",
+      "regelVersie": 3,
+      "aangemaaktOp": "2026-12-18T08:01:03.163Z",
+      "laatsteBericht": "2026-12-23T10:16:00.000Z",
+      "laatstToegevoegd": "2026-12-24T11:55:53.520Z",
+      "uitgesloten": [],
+      "items": [
+        {
+          "u": "https://www.rodi.nl/zaanstad/nieuws/516544/even-voorstellen-raadslid-op-het-pluche-merel-kingma",
+          "k": "Even voorstellen: Raadslid op het Pluche - Merel Kingma",
+          "n": "Rodi",
+          "b": "rodi-zaanstad",
+          "t": "2026-12-23T10:16:00.000Z",
+          "toegevoegdOp": "2026-12-24T11:55:53.520Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
+          "k": "Merel Kingma nu ook officieel D66-wethouder",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-17T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-17T23:00:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://zaanstad.nieuws.nl/gemeente/fractievoorzitter-d66-merel-kingma-nieuwe-wethouder",
+          "k": "Fractievoorzitter D66 Merel Kingma nieuwe wethouder",
+          "n": "Zaanstad Nieuws",
+          "b": "zaanstad-nieuws",
+          "t": "2026-12-17T12:30:00.000Z",
+          "toegevoegdOp": "2026-12-17T12:30:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
+          "k": "Gemeenteraad bespreekt voordracht Merel Kingma als wethouder",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-16T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-18T08:01:03.163Z",
+          "y": "agenda",
+          "i": "352ff4a191"
+        },
+        {
+          "u": "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
+          "k": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-15T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-15T23:00:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.deorkaan.nl/merel-kingma-nieuwe-d66-wethouder/",
+          "k": "Merel Kingma nieuwe D66-wethouder",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-14T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-14T23:00:00.000Z",
+          "s": 1
         }
       ]
     },
@@ -987,74 +1073,6 @@
       ]
     },
     {
-      "id": "d83c87701",
-      "gemeente": "zaanstad",
-      "naam": "Merel Kingma wethouder D66",
-      "tag": "GEM",
-      "zoektermen": [
-        "kingma",
-        "wethouder"
-      ],
-      "anker": [
-        "kingma"
-      ],
-      "ankerBron": "kandidaat",
-      "herkomst": "ai",
-      "regelVersie": 3,
-      "aangemaaktOp": "2026-12-18T08:01:03.163Z",
-      "laatsteBericht": "2026-12-17T23:00:00.000Z",
-      "laatstToegevoegd": "2026-12-18T08:01:03.163Z",
-      "uitgesloten": [],
-      "items": [
-        {
-          "u": "https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
-          "k": "Merel Kingma nu ook officieel D66-wethouder",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-17T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-17T23:00:00.000Z",
-          "s": 1
-        },
-        {
-          "u": "https://zaanstad.nieuws.nl/gemeente/fractievoorzitter-d66-merel-kingma-nieuwe-wethouder",
-          "k": "Fractievoorzitter D66 Merel Kingma nieuwe wethouder",
-          "n": "Zaanstad Nieuws",
-          "b": "zaanstad-nieuws",
-          "t": "2026-12-17T12:30:00.000Z",
-          "toegevoegdOp": "2026-12-17T12:30:00.000Z",
-          "s": 1
-        },
-        {
-          "u": "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
-          "k": "Gemeenteraad bespreekt voordracht Merel Kingma als wethouder",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-16T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-18T08:01:03.163Z",
-          "y": "agenda",
-          "i": "352ff4a191"
-        },
-        {
-          "u": "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
-          "k": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-15T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-15T23:00:00.000Z",
-          "s": 1
-        },
-        {
-          "u": "https://www.deorkaan.nl/merel-kingma-nieuwe-d66-wethouder/",
-          "k": "Merel Kingma nieuwe D66-wethouder",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-14T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-14T23:00:00.000Z",
-          "s": 1
-        }
-      ]
-    },
-    {
       "id": "dffbca16a",
       "gemeente": "zaanstad",
       "naam": "Vergunningsplicht glazenwassers Zaanstad",
@@ -1595,6 +1613,21 @@
     "rosa": {
       "aantal": 3,
       "tijd": "2026-12-23T11:49:03.385Z",
+      "reden": "ai-nee"
+    },
+    "uitgeest": {
+      "aantal": 3,
+      "tijd": "2026-12-24T11:55:53.520Z",
+      "reden": "ai-nee"
+    },
+    "verlengt": {
+      "aantal": 3,
+      "tijd": "2026-12-24T11:55:53.520Z",
+      "reden": "ai-nee"
+    },
+    "kerstvakanti": {
+      "aantal": 3,
+      "tijd": "2026-12-24T11:55:53.520Z",
       "reden": "ai-nee"
     }
   }
