@@ -1,210 +1,7 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-24T11:55:53.520Z",
+  "bijgewerkt": "2026-12-25T11:47:06.565Z",
   "items": {
-    "8625a4382a-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T07:01:13.632Z"
-    },
-    "41226e9c74-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T08:00:50.213Z",
-      "punten": 0
-    },
-    "7ac645e394-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T09:00:50.838Z",
-      "punten": 8
-    },
-    "494aa4b830-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T09:00:50.838Z",
-      "punten": 0
-    },
-    "f975114ea2-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T10:00:50.140Z",
-      "punten": 1
-    },
-    "e4f046090a-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T11:00:44.677Z"
-    },
-    "ad4c57b1a7-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T12:00:48.905Z"
-    },
-    "cf6d4b43ea-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "bf4b2f916d-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T12:00:48.905Z"
-    },
-    "5e57230103-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T23:00:49.506Z"
-    },
-    "e8668545a7-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "3092a76be7-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T13:00:47.645Z"
-    },
-    "20e4391ea4-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "6ad2c4d5fa-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "e8060b9456-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T23:00:49.506Z"
-    },
-    "2218c59387-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "638e904e3c-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T15:00:46.140Z"
-    },
-    "4d2019d044-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "fa077df3e4-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "fa462db14d-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "bd21b3f2f3-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T23:00:49.506Z"
-    },
-    "475629263b-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "da1748377e-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T16:00:50.806Z"
-    },
-    "9c892a88e0-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T16:00:50.806Z"
-    },
-    "464907402f-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "901c89f5df-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "2f1e229fcd-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "b3619d9f0f-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T16:00:50.806Z"
-    },
-    "ae31912cb8-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T16:00:50.806Z"
-    },
-    "3f624406b6-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T17:01:15.079Z"
-    },
-    "9445e39032-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T23:00:49.506Z"
-    },
-    "66fcce716f-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T18:01:14.442Z"
-    },
-    "41226e9c74-v2": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "177292717d-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T23:00:49.506Z"
-    },
-    "07194473a5-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-17T21:00:52.779Z"
-    },
-    "fa077df3e4-v2": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T08:01:03.163Z",
-      "punten": 0
-    },
-    "d710c845f7-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-18T06:00:50.682Z"
-    },
     "b8f47fae5d-v1": {
       "status": "geen-signaal",
       "publicatieDag": "2026-12-18",
@@ -459,12 +256,6 @@
       "laatsteOp": "2026-12-20T12:00:54.734Z",
       "punten": 0
     },
-    "104db89186-v1": {
-      "status": "klaar",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-21T08:00:50.331Z",
-      "punten": 0
-    },
     "8881c6d758-v1": {
       "status": "klaar",
       "publicatieDag": "2026-12-20",
@@ -540,11 +331,6 @@
       "status": "geen-signaal",
       "publicatieDag": "2026-12-21",
       "laatsteOp": "2026-12-21T09:00:51.762Z"
-    },
-    "b45ded740b-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-17",
-      "laatsteOp": "2026-12-21T10:01:07.247Z"
     },
     "9dee36457b-v1": {
       "status": "klaar",
@@ -981,6 +767,98 @@
       "status": "geen-signaal",
       "publicatieDag": "2026-12-23",
       "laatsteOp": "2026-12-24T11:55:53.520Z"
+    },
+    "cf37c46afd-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "dfd08851b6-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 0
+    },
+    "97cced271f-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 0
+    },
+    "23eea78c61-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "4323496cac-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "267aa1f715-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "0c55a413ac-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 1
+    },
+    "274590bf76-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "799ece973e-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "53c2355134-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "403edd4ac4-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "c782a109f9-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 0
+    },
+    "1b07e93da3-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 1
+    },
+    "ff11f59d84-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 0
+    },
+    "6cd04a6d65-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "e18c4c3fe2-v1": {
+      "status": "geen-signaal",
+      "publicatieDag": "2026-12-24",
+      "laatsteOp": "2026-12-25T11:47:06.565Z"
+    },
+    "b5110a0d1e-v1": {
+      "status": "klaar",
+      "publicatieDag": "2026-12-25",
+      "laatsteOp": "2026-12-25T11:47:06.565Z",
+      "punten": 2
     }
   }
 }

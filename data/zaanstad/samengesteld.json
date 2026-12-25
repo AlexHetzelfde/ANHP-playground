@@ -1,116 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-bb5005f382": {
-      "id": "s-bb5005f382",
-      "versie": 2,
-      "kop": "Zaanstad neemt extra maatregelen en organiseert activiteiten rond jaarwisseling",
-      "alineas": [
-        "De gemeente Zaanstad zet tijdens de komende jaarwisseling extra toezicht, camera's en verlichting in op zes overlastplekken. Het gaat om vier locaties in Zaandam, Kaaikhof in Assendelft en het Rosariumpark in Krommenie. Tijdens deze jaarwisseling geldt voor het eerst een landelijk verbod op consumentenvuurwerk, en ook verenigingen in Zaanstad mogen geen vuurwerk afsteken.",
-        "Rond De Tref in 't Kalf en winkelcentrum Gibraltar kunnen overlastgevers een tijdelijk gebiedsverbod krijgen. Daarnaast organiseert de gemeente samen met maatschappelijke partners sportactiviteiten en een inloop voor jongeren op oudejaarsdag en oudejaarsavond."
-      ],
-      "tekst": "De gemeente Zaanstad zet tijdens de komende jaarwisseling extra toezicht, camera's en verlichting in op zes overlastplekken. Het gaat om vier locaties in Zaandam, Kaaikhof in Assendelft en het Rosariumpark in Krommenie. Tijdens deze jaarwisseling geldt voor het eerst een landelijk verbod op consumentenvuurwerk, en ook verenigingen in Zaanstad mogen geen vuurwerk afsteken.\n\nRond De Tref in 't Kalf en winkelcentrum Gibraltar kunnen overlastgevers een tijdelijk gebiedsverbod krijgen. Daarnaast organiseert de gemeente samen met maatschappelijke partners sportactiviteiten en een inloop voor jongeren op oudejaarsdag en oudejaarsavond.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaansactueel",
-          "bronNaam": "zaansactueel",
-          "url": "https://zaansactueel.nl/nieuws/extra-toezicht-en-vertier-moeten-jaarwisseling-in-goede-banen-leiden/",
-          "titel": "Extra toezicht en vertier moeten jaarwisseling in goede banen leiden",
-          "datum": "2026-12-16T14:40:15.000Z"
-        },
-        {
-          "bronId": "rodi-zaanstad",
-          "bronNaam": "Rodi",
-          "url": "https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
-          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuurwerkverbod: dit gaat er gebeuren",
-          "datum": "2026-12-16T15:53:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-16T14:40:15.000Z",
-      "laatste": "2026-12-16T15:53:00.000Z",
-      "aangemaaktOp": "2026-12-17T08:00:50.213Z",
-      "bijgewerktOp": "2026-12-18T08:01:03.163Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-ed0eca0b01": {
-      "id": "s-ed0eca0b01",
-      "versie": 1,
-      "kop": "Raad van State keurt bouw van twaalf appartementen in Krommenie goed",
-      "alineas": [
-        "De Raad van State heeft op woensdag 16 december de bezwaren tegen de bouw van twaalf appartementen en een fietsenberging achter Noorderhoofdstraat 143 en 149 in Krommenie afgewezen. Omwonenden betoogden dat het terrein uit één perceel bestaat waarop maar één hoofdgebouw mag staan, terwijl het plan uitgaat van twee woongebouwen. De Raad van State oordeelt dat de twee terreindelen geen geheel vormen, omdat beide delen een eigen toegangsweg vanaf de Noorderhoofdstraat hebben.",
-        "Op het achterterrein van nummer 143 staan 48 garageboxen en achter nummer 149 staat een bedrijfsloods. De bouwvergunning is met de uitspraak definitief geworden. Wanneer de bouw van de appartementen start, is nog niet bekend."
-      ],
-      "tekst": "De Raad van State heeft op woensdag 16 december de bezwaren tegen de bouw van twaalf appartementen en een fietsenberging achter Noorderhoofdstraat 143 en 149 in Krommenie afgewezen. Omwonenden betoogden dat het terrein uit één perceel bestaat waarop maar één hoofdgebouw mag staan, terwijl het plan uitgaat van twee woongebouwen. De Raad van State oordeelt dat de twee terreindelen geen geheel vormen, omdat beide delen een eigen toegangsweg vanaf de Noorderhoofdstraat hebben.\n\nOp het achterterrein van nummer 143 staan 48 garageboxen en achter nummer 149 staat een bedrijfsloods. De bouwvergunning is met de uitspraak definitief geworden. Wanneer de bouw van de appartementen start, is nog niet bekend.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/raad-van-state-oordeelt-bouwplan-noorderhoofdstraat-krommenie/",
-          "titel": "Raad van State oordeelt opnieuw over bouwplan Krommenie",
-          "datum": "2026-12-15T13:03:41.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/raad-van-state-twaalf-appartementen-krommenie-mogen-komen/",
-          "titel": "Raad van State: twaalf appartementen Krommenie mogen komen",
-          "datum": "2026-12-15T23:00:00.000Z"
-        },
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/rvs-wijst-bezwaren-tegen-twaalf-woningen-in-krommenie-af",
-          "titel": "RvS wijst bezwaren tegen twaalf woningen in Krommenie af",
-          "datum": "2026-12-17T11:30:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/raad-van-state-wijst-bezwaren-woningen-krommenie-af/",
-          "titel": "Raad van State wijst bezwaren woningen Krommenie af",
-          "datum": "2026-12-17T12:01:42.000Z"
-        }
-      ],
-      "eerste": "2026-12-15T13:03:41.000Z",
-      "laatste": "2026-12-17T12:01:42.000Z",
-      "aangemaaktOp": "2026-12-18T08:01:03.163Z",
-      "bijgewerktOp": "2026-12-18T08:01:03.163Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-638e904e3c": {
-      "id": "s-638e904e3c",
-      "versie": 1,
-      "kop": "Aanbesteding project Guisweg in Zaanstad vertraagd door juridisch knelpunt",
-      "alineas": [
-        "De aanbesteding van het project Guisweg loopt vertraging op door een juridisch knelpunt en financiële onzekerheid. Het college van Zaanstad meldt aan de gemeenteraad dat het plan om zowel het ontwerp als de uitvoering door één aannemer te laten doen juridisch onmogelijk blijkt.",
-        "Door de obstakels zijn besluiten over voorbereidende werkzaamheden, zoals het verleggen van kabels en leidingen en stikstofcompensatie, uitgesteld. ProRail en het ministerie van Infrastructuur en Waterstaat willen meer financiële zekerheid voordat de aanbesteding begint. Wel is op 16 december een intentieovereenkomst met Ofi gesloten over de aankoop van ongeveer 3.600 vierkante meter grond."
-      ],
-      "tekst": "De aanbesteding van het project Guisweg loopt vertraging op door een juridisch knelpunt en financiële onzekerheid. Het college van Zaanstad meldt aan de gemeenteraad dat het plan om zowel het ontwerp als de uitvoering door één aannemer te laten doen juridisch onmogelijk blijkt.\n\nDoor de obstakels zijn besluiten over voorbereidende werkzaamheden, zoals het verleggen van kabels en leidingen en stikstofcompensatie, uitgesteld. ProRail en het ministerie van Infrastructuur en Waterstaat willen meer financiële zekerheid voordat de aanbesteding begint. Wel is op 16 december een intentieovereenkomst met Ofi gesloten over de aankoop van ongeveer 3.600 vierkante meter grond.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/vertraging-en-tekort-van-e-33-miljoen-dreigen-voor-project-guisweg/",
-          "titel": "Vertraging en tekort van € 33 miljoen dreigen voor project Guisweg",
-          "datum": "2026-12-16T23:00:00.000Z"
-        },
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/project-guisweg-stuit-op-juridische-en-financiele-obstakels",
-          "titel": "Project Guisweg stuit op juridische en financiële obstakels",
-          "datum": "2026-12-17T15:30:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-16T23:00:00.000Z",
-      "laatste": "2026-12-17T15:30:00.000Z",
-      "aangemaaktOp": "2026-12-18T09:00:55.315Z",
-      "bijgewerktOp": "2026-12-18T09:00:55.315Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-50db3ab1e7": {
       "id": "s-50db3ab1e7",
       "versie": 1,
@@ -508,20 +398,112 @@
       "aangemaaktOp": "2026-12-24T11:55:53.520Z",
       "bijgewerktOp": "2026-12-24T11:55:53.520Z",
       "model": "gemini-3.6-flash"
+    },
+    "s-799ece973e": {
+      "id": "s-799ece973e",
+      "versie": 1,
+      "kop": "Burgemeester sluit kapperszaak in Zaandam per direct na drugsvondst",
+      "alineas": [
+        "Burgemeester Jan Hamming heeft per direct een kapperszaak in de omgeving van de Zuiddijk in Zaandam gesloten. De politie controleerde de zaak op woensdagavond 23 december en trof in het bedrijfspand een handelshoeveelheid drugs aan.",
+        "De controle volgde op een melding bij Meld Misdaad Anoniem en een eerdere drugsvondst bij iemand die betrokken is bij de kapperszaak. Het pand is op basis van de Opiumwet verzegeld. Het is nog niet bekend hoe lang de sluiting gaat duren."
+      ],
+      "tekst": "Burgemeester Jan Hamming heeft per direct een kapperszaak in de omgeving van de Zuiddijk in Zaandam gesloten. De politie controleerde de zaak op woensdagavond 23 december en trof in het bedrijfspand een handelshoeveelheid drugs aan.\n\nDe controle volgde op een melding bij Meld Misdaad Anoniem en een eerdere drugsvondst bij iemand die betrokken is bij de kapperszaak. Het pand is op basis van de Opiumwet verzegeld. Het is nog niet bekend hoe lang de sluiting gaat duren.",
+      "rubriek": "112",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/kapper-dicht/",
+          "titel": "Kapper dicht door drugs",
+          "datum": "2026-12-23T23:00:00.000Z"
+        },
+        {
+          "bronId": "rodi-zaanstad",
+          "bronNaam": "Rodi",
+          "url": "https://www.rodi.nl/zaanstad/nieuws/516721/kapperszaak-bij-zuiddijk-in-zaandam-per-direct-dicht-na-vondst-drugs",
+          "titel": "Kapperszaak bij Zuiddijk in Zaandam per direct dicht na vondst drugs",
+          "datum": "2026-12-24T12:47:00.000Z"
+        },
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/gemeente/zaandamse-kapperszaak-op-slot-gedraaid-na-drugsvondst",
+          "titel": "Zaandamse kapperszaak op slot gedraaid na drugsvondst",
+          "datum": "2026-12-24T13:07:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-23T23:00:00.000Z",
+      "laatste": "2026-12-24T13:07:00.000Z",
+      "aangemaaktOp": "2026-12-25T11:47:06.565Z",
+      "bijgewerktOp": "2026-12-25T11:47:06.565Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-e552ad5636": {
+      "id": "s-e552ad5636",
+      "versie": 1,
+      "kop": "Stichting ziet handhaving als oplossing voor patstelling rond Havenkantoor Zaandam",
+      "alineas": [
+        "De patstelling rond de herbouw van het Havenkantoor in Zaandam kan volgens Stichting Havenkantoor Zaandam worden doorbroken door de bestaande regels voor riviercruiseschepen te handhaven. Onderzoek van instituut Marin en Movares Smart Urban Engineering in opdracht van de stichting concludeert dat het handhaven van het gemeentelijk aanwijsbesluit de eenvoudigste oplossing is.",
+        "Bij de pier in de Voorzaan meren volgens de stichting herhaaldelijk te grote cruiseschepen aan, wat de vrije doorvaart naar de Hondsbossche Sluis hindert. Als alternatief heeft de stichting de oostelijke hoek van de te bouwen plint op waterniveau afgeschuind op de nieuwste ontwerptekeningen. Of de gemeente de regels anders gaat handhaven of kiest voor een ontwerpaanpassing, is nog niet bekend."
+      ],
+      "tekst": "De patstelling rond de herbouw van het Havenkantoor in Zaandam kan volgens Stichting Havenkantoor Zaandam worden doorbroken door de bestaande regels voor riviercruiseschepen te handhaven. Onderzoek van instituut Marin en Movares Smart Urban Engineering in opdracht van de stichting concludeert dat het handhaven van het gemeentelijk aanwijsbesluit de eenvoudigste oplossing is.\n\nBij de pier in de Voorzaan meren volgens de stichting herhaaldelijk te grote cruiseschepen aan, wat de vrije doorvaart naar de Hondsbossche Sluis hindert. Als alternatief heeft de stichting de oostelijke hoek van de te bouwen plint op waterniveau afgeschuind op de nieuwste ontwerptekeningen. Of de gemeente de regels anders gaat handhaven of kiest voor een ontwerpaanpassing, is nog niet bekend.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/impasse-rond-havenkantoor-te-doorbreken-met-handhaving",
+          "titel": "Impasse rond Havenkantoor te doorbreken met handhaving",
+          "datum": "2026-12-23T10:33:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/handhaving-uitweg-herbouw-havenkantoor-zaandam/",
+          "titel": "Stichting ziet handhaving als uitweg voor Havenkantoor",
+          "datum": "2026-12-23T11:00:38.000Z"
+        }
+      ],
+      "eerste": "2026-12-23T10:33:00.000Z",
+      "laatste": "2026-12-23T11:00:38.000Z",
+      "aangemaaktOp": "2026-12-25T11:47:06.565Z",
+      "bijgewerktOp": "2026-12-25T11:47:06.565Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-597780b0e9": {
+      "id": "s-597780b0e9",
+      "versie": 1,
+      "kop": "Stichting [Z]aan de Wandel verdeelt 135.000 euro voor kankerzorg en onderzoek",
+      "alineas": [
+        "Stichting [Z]aan de Wandel heeft 135.000 euro verdeeld over onderzoek naar borstkanker en ondersteuning voor patiënten in de Zaanstreek. Het Antoni van Leeuwenhoek krijgt 60.000 euro voor borstkankeronderzoek en 25.000 euro voor het Centrum voor Vroegdiagnostiek. Daarnaast gaat 50.000 euro naar Anna's Huis in Zaandam. Het geld is bijeengebracht door 1884 wandelaars tijdens de veertiende editie op 27 september.",
+        "Met de bijdrage ontwikkelt het Centrum voor Vroegdiagnostiek methoden met het CanRisk-model en kunstmatige intelligentie om het persoonlijke risico op borstkanker beter in te schatten. Onderzoekers van het Antoni van Leeuwenhoek kijken daarnaast of patiënten met minder chemotherapie of een kortere hormoonbehandeling kunnen worden behandeld."
+      ],
+      "tekst": "Stichting [Z]aan de Wandel heeft 135.000 euro verdeeld over onderzoek naar borstkanker en ondersteuning voor patiënten in de Zaanstreek. Het Antoni van Leeuwenhoek krijgt 60.000 euro voor borstkankeronderzoek en 25.000 euro voor het Centrum voor Vroegdiagnostiek. Daarnaast gaat 50.000 euro naar Anna's Huis in Zaandam. Het geld is bijeengebracht door 1884 wandelaars tijdens de veertiende editie op 27 september.\n\nMet de bijdrage ontwikkelt het Centrum voor Vroegdiagnostiek methoden met het CanRisk-model en kunstmatige intelligentie om het persoonlijke risico op borstkanker beter in te schatten. Onderzoekers van het Antoni van Leeuwenhoek kijken daarnaast of patiënten met minder chemotherapie of een kortere hormoonbehandeling kunnen worden behandeld.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/zaan-de-wandel-brengt-cheques-ter-waarde-van-135000-euro",
+          "titel": "[Z]aan de Wandel brengt cheques ter waarde van 135.000 euro",
+          "datum": "2026-12-23T03:00:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/zaan-de-wandel-135000-euro-kankerzorg/",
+          "titel": "[Z]aan de Wandel haalt 135.000 euro op voor kankerzorg",
+          "datum": "2026-12-23T05:00:18.000Z"
+        }
+      ],
+      "eerste": "2026-12-23T03:00:00.000Z",
+      "laatste": "2026-12-23T05:00:18.000Z",
+      "aangemaaktOp": "2026-12-25T11:47:06.565Z",
+      "bijgewerktOp": "2026-12-25T11:47:06.565Z",
+      "model": "gemini-3.6-flash"
     }
   },
   "afgewezen": {
-    "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/|https://www.deorkaan.nl/merel-kingma-nieuwe-d66-wethouder/|https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/|https://zaanstad.nieuws.nl/gemeente/fractievoorzitter-d66-merel-kingma-nieuwe-wethouder": {
-      "op": "2026-12-18T08:01:03.163Z",
-      "permanent": true,
-      "reden": "De stukken beschrijven verschillende stappen in een lopend proces, van de voordracht van de kandidaat-wethouder tot haar uiteindelijke beëdiging door de gemeenteraad.",
-      "koppen": [
-        "Merel Kingma nieuwe D66-wethouder",
-        "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt",
-        "Fractievoorzitter D66 Merel Kingma nieuwe wethouder",
-        "Merel Kingma nu ook officieel D66-wethouder"
-      ]
-    },
     "https://regiozaanstad.nl/oostzaan-extra-maatregelen-veilige-jaarwisseling/|https://regiozaanstad.nl/zaandams-schuurtje-zwaar-illegaal-vuurwerk/|https://www.deorkaan.nl/14-jarige-aangehouden-na-vondst-explosieve-partij-in-zaandam/|https://zaanstad.nieuws.nl/112/zaandams-schuurtje-vol-vuurwerk-met-kracht-van-explosieven": {
       "op": "2026-12-19T08:00:48.073Z",
       "permanent": true,
@@ -585,6 +567,6 @@
       ]
     }
   },
-  "bijgewerkt": "2026-12-24T11:55:53.520Z",
+  "bijgewerkt": "2026-12-25T11:47:06.565Z",
   "modus": "schaduw"
 }

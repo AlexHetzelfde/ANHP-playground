@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-24T11:55:26.682Z",
+  "gegenereerdOp": "2026-12-25T11:46:51.378Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,10 +10,10 @@
     "formule": "v4-22806000",
     "routes": "r1-4edd5e7c",
     "tekst": {
-      "werklijst": 10,
-      "lokaal": 2,
+      "werklijst": 6,
+      "lokaal": 0,
       "opgehaald": 0,
-      "mislukt": 8,
+      "mislukt": 6,
       "uitgesteld": 0
     },
     "bewijsNieuw": 0,
@@ -22,8 +22,8 @@
     "tekstDekkingPct": 100,
     "stukken": 139,
     "bewijsStukken": 0,
-    "kandidaten": 15,
-    "metAnker": 15,
+    "kandidaten": 10,
+    "metAnker": 10,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -43,7 +43,7 @@
       "metMeerStukken": 4,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 4,
+      "aiGevraagd": 0,
       "aiBanden": 0,
       "metRoute": 0,
       "nieuwRood": 0,
@@ -56,12 +56,12 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/45_000_beschikbaar_voor_groene_vrijwilligersprojecten_Betrekken_bij_Groen_Fonds_2027",
       "soort": "nieuws",
       "kop": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.41,
-      "Kp": 0.22,
+      "K": 0.4,
+      "Kp": 0.21,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -84,8 +84,8 @@
       "key": "n:https://www.landschapnoordholland.nl/nieuws/eur45000-beschikbaar-voor-groene-vrijwilligersprojecten",
       "soort": "nieuws",
       "kop": "€45.000 beschikbaar voor groene vrijwilligersprojecten",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.42,
@@ -108,24 +108,6 @@
           "titel": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027"
         }
       ]
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zuiderwoude-2026-12-24-793d5c",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Zuiderwoude",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "gouw"
-      ],
-      "bewijs": []
     },
     {
       "key": "n:https://odnzkg.nl/nieuws/van-aanvraag-tot-show-zo-houden-we-vuurwerkshows-veilig/",
@@ -308,26 +290,6 @@
       "bewijs": []
     },
     {
-      "key": "n:https://www.hhnk.nl/uitvoeringsprogramma-uitvoering-en-handhaving-2027-vastgesteld",
-      "soort": "nieuws",
-      "kop": "Uitvoeringsprogramma Uitvoering en Handhaving 2027 vastgesteld",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.3,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "handhaving",
-        "uitvoering",
-        "uitvoeringsprogramma"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "n:https://www.landschapnoordholland.nl/nieuws/terugblik-14e-noord-hollandse-natuurdag",
       "soort": "nieuws",
       "kop": "Terugblik 14e Noord-Hollandse Natuurdag",
@@ -347,72 +309,6 @@
         "verandering",
         "aristo",
         "zalen"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://vng.nl/nieuws/3e-tussentijdse-wijziging-cao-gemeenten-en-cao-sgo-2025-2027",
-      "soort": "nieuws",
-      "kop": "3e tussentijdse wijziging Cao Gemeenten en Cao SGO 2025-2027",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "tussentijds",
-        "wijziging",
-        "randwijkma",
-        "2027marlie",
-        "tussentijd",
-        "betreft",
-        "reservistenverlof",
-        "ontvangst"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N242_bij_Winkel_en_Nieuwe_Niedorp_omleiding_van_4_op_5_januari",
-      "soort": "nieuws",
-      "kop": "N242 bij Winkel en Nieuwe Niedorp: omleiding van 4 op 5 januari",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.47,
-      "Kp": 0.3,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "winkel",
-        "niedorp",
-        "omleiding",
-        "alkmarseweg"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://vng.nl/nieuws/nieuwe-routekaart-helpt-gemeenten-bij-digitale-autonomie",
-      "soort": "nieuws",
-      "kop": "Nieuwe routekaart helpt gemeenten bij digitale autonomie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "routekart",
-        "autonomi",
-        "digital"
       ],
       "bewijs": []
     }
@@ -462,192 +358,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-12-11": {
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal": {
-        "kop": "Commissaris van de Koning bezoekt Bloemendaal",
-        "S": 0.17,
-        "route": "aanhoudend",
-        "K": 0.49,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-10-6beaef": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-10-43578f": {
-        "kop": "Stroomstoring in Volendam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/beets-2026-12-10-5669ea": {
-        "kop": "Stroomstoring in Beets",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N527_bij_Crailo_veiliger_voor_fietsers_en_voetgangers": {
-        "kop": "N527 bij Crailo veiliger voor fietsers en voetgangers",
-        "S": 0,
-        "route": "geen",
-        "K": 0.34,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Subsidie_aanpak_invasieve_exotische_planten_1_jaar_verlengd": {
-        "kop": "Subsidie aanpak invasieve exotische planten 1 jaar verlengd",
-        "S": 0,
-        "route": "geen",
-        "K": 0.1,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Overzicht_lopende_vergunningaanvragen_voor_datacenters": {
-        "kop": "Overzicht lopende vergunningaanvragen voor datacenters",
-        "S": 0,
-        "route": "geen",
-        "K": 0.1,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Procedure_nieuwe_burgemeester_Beverwijk_stopgezet": {
-        "kop": "Procedure nieuwe burgemeester Beverwijk stopgezet",
-        "S": 0,
-        "route": "geen",
-        "K": 0.1,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_8_5_miljoen_voor_bereikbaarheid_van_woningbouw_in_Amsterdam_Zuidoost_en_Ouder_Amstel": {
-        "kop": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel",
-        "S": 0,
-        "route": "geen",
-        "K": 0.69,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://odnzkg.nl/nieuws/tata-steel-vraagt-opnieuw-uitstel-voor-aanvullende-informatie-verduurzamingsproject/": {
-        "kop": "Tata Steel vraagt opnieuw uitstel voor aanvullende informatie verduurzamingsproject",
-        "S": 0,
-        "route": "geen",
-        "K": 0.13,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_Vier_van_Noord_Holland_tussen_de_profs_door_jagen_jonge_schaatsers_hun_droom_na": {
-        "kop": "De Vier van Noord-Holland: tussen de profs door jagen jonge schaatsers hun droom na",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_in_gesprek_met_grondeigenaren_over_natuur_in_binnenduinrand": {
-        "kop": "Provincie in gesprek met grondeigenaren over natuur in binnenduinrand",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-11-776a79": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-10-d630df": {
-        "kop": "Stroomstoring in Oostzaan",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-11-bda243": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/assendelft-2026-12-11-164d05": {
-        "kop": "Stroomstoring in Assendelft",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-11-4568b8": {
-        "kop": "Stroomstoring in Monnickendam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://noordholland.bestuurlijkeinformatie.nl/Document/View/9fb93023-6016-48c6-a90d-0124423e87f2": {
-        "kop": "woningbouw in Purmerend Oostflank",
-        "S": 0,
-        "route": "geen",
-        "K": 0.62,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa": {
-        "kop": "Metrostoring 2 oktober 2026",
-        "S": 0,
-        "route": "geen",
-        "K": 0.68,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N197_in_Heemskerk_op_17_december_dicht_voor_herstel_asfalt": {
-        "kop": "N197 in Heemskerk op 17 december dicht voor herstel asfalt",
-        "S": 0,
-        "route": "geen",
-        "K": 0.53,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/assendelft-2026-12-11-0035d4": {
-        "kop": "Stroomstoring in Assendelft",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-11-ca7cc3": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.61,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-11-bc0868": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-12-12": {
       "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal": {
         "kop": "Commissaris van de Koning bezoekt Bloemendaal",
@@ -2206,6 +1916,88 @@
         "S": 0,
         "route": "geen",
         "K": 0,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-25": {
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/45_000_beschikbaar_voor_groene_vrijwilligersprojecten_Betrekken_bij_Groen_Fonds_2027": {
+        "kop": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.4,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.landschapnoordholland.nl/nieuws/eur45000-beschikbaar-voor-groene-vrijwilligersprojecten": {
+        "kop": "€45.000 beschikbaar voor groene vrijwilligersprojecten",
+        "S": 0.19,
+        "route": "aanhoudend",
+        "K": 0.42,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://odnzkg.nl/nieuws/van-aanvraag-tot-show-zo-houden-we-vuurwerkshows-veilig/": {
+        "kop": "Van aanvraag tot show: zo houden we vuurwerkshows veilig",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/eerste-versie-van-de-verzuimnormberekenaar-voor-gemeenten": {
+        "kop": "Eerste versie van de verzuimnormberekenaar voor gemeenten",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/monitor-huisvesting-aandachtsgroepen-nu-ook-met-starters": {
+        "kop": "Monitor Huisvesting Aandachtsgroepen nu ook met starters",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/tarieven-curatoren-bewindvoerders-en-mentoren-gepubliceerd": {
+        "kop": "Tarieven curatoren, bewindvoerders en mentoren gepubliceerd",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/woo-documenten-publiceren-via-het-handmatig-aanleverloket": {
+        "kop": "Woo-documenten publiceren via het Handmatig Aanleverloket",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/conceptoverzicht-waarderingen-en-bewaartermijnen-2027": {
+        "kop": "Conceptoverzicht waarderingen en bewaartermijnen 2027",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vng.nl/nieuws/nieuwe-handreiking-ondersteunt-bij-aanwijzing-lokale-omroep": {
+        "kop": "Nieuwe handreiking ondersteunt bij aanwijzing lokale omroep",
+        "S": 0,
+        "route": "geen",
+        "K": 0.1,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.landschapnoordholland.nl/nieuws/terugblik-14e-noord-hollandse-natuurdag": {
+        "kop": "Terugblik 14e Noord-Hollandse Natuurdag",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
         "n": 0,
         "bronnen": 0
       }

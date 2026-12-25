@@ -1,9 +1,9 @@
 {
-  "gegenereerdOp": "2026-12-24T11:55:29.322Z",
+  "gegenereerdOp": "2026-12-25T11:46:55.353Z",
   "alertModus": "log",
   "bronnen": {
     "haarlem-nieuws-en-mededelingen": {
-      "laatsteScrape": "2026-12-24T11:55:29.322Z",
+      "laatsteScrape": "2026-12-25T11:46:55.353Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:52.381Z",
@@ -30,12 +30,12 @@
       },
       "gevonden": 10,
       "diagnostiek": {
-        "laatstePoging": "2026-12-24T11:55:29.322Z",
+        "laatstePoging": "2026-12-25T11:46:55.353Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51579667981",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51780045839",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
@@ -48,7 +48,7 @@
           "ongewijzigd": 0
         }
       },
-      "laatsteSucces": "2026-12-24T11:55:29.322Z",
+      "laatsteSucces": "2026-12-25T11:46:55.353Z",
       "laatsteBericht": {
         "kop": "Noodfonds Energie open op 4 januari 2027",
         "url": "https://haarlem.nl/noodfonds-energie-open-op-4-januari-2027",
@@ -65,7 +65,7 @@
   },
   "bronnenZonderRubriek": [],
   "gemini": {
-    "dag": "2026-12-24",
+    "dag": "2026-12-25",
     "gebruikt": 0,
     "wachtTot": null,
     "modellen": {
@@ -212,7 +212,7 @@
       "bijgewerkt": 0,
       "behouden": 0,
       "verdwenen": 0,
-      "verlopen": 1,
+      "verlopen": 0,
       "uitBerichten": 0,
       "uitCamera": 0,
       "dubbelVerwijderd": 0,
@@ -257,7 +257,7 @@
       "fouten": 0,
       "mislukt": 0,
       "geenTekst": 0,
-      "verlopen": 5,
+      "verlopen": 2,
       "aiReden": null,
       "nogOpen": 0
     },

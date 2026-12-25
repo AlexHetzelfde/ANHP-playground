@@ -2,8 +2,83 @@
   "versie": 2,
   "modus": "log",
   "gemeente": "zaanstad",
-  "bijgewerkt": "2026-12-24T11:55:53.520Z",
+  "bijgewerkt": "2026-12-25T11:47:06.565Z",
   "dossiers": [
+    {
+      "id": "d932ebc8e",
+      "gemeente": "zaanstad",
+      "naam": "Sluipverkeer en maatregelen Zuiddijk",
+      "tag": "VER",
+      "zoektermen": [
+        "zuiddijk"
+      ],
+      "anker": [
+        "zuiddijk"
+      ],
+      "ankerBron": "kandidaat",
+      "herkomst": "ai",
+      "regelVersie": 3,
+      "aangemaaktOp": "2026-12-18T09:00:55.315Z",
+      "laatsteBericht": "2026-12-24T12:47:00.000Z",
+      "laatstToegevoegd": "2026-12-25T11:47:06.565Z",
+      "uitgesloten": [],
+      "items": [
+        {
+          "u": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
+          "k": "Cameratoezicht Zuiddijk (Zaandam): periode afgelopen (t/m 2027-01-04), verlengd?",
+          "n": "Gemeente Zaanstad: cameratoezicht",
+          "b": "zaanstad-camera",
+          "t": "2027-01-04T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-22T12:02:50.563Z",
+          "y": "agenda",
+          "i": "3617808cf4"
+        },
+        {
+          "u": "https://www.rodi.nl/zaanstad/nieuws/516721/kapperszaak-bij-zuiddijk-in-zaandam-per-direct-dicht-na-vondst-drugs",
+          "k": "Kapperszaak bij Zuiddijk in Zaandam per direct dicht na vondst drugs",
+          "n": "Rodi",
+          "b": "rodi-zaanstad",
+          "t": "2026-12-24T12:47:00.000Z",
+          "toegevoegdOp": "2026-12-25T11:47:06.565Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.zaanstad.nl/pers/sluiting-kapperszaak-zaandam-na-aantreffen-verdovende-middelen",
+          "k": "Burgemeester sluit kapperszaak aan Zuiddijk in Zaandam na vondst verdovende middelen",
+          "n": "zaanstad-gemeente-pers",
+          "b": "zaanstad-gemeente-pers",
+          "t": "2026-12-24T00:00:00.000Z",
+          "toegevoegdOp": "2026-12-25T11:47:06.565Z"
+        },
+        {
+          "u": "https://www.deorkaan.nl/borden-paaltjes-en-waarschuwingen-moet-sluipverkeer-zuiddijk-tegengaan/",
+          "k": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-17T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-17T23:00:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
+          "k": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-13T13:01:05.976Z",
+          "toegevoegdOp": "2026-12-13T13:01:05.976Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.deorkaan.nl/cameratoezicht-zuiddijk-opnieuw-verlengd/",
+          "k": "Cameratoezicht Zuiddijk opnieuw verlengd",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-07T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-07T23:00:00.000Z",
+          "s": 1
+        }
+      ]
+    },
     {
       "id": "da88d28a8",
       "gemeente": "zaanstad",
@@ -366,64 +441,6 @@
           "b": "zaanstad-gemeente-pers",
           "t": "2026-12-11T00:00:00.000Z",
           "toegevoegdOp": "2026-12-11T00:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "d932ebc8e",
-      "gemeente": "zaanstad",
-      "naam": "Sluipverkeer en maatregelen Zuiddijk",
-      "tag": "VER",
-      "zoektermen": [
-        "zuiddijk"
-      ],
-      "anker": [
-        "zuiddijk"
-      ],
-      "ankerBron": "kandidaat",
-      "herkomst": "ai",
-      "regelVersie": 3,
-      "aangemaaktOp": "2026-12-18T09:00:55.315Z",
-      "laatsteBericht": "2026-12-17T23:00:00.000Z",
-      "laatstToegevoegd": "2026-12-22T12:02:50.563Z",
-      "uitgesloten": [],
-      "items": [
-        {
-          "u": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
-          "k": "Cameratoezicht Zuiddijk (Zaandam): periode afgelopen (t/m 2027-01-04), verlengd?",
-          "n": "Gemeente Zaanstad: cameratoezicht",
-          "b": "zaanstad-camera",
-          "t": "2027-01-04T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-22T12:02:50.563Z",
-          "y": "agenda",
-          "i": "3617808cf4"
-        },
-        {
-          "u": "https://www.deorkaan.nl/borden-paaltjes-en-waarschuwingen-moet-sluipverkeer-zuiddijk-tegengaan/",
-          "k": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-17T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-17T23:00:00.000Z",
-          "s": 1
-        },
-        {
-          "u": "https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
-          "k": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-13T13:01:05.976Z",
-          "toegevoegdOp": "2026-12-13T13:01:05.976Z",
-          "s": 1
-        },
-        {
-          "u": "https://www.deorkaan.nl/cameratoezicht-zuiddijk-opnieuw-verlengd/",
-          "k": "Cameratoezicht Zuiddijk opnieuw verlengd",
-          "n": "De Orkaan",
-          "b": "DeOrkaan",
-          "t": "2026-12-07T23:00:00.000Z",
-          "toegevoegdOp": "2026-12-07T23:00:00.000Z",
-          "s": 1
         }
       ]
     },
@@ -1629,6 +1646,21 @@
       "aantal": 3,
       "tijd": "2026-12-24T11:55:53.520Z",
       "reden": "ai-nee"
+    },
+    "drugsvondst": {
+      "aantal": 4,
+      "tijd": "2026-12-25T11:47:06.565Z",
+      "reden": "ai-nee"
+    },
+    "vondst": {
+      "aantal": 4,
+      "tijd": "2026-12-25T11:47:06.565Z",
+      "reden": "ai-nee"
+    },
+    "aannemer": {
+      "aantal": 3,
+      "tijd": "2026-12-25T11:47:06.565Z",
+      "reden": "te-weinig-bij-elkaar"
     }
   }
 }
