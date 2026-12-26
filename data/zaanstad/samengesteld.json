@@ -1,38 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-50db3ab1e7": {
-      "id": "s-50db3ab1e7",
-      "versie": 1,
-      "kop": "Altera koopt 67 huurappartementen op Hembrugterrein in Zaandam",
-      "alineas": [
-        "Vastgoedbelegger Altera koopt 67 appartementen in de vrije huursector en 40 parkeerplaatsen op het Hembrugterrein in Zaandam van ontwikkelaar Ten Brinke. De oplevering staat gepland voor 2028. Het woongebouw in Blok 4 in het noordelijke deel van het terrein krijgt 41 twee- en 26 driekamerappartementen.",
-        "De woningen zijn onderdeel van een gebiedsontwikkeling waar Ten Brinke, ABC Planontwikkeling en Life NL werken aan ongeveer 1.400 woningen. De plannen omvatten daarnaast de herbestemming van 34 monumentale gebouwen en het behoud van circa tien hectare bos. In november 2025 kocht belegger Invesco Real Estate al 161 vrije-sectorhuurappartementen op het terrein."
-      ],
-      "tekst": "Vastgoedbelegger Altera koopt 67 appartementen in de vrije huursector en 40 parkeerplaatsen op het Hembrugterrein in Zaandam van ontwikkelaar Ten Brinke. De oplevering staat gepland voor 2028. Het woongebouw in Blok 4 in het noordelijke deel van het terrein krijgt 41 twee- en 26 driekamerappartementen.\n\nDe woningen zijn onderdeel van een gebiedsontwikkeling waar Ten Brinke, ABC Planontwikkeling en Life NL werken aan ongeveer 1.400 woningen. De plannen omvatten daarnaast de herbestemming van 34 monumentale gebouwen en het behoud van circa tien hectare bos. In november 2025 kocht belegger Invesco Real Estate al 161 vrije-sectorhuurappartementen op het terrein.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/altera-koopt-huurwoningen-en-parkeerplaatsen-hembrugterrein",
-          "titel": "Altera koopt huurwoningen en parkeerplaatsen Hembrugterrein",
-          "datum": "2026-12-18T16:30:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/altera-koopt-67-huurappartementen-hemburgterrein/",
-          "titel": "Altera koopt 67 huurappartementen op Hembrugterrein",
-          "datum": "2026-12-18T17:00:29.000Z"
-        }
-      ],
-      "eerste": "2026-12-18T16:30:00.000Z",
-      "laatste": "2026-12-18T17:00:29.000Z",
-      "aangemaaktOp": "2026-12-19T08:00:48.073Z",
-      "bijgewerktOp": "2026-12-19T08:00:48.073Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-251b3ef41c": {
       "id": "s-251b3ef41c",
       "versie": 2,
@@ -70,109 +38,6 @@
       "laatste": "2026-12-20T23:00:00.000Z",
       "aangemaaktOp": "2026-12-19T08:00:48.073Z",
       "bijgewerktOp": "2026-12-21T11:01:10.380Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-1bbf0bde9d": {
-      "id": "s-1bbf0bde9d",
-      "versie": 1,
-      "kop": "EOD vernietigt zwaar illegaal vuurwerk uit schuurtje in Zaandam",
-      "alineas": [
-        "De Explosieven Opruimingsdienst Defensie heeft gisteren een partij zwaar illegaal vuurwerk vernietigd die agenten vonden in een schuurtje in Zaandam. In het schuurtje lagen onder meer een grote hoeveelheid Cobra's, mortieren en zelfgemaakt vuurwerk. Volgens de politie had het materiaal de kracht van een explosief en was het te gevaarlijk om regulier af te voeren.",
-        "Een veertienjarige jongen is verdachte in de zaak en wordt verhoord door de recherche. De politie stelt voor de gemeente een rapport op voor mogelijke bestuursrechtelijke maatregelen, zoals een tijdelijke pandsluiting."
-      ],
-      "tekst": "De Explosieven Opruimingsdienst Defensie heeft gisteren een partij zwaar illegaal vuurwerk vernietigd die agenten vonden in een schuurtje in Zaandam. In het schuurtje lagen onder meer een grote hoeveelheid Cobra's, mortieren en zelfgemaakt vuurwerk. Volgens de politie had het materiaal de kracht van een explosief en was het te gevaarlijk om regulier af te voeren.\n\nEen veertienjarige jongen is verdachte in de zaak en wordt verhoord door de recherche. De politie stelt voor de gemeente een rapport op voor mogelijke bestuursrechtelijke maatregelen, zoals een tijdelijke pandsluiting.",
-      "rubriek": "112",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/112/zaandams-schuurtje-vol-vuurwerk-met-kracht-van-explosieven",
-          "titel": "Zaandams schuurtje vol vuurwerk met kracht van explosieven",
-          "datum": "2026-12-18T13:31:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/zaandams-schuurtje-zwaar-illegaal-vuurwerk/",
-          "titel": "Zaandams schuurtje vol zwaar illegaal vuurwerk",
-          "datum": "2026-12-18T14:01:35.000Z"
-        }
-      ],
-      "eerste": "2026-12-18T13:31:00.000Z",
-      "laatste": "2026-12-18T14:01:35.000Z",
-      "aangemaaktOp": "2026-12-19T09:01:02.562Z",
-      "bijgewerktOp": "2026-12-19T09:01:02.562Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-0b1e036342": {
-      "id": "s-0b1e036342",
-      "versie": 1,
-      "kop": "Merel Kingma beëdigd als wethouder in Zaanstad",
-      "alineas": [
-        "Merel Kingma is op 17 december 2026 in de raadzaal van Zaanstad beëdigd als D66-wethouder. Zij volgt partijgenoot Saskia Groenewoud op, die op 7 december 2026 opstapte omdat zij haar werk niet meer kon combineren met privéomstandigheden.",
-        "Door het vertrek van Kingma uit de gemeenteraad is Guido van Zanen beëdigd als nieuw raadslid voor D66. Jochem de Haan volgt Kingma op als fractievoorzitter van de partij."
-      ],
-      "tekst": "Merel Kingma is op 17 december 2026 in de raadzaal van Zaanstad beëdigd als D66-wethouder. Zij volgt partijgenoot Saskia Groenewoud op, die op 7 december 2026 opstapte omdat zij haar werk niet meer kon combineren met privéomstandigheden.\n\nDoor het vertrek van Kingma uit de gemeenteraad is Guido van Zanen beëdigd als nieuw raadslid voor D66. Jochem de Haan volgt Kingma op als fractievoorzitter van de partij.",
-      "rubriek": "GEM",
-      "bronnen": [
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/guido-van-zanen-raadslid-d66-als-merel-kingma-wethouder-wordt/",
-          "titel": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt",
-          "datum": "2026-12-15T23:00:00.000Z"
-        },
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/fractievoorzitter-d66-merel-kingma-nieuwe-wethouder",
-          "titel": "Fractievoorzitter D66 Merel Kingma nieuwe wethouder",
-          "datum": "2026-12-17T12:30:00.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
-          "titel": "Merel Kingma nu ook officieel D66-wethouder",
-          "datum": "2026-12-17T23:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-15T23:00:00.000Z",
-      "laatste": "2026-12-17T23:00:00.000Z",
-      "aangemaaktOp": "2026-12-19T09:01:02.562Z",
-      "bijgewerktOp": "2026-12-19T09:01:02.562Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-1f4923c227": {
-      "id": "s-1f4923c227",
-      "versie": 1,
-      "kop": "Korfbalvereniging Koog Zaandijk ontvangt 5000 euro van VriendenLoterij voor ouderen",
-      "alineas": [
-        "Korfbalvereniging Koog Zaandijk in Koog aan de Zaan is uitgeroepen tot Club van de Week en ontvangt 5000 euro van de VriendenLoterij. De vereniging gebruikt de bijdrage voor activiteiten voor ouderen, zoals een bingolunch en een spelletjesmiddag.",
-        "Daarnaast houdt de club met het geld de contributie laag voor trainingsgroepen voor 75-plussers. Hierdoor kunnen senioren onder begeleiding van professionele trainers blijven sporten."
-      ],
-      "tekst": "Korfbalvereniging Koog Zaandijk in Koog aan de Zaan is uitgeroepen tot Club van de Week en ontvangt 5000 euro van de VriendenLoterij. De vereniging gebruikt de bijdrage voor activiteiten voor ouderen, zoals een bingolunch en een spelletjesmiddag.\n\nDaarnaast houdt de club met het geld de contributie laag voor trainingsgroepen voor 75-plussers. Hierdoor kunnen senioren onder begeleiding van professionele trainers blijven sporten.",
-      "rubriek": "SPO",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/sport/kv-koog-zaandijk-zet-bijdrage-vriendenloterij-in-voor-senioren",
-          "titel": "KV Koog Zaandijk zet bijdrage VriendenLoterij in voor senioren",
-          "datum": "2026-12-16T16:30:00.000Z"
-        },
-        {
-          "bronId": "rodi-zaanstad",
-          "bronNaam": "Rodi",
-          "url": "https://www.rodi.nl/zaanstad/nieuws/515992/korfbalvereniging-koog-zaandijk-krijgt-5-000-euro-voor-activiteiten-voor-ouderen",
-          "titel": "Korfbalvereniging Koog Zaandijk krijgt 5.000 euro voor activiteiten voor ouderen",
-          "datum": "2026-12-17T10:31:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-16T16:30:00.000Z",
-      "laatste": "2026-12-17T10:31:00.000Z",
-      "aangemaaktOp": "2026-12-19T10:00:54.915Z",
-      "bijgewerktOp": "2026-12-19T10:00:54.915Z",
       "model": "gemini-3.8-flash"
     },
     "s-fdf2fab5c2": {
@@ -501,39 +366,41 @@
       "aangemaaktOp": "2026-12-25T11:47:06.565Z",
       "bijgewerktOp": "2026-12-25T11:47:06.565Z",
       "model": "gemini-3.6-flash"
+    },
+    "s-52ca512acd": {
+      "id": "s-52ca512acd",
+      "versie": 1,
+      "kop": "Bewoners Weverstraat in Wormerveer vragen Zaanstad om aanpak kamerverhuur",
+      "alineas": [
+        "Bewoners van de Weverstraat in Wormerveer vragen de gemeente Zaanstad om op te treden tegen aanhoudende kamerverhuur in meerdere woningen. De eigenaar van de panden is door de Raad van State in het ongelijk gesteld over de benodigde vergunningen en kreeg een dwangsom opgelegd, maar volgens omwonenden is de situatie niet veranderd.",
+        "Volgens de omwonenden worden de huizen nog steeds aan meerdere afzonderlijke personen verhuurd en zorgen wisselende bewoners voor vervuiling in tuinen en regelmatige wietgeuroverlast. Uit de uitspraak van de Raad van State werd niet duidelijk of de benodigde vergunningen inmiddels zijn aangevraagd en of de eigenaar daar nog kans op heeft."
+      ],
+      "tekst": "Bewoners van de Weverstraat in Wormerveer vragen de gemeente Zaanstad om op te treden tegen aanhoudende kamerverhuur in meerdere woningen. De eigenaar van de panden is door de Raad van State in het ongelijk gesteld over de benodigde vergunningen en kreeg een dwangsom opgelegd, maar volgens omwonenden is de situatie niet veranderd.\n\nVolgens de omwonenden worden de huizen nog steeds aan meerdere afzonderlijke personen verhuurd en zorgen wisselende bewoners voor vervuiling in tuinen en regelmatige wietgeuroverlast. Uit de uitspraak van de Raad van State werd niet duidelijk of de benodigde vergunningen inmiddels zijn aangevraagd en of de eigenaar daar nog kans op heeft.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/gemeente/kamerverhuur-wormerveer-gaat-door-ondanks-uitspraak-rvs",
+          "titel": "Kamerverhuur Wormerveer gaat door ondanks uitspraak RvS",
+          "datum": "2026-12-22T15:00:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/kamerverhuur-wormerveer-blijft-ondanks-uitspraak-doorgaan/",
+          "titel": "Kamerverhuur Wormerveer blijft ondanks uitspraak doorgaan",
+          "datum": "2026-12-22T15:34:03.000Z"
+        }
+      ],
+      "eerste": "2026-12-22T15:00:00.000Z",
+      "laatste": "2026-12-22T15:34:03.000Z",
+      "aangemaaktOp": "2026-12-26T11:15:44.737Z",
+      "bijgewerktOp": "2026-12-26T11:15:44.737Z",
+      "model": "gemini-3.8-flash"
     }
   },
   "afgewezen": {
-    "https://regiozaanstad.nl/oostzaan-extra-maatregelen-veilige-jaarwisseling/|https://regiozaanstad.nl/zaandams-schuurtje-zwaar-illegaal-vuurwerk/|https://www.deorkaan.nl/14-jarige-aangehouden-na-vondst-explosieve-partij-in-zaandam/|https://zaanstad.nieuws.nl/112/zaandams-schuurtje-vol-vuurwerk-met-kracht-van-explosieven": {
-      "op": "2026-12-19T08:00:48.073Z",
-      "permanent": true,
-      "reden": "Stuk 3 gaat over veiligheidsmaatregelen rond de jaarwisseling in Oostzaan, terwijl de andere stukken gaan over een vuurwerkvondst in Zaandam.",
-      "koppen": [
-        "14-jarige aangehouden na vondst explosieve partij in Zaandam",
-        "Zaandams schuurtje vol vuurwerk met kracht van explosieven",
-        "Oostzaan neemt extra maatregelen voor veilige jaarwisseling",
-        "Zaandams schuurtje vol zwaar illegaal vuurwerk"
-      ]
-    },
-    "https://regiozaanstad.nl/oostzaan-extra-maatregelen-veilige-jaarwisseling/|https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren|https://zaansactueel.nl/nieuws/extra-toezicht-en-vertier-moeten-jaarwisseling-in-goede-banen-leiden/": {
-      "op": "2026-12-19T09:01:02.562Z",
-      "permanent": true,
-      "reden": "De eerste twee stukken gaan over maatregelen van de gemeente Zaanstad rond de jaarwisseling, terwijl het derde stuk over Oostzaan gaat.",
-      "koppen": [
-        "Extra toezicht en vertier moeten jaarwisseling in goede banen leiden",
-        "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuurwerkverbod: dit gaat er gebeuren",
-        "Oostzaan neemt extra maatregelen voor veilige jaarwisseling"
-      ]
-    },
-    "https://regiozaanstad.nl/oostzaan-extra-maatregelen-veilige-jaarwisseling/|https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren": {
-      "op": "2026-12-19T10:16:09.564Z",
-      "permanent": true,
-      "reden": "De stukken behandelen maatregelen rond de jaarwisseling in twee verschillende gemeenten, namelijk Zaanstad en Oostzaan.",
-      "koppen": [
-        "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuurwerkverbod: dit gaat er gebeuren",
-        "Oostzaan neemt extra maatregelen voor veilige jaarwisseling"
-      ]
-    },
     "https://regiozaanstad.nl/oostzaan-extra-maatregelen-veilige-jaarwisseling/|https://www.deorkaan.nl/vuurwerkverbod-verblijfsontzeggingen-preventie-boetes-extra-licht-en-cameratoezicht/|https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren|https://zaansactueel.nl/nieuws/extra-toezicht-en-vertier-moeten-jaarwisseling-in-goede-banen-leiden/": {
       "op": "2026-12-20T09:01:11.195Z",
       "permanent": true,
@@ -565,8 +432,28 @@
         "Wormerse voetbalvereniging WSV’30 verlengt contract van hoofdtrainer Joep Groen",
         "Sporting Krommenie verlengt samenwerking met trainersduo"
       ]
+    },
+    "https://regiozaanstad.nl/evean-krijgt-schadevergoeding-na-onjuiste-urenregistratie/|https://regiozaanstad.nl/twaalf-jaar-cel-doodslag-sekswerker-zaandam/|https://zaanstad.nieuws.nl/bedrijvigheid/evean-krijgt-geld-terug-van-sjoemelende-medewerkster|https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee": {
+      "op": "2026-12-26T11:15:44.737Z",
+      "permanent": true,
+      "reden": "De artikelen behandelen twee verschillende gebeurtenissen: urenfraude bij zorgorganisatie Evean en een veroordeling voor doodslag in Zaandam.",
+      "koppen": [
+        "Evean krijgt geld terug van sjoemelende medewerkster",
+        "Evean krijgt 4.778 euro terug na onjuiste urenregistratie",
+        "Tot twaalf jaar cel voor doodslag op Roemeense prostituee",
+        "Tot twaalf jaar cel voor doodslag op sekswerker in Zaandam"
+      ]
+    },
+    "https://www.rodi.nl/zaanstad/nieuws/516620/openingstijden-supermarkten-zaanstad-met-kerst-hier-kun-je-nog-boodschappen-doen|https://zaanstad.nieuws.nl/bedrijvigheid/boodschappen-doen-vooral-tweede-kerstdag-haast-overal-mogelijk": {
+      "op": "2026-12-26T11:15:44.737Z",
+      "permanent": true,
+      "reden": "Een overzicht van de openingstijden van supermarkten tijdens de kerstdagen is een servicebericht en geen nieuwswaardige gebeurtenis.",
+      "koppen": [
+        "Openingstijden supermarkten Zaanstad met kerst: hier kun je nog boodschappen doen",
+        "Boodschappen doen vooral Tweede Kerstdag haast overal mogelijk"
+      ]
     }
   },
-  "bijgewerkt": "2026-12-25T11:47:06.565Z",
+  "bijgewerkt": "2026-12-26T11:15:44.737Z",
   "modus": "schaduw"
 }

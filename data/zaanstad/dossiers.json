@@ -2,7 +2,7 @@
   "versie": 2,
   "modus": "log",
   "gemeente": "zaanstad",
-  "bijgewerkt": "2026-12-25T11:47:06.565Z",
+  "bijgewerkt": "2026-12-26T11:15:44.737Z",
   "dossiers": [
     {
       "id": "d932ebc8e",
@@ -75,6 +75,54 @@
           "b": "DeOrkaan",
           "t": "2026-12-07T23:00:00.000Z",
           "toegevoegdOp": "2026-12-07T23:00:00.000Z",
+          "s": 1
+        }
+      ]
+    },
+    {
+      "id": "d557d1977",
+      "gemeente": "zaanstad",
+      "naam": "Vertraging herinrichting Damgebied",
+      "tag": "GEM",
+      "zoektermen": [
+        "damgebied"
+      ],
+      "anker": [
+        "damgebied"
+      ],
+      "ankerBron": "kandidaat",
+      "herkomst": "ai",
+      "regelVersie": 3,
+      "aangemaaktOp": "2026-12-26T11:15:44.737Z",
+      "laatsteBericht": "2026-12-24T14:30:00.000Z",
+      "laatstToegevoegd": "2026-12-24T14:30:00.000Z",
+      "uitgesloten": [],
+      "items": [
+        {
+          "u": "https://zaanstad.nieuws.nl/gemeente/werk-damgebied-uitgesteld-wegens-ontbreken-aannemer",
+          "k": "Werk Damgebied uitgesteld wegens ontbreken aannemer",
+          "n": "Zaanstad Nieuws",
+          "b": "zaanstad-nieuws",
+          "t": "2026-12-24T14:30:00.000Z",
+          "toegevoegdOp": "2026-12-24T14:30:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.deorkaan.nl/herinrichting-damgebied-uitgesteld-tot-onbepaalde-tijd/",
+          "k": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-17T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-17T23:00:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://zaansactueel.nl/nieuws/opknapbeurt-damgebied-loop-vertraging-op/",
+          "k": "Opknapbeurt Damgebied loop vertraging op",
+          "n": "zaansactueel",
+          "b": "zaansactueel",
+          "t": "2026-12-17T16:46:16.000Z",
+          "toegevoegdOp": "2026-12-17T16:46:16.000Z",
           "s": 1
         }
       ]
@@ -1661,6 +1709,16 @@
       "aantal": 3,
       "tijd": "2026-12-25T11:47:06.565Z",
       "reden": "te-weinig-bij-elkaar"
+    },
+    "zmc": {
+      "aantal": 3,
+      "tijd": "2026-12-26T11:15:44.737Z",
+      "reden": "te-weinig-bij-elkaar"
+    },
+    "kerstman": {
+      "aantal": 3,
+      "tijd": "2026-12-26T11:15:44.737Z",
+      "reden": "ai-nee"
     }
   }
 }

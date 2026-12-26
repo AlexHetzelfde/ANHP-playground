@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-25T11:46:51.378Z",
+  "gegenereerdOp": "2026-12-26T11:15:27.718Z",
   "modus": "schaduw",
   "stempel": "r1-4edd5e7c",
   "stats": {
@@ -84,6 +84,10 @@
       "zonderDoel": []
     },
     "2026-12-25": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-26": {
       "nieuwRood": [],
       "zonderDoel": []
     }
