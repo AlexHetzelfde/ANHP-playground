@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-26T11:15:27.718Z",
+  "gegenereerdOp": "2026-12-27T11:26:06.976Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -1031,48 +1031,6 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Nieuwe omgevingsvisie van provincie Noord-Holland is aangepast na massale steun voor zienswijze"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "c5e9ad89ed-v1",
-      "groepId": "c5e9ad89ed",
-      "versie": 1,
-      "url": "https://noordholland.bestuurlijkeinformatie.nl/Document/View/7d6a520a-c1d4-4487-a092-31409febadcb",
-      "kop": "Partij voor de Dieren stelt vragen over damhertenafschot in de duinen",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-12-17T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 892,
-      "afgekapt": true,
-      "bronId": "noordholland-bestuurlijkeinformatie-reports",
-      "bronNaam": "Provincie Ibabs",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-19T17:51:41.183Z",
-      "gecontroleerdOp": "2026-12-20T12:49:54.796Z",
-      "bronTitel": "Damhertenafschot in de duinen",
-      "bronLengte": 5997,
-      "ruimVenster": true,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
       },
       "tagVersie": 2
     }

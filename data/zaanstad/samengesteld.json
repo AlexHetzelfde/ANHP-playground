@@ -72,38 +72,6 @@
       "bijgewerktOp": "2026-12-21T10:01:07.247Z",
       "model": "gemini-3.8-flash"
     },
-    "s-c8c9f4fcc5": {
-      "id": "s-c8c9f4fcc5",
-      "versie": 1,
-      "kop": "Tien sociale huurwoningen voor starters opgeleverd in Oostzaan",
-      "alineas": [
-        "Aan de Dokter Snijderstraat in Oostzaan zijn donderdag 17 december tien nieuwe sociale huurwoningen van Woningbouwvereniging Oostzaanse Volkshuisvesting feestelijk opgeleverd. De eengezinswoningen zijn bestemd voor starters tot 35 jaar.",
-        "De duurzaam gebouwde huizen van 76 vierkante meter staan verdeeld over twee blokken van vijf. De nieuwbouw maakt deel uit van de vernieuwing van de Doktersbuurt, waar in 2021 al woningen voor ouderen bijkwamen en bestaande huurwoningen werden verduurzaamd."
-      ],
-      "tekst": "Aan de Dokter Snijderstraat in Oostzaan zijn donderdag 17 december tien nieuwe sociale huurwoningen van Woningbouwvereniging Oostzaanse Volkshuisvesting feestelijk opgeleverd. De eengezinswoningen zijn bestemd voor starters tot 35 jaar.\n\nDe duurzaam gebouwde huizen van 76 vierkante meter staan verdeeld over twee blokken van vijf. De nieuwbouw maakt deel uit van de vernieuwing van de Doktersbuurt, waar in 2021 al woningen voor ouderen bijkwamen en bestaande huurwoningen werden verduurzaamd.",
-      "rubriek": "WON",
-      "bronnen": [
-        {
-          "bronId": "zaansactueel",
-          "bronNaam": "zaansactueel",
-          "url": "https://zaansactueel.nl/nieuws/tien-nieuwe-huurwoningen-geven-jonge-oostzaners-kans-op-een-eigen-plek/",
-          "titel": "Tien nieuwe huurwoningen geven jonge Oostzaners kans op een eigen plek",
-          "datum": "2026-12-18T14:21:20.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/tien-sociale-starterswoningen-opgeleverd-in-oostzaan/",
-          "titel": "Tien ‘sociale starterswoningen’ opgeleverd in Oostzaan",
-          "datum": "2026-12-18T23:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-18T14:21:20.000Z",
-      "laatste": "2026-12-18T23:00:00.000Z",
-      "aangemaaktOp": "2026-12-20T08:01:00.336Z",
-      "bijgewerktOp": "2026-12-20T08:01:00.336Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-d08c2ad94a": {
       "id": "s-d08c2ad94a",
       "versie": 1,
@@ -401,17 +369,6 @@
     }
   },
   "afgewezen": {
-    "https://regiozaanstad.nl/oostzaan-extra-maatregelen-veilige-jaarwisseling/|https://www.deorkaan.nl/vuurwerkverbod-verblijfsontzeggingen-preventie-boetes-extra-licht-en-cameratoezicht/|https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren|https://zaansactueel.nl/nieuws/extra-toezicht-en-vertier-moeten-jaarwisseling-in-goede-banen-leiden/": {
-      "op": "2026-12-20T09:01:11.195Z",
-      "permanent": true,
-      "reden": "De stukken gaan over verschillende aankondigingen en maatregelen voor de jaarwisseling van afzonderlijke gemeenten (Zaanstad en Oostzaan).",
-      "koppen": [
-        "Extra toezicht en vertier moeten jaarwisseling in goede banen leiden",
-        "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuurwerkverbod: dit gaat er gebeuren",
-        "Oostzaan neemt extra maatregelen voor veilige jaarwisseling",
-        "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht en cameratoezicht"
-      ]
-    },
     "https://regiozaanstad.nl/oorzaak-nieuwe-hobbel-zaanbrug-nog-onderzocht/|https://regiozaanstad.nl/werkgelegenheid-groeit-ruimte-bedrijven-krimpt/|https://www.deorkaan.nl/the-city-zaandam-nadert-voltooiing-bouwmarathon/|https://zaanstad.nieuws.nl/actueel/oorzaak-teruggekeerde-hobbel-bij-zaanbrug-nog-in-onderzoek|https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer": {
       "op": "2026-12-23T11:49:03.385Z",
       "permanent": true,
@@ -454,6 +411,6 @@
       ]
     }
   },
-  "bijgewerkt": "2026-12-26T11:15:44.737Z",
+  "bijgewerkt": "2026-12-27T11:26:23.863Z",
   "modus": "schaduw"
 }

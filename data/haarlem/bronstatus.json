@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-26T11:15:25.879Z",
+  "gegenereerdOp": "2026-12-27T11:26:07.729Z",
   "samenvatting": {
     "totaal": 1,
     "gezond": 1,
@@ -17,18 +17,18 @@
       "status": "gezond",
       "sinds": "2026-12-24T11:55:29.322Z",
       "reden": null,
-      "laatsteScrape": "2026-12-26T11:15:25.879Z",
-      "laatsteSucces": "2026-12-26T11:15:25.879Z",
+      "laatsteScrape": "2026-12-27T11:26:07.729Z",
+      "laatsteSucces": "2026-12-27T11:26:07.729Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "diagnostiek": {
-        "laatstePoging": "2026-12-26T11:15:25.879Z",
+        "laatstePoging": "2026-12-27T11:26:07.729Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/51939704150",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52101375104",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
