@@ -2,8 +2,55 @@
   "versie": 2,
   "modus": "log",
   "gemeente": "zaanstad",
-  "bijgewerkt": "2026-12-27T11:26:23.863Z",
+  "bijgewerkt": "2026-12-28T13:39:56.196Z",
   "dossiers": [
+    {
+      "id": "d2aaebc64",
+      "gemeente": "zaanstad",
+      "naam": "Overname molen De Kat door De Zaansche Molen",
+      "tag": "CUL",
+      "zoektermen": [
+        "zaansche"
+      ],
+      "anker": [
+        "zaansche"
+      ],
+      "ankerBron": "kandidaat",
+      "herkomst": "ai",
+      "regelVersie": 3,
+      "aangemaaktOp": "2026-12-28T13:39:56.196Z",
+      "laatsteBericht": "2026-12-28T10:51:00.000Z",
+      "laatstToegevoegd": "2026-12-28T10:51:00.000Z",
+      "uitgesloten": [],
+      "items": [
+        {
+          "u": "https://www.rodi.nl/zaanstad/nieuws/516831/de-zaansche-molen-neemt-de-kat-over-nieuwe-vrijwilligers-op-de-zaanse-schans-worden-gezocht",
+          "k": "De Zaansche Molen neemt De Kat over: nieuwe vrijwilligers op de Zaanse Schans worden gezocht",
+          "n": "Rodi",
+          "b": "rodi-zaanstad",
+          "t": "2026-12-28T10:51:00.000Z",
+          "toegevoegdOp": "2026-12-28T10:51:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://zaanstad.nieuws.nl/bedrijvigheid/de-zaansche-molen-neemt-exploitatie-de-kat-over-in-januari",
+          "k": "De Zaansche Molen neemt exploitatie De Kat over in januari",
+          "n": "Zaanstad Nieuws",
+          "b": "zaanstad-nieuws",
+          "t": "2026-12-27T15:00:00.000Z",
+          "toegevoegdOp": "2026-12-27T15:00:00.000Z",
+          "s": 1
+        },
+        {
+          "u": "https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/",
+          "k": "De Zaansche Molen zoekt vrijwilligers voor verfmolen De Kat op Zaanse Schans",
+          "n": "zaanschemolen-nieuws",
+          "b": "zaanschemolen-nieuws",
+          "t": "2026-12-24T14:07:26.000Z",
+          "toegevoegdOp": "2026-12-24T14:07:26.000Z"
+        }
+      ]
+    },
     {
       "id": "d62aa2878",
       "gemeente": "zaanstad",
@@ -1878,6 +1925,16 @@
     "kerstman": {
       "aantal": 3,
       "tijd": "2026-12-26T11:15:44.737Z",
+      "reden": "ai-nee"
+    },
+    "oliebol": {
+      "aantal": 4,
+      "tijd": "2026-12-28T13:39:56.196Z",
+      "reden": "ai-nee"
+    },
+    "kerstbom": {
+      "aantal": 3,
+      "tijd": "2026-12-28T13:39:56.196Z",
       "reden": "ai-nee"
     }
   }

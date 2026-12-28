@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-27T11:26:07.729Z",
+  "gegenereerdOp": "2026-12-28T13:39:43.227Z",
   "samenvatting": {
     "totaal": 1,
     "gezond": 1,
@@ -17,18 +17,18 @@
       "status": "gezond",
       "sinds": "2026-12-24T11:55:29.322Z",
       "reden": null,
-      "laatsteScrape": "2026-12-27T11:26:07.729Z",
-      "laatsteSucces": "2026-12-27T11:26:07.729Z",
+      "laatsteScrape": "2026-12-28T13:39:43.227Z",
+      "laatsteSucces": "2026-12-28T13:39:43.227Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "diagnostiek": {
-        "laatstePoging": "2026-12-27T11:26:07.729Z",
+        "laatstePoging": "2026-12-28T13:39:43.227Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52101375104",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52306749920",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
@@ -54,11 +54,11 @@
         "tijd": "2026-12-21T12:00:00.000Z"
       },
       "ritme": {
-        "niveau": "actief",
+        "niveau": "rustig",
         "snelheidPerDag": 0,
         "nieuwLaatste2Dagen": 0,
         "laatsteNieuw": "2026-12-21T09:00:58.981Z",
-        "sindsNiveau": "2026-12-21T08:00:52.381Z"
+        "sindsNiveau": "2026-12-28T13:39:43.227Z"
       },
       "kan": null
     }

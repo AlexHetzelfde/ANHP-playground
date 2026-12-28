@@ -1,82 +1,38 @@
 {
-  "gegenereerdOp": "2026-12-27T11:26:23.863Z",
+  "gegenereerdOp": "2026-12-28T13:39:56.196Z",
   "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 743,
-    "verhalen": 501,
-    "metMeerStukken": 108,
+    "stukken": 773,
+    "verhalen": 517,
+    "metMeerStukken": 113,
     "bijgesneden": 3,
     "teGroot": 0,
-    "aiGevraagd": 12,
-    "aiBanden": 0,
+    "aiGevraagd": 17,
+    "aiBanden": 2,
     "metRoute": 2,
     "nieuwRood": 0,
-    "zonderDoel": 1,
+    "zonderDoel": 0,
     "routeRood": 7
   },
   "verhalen": [
     {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
-      "kop": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 1,
-        "eerste": "2026-12-25T10:31:00.000Z",
-        "laatste": "2026-12-25T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 12 uur (Zaanstad.nieuws.nl, regiozaanstad, De Orkaan)",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-25T10:31:00.000Z",
-          "type": null,
-          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
-        },
-        {
-          "k": "n:https://regiozaanstad.nl/twaalf-jaar-cel-doodslag-sekswerker-zaandam/",
-          "bron": "regiozaanstad",
-          "datum": "2026-12-25T10:39:48.000Z",
-          "type": null,
-          "titel": "Tot twaalf jaar cel voor doodslag op sekswerker in Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/twaalf-jaar-cel-voor-doodslag-ana-maria-in-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/snoep-voor-het-oog-iets-van-licht/",
       "kop": "Snoep voor het oog: iets van licht",
       "meting": {
-        "stukken": 8,
+        "stukken": 9,
         "media": 1,
-        "mediaStukken": 8,
+        "mediaStukken": 9,
         "echo": 0,
         "onafhankelijk": 1,
-        "dagen": 8,
+        "dagen": 9,
         "eerste": "2026-12-11T23:00:00.000Z",
-        "laatste": "2026-12-27T11:26:23.863Z"
+        "laatste": "2026-12-28T13:39:56.196Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 16 dagen met stukken op 8 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 9 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -91,7 +47,7 @@
         {
           "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-deel-1-fred-wolf/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-21T14:00:57.834Z",
+          "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "2026 in 100 foto’s, deel 1: Fred Wolf"
         },
@@ -136,6 +92,78 @@
           "datum": "2026-12-27T11:26:23.863Z",
           "type": null,
           "titel": "2026 in 100 foto’s, deel 7: Jur Bakker"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-deel-8-nico-koller/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-28T13:39:56.196Z",
+          "type": null,
+          "titel": "2026 in 100 foto’s, deel 8: Nico Koller"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/een-kerstboom-met-een-verleden-en-een-toekomst/",
+      "kop": "Bomen over boom: een kerstboom met een verleden (en een toekomst)",
+      "meting": {
+        "stukken": 6,
+        "media": 1,
+        "mediaStukken": 6,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 6,
+        "eerste": "2026-12-17T18:01:14.442Z",
+        "laatste": "2026-12-28T13:39:56.196Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 11 dagen met stukken op 6 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/een-kerstboom-met-een-verleden-en-een-toekomst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T18:01:14.442Z",
+          "type": null,
+          "titel": "Bomen over boom: een kerstboom met een verleden (en een toekomst)"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bomen-over-boom-kerstboompje-voor-het-leven-en-daar-voorbij/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Bomen over boom: kerstboompje voor het leven en daar voorbij…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bomen-over-boom-de-laatste-kerstboom-van-vd-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Bomen over boom: de laatste kerstboom van V&D Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bomen-over-boom-de-yayoi-kusamaboom-van-jan-de-bruin/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-23T11:49:03.385Z",
+          "type": null,
+          "titel": "Bomen over boom: de Yayoi Kusamaboom van Jan de Bruin"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bomen-over-boom-de-zorgboerderijboom-van-wil-en-mieke-%f0%9f%8e%99/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-24T11:55:53.520Z",
+          "type": null,
+          "titel": "Bomen over boom: de zorgboerderijboom van Wil en Mieke 🎙"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bomen-over-boom-antieke-ballen-en-een-kerstzwaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-28T13:39:56.196Z",
+          "type": null,
+          "titel": "Bomen over boom: antieke ballen en een kerstzwaan…"
         }
       ]
     },
@@ -391,7 +419,7 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/fefee502-87e7-4766-a661-aaf8e8677c6d",
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-14T23:00:00.000Z",
-          "type": "overig",
+          "type": null,
           "titel": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerko…"
         },
         {
@@ -412,7 +440,7 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1bfca00d-6363-48f9-83ec-95e8c507c1c3",
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-16T23:00:00.000Z",
-          "type": "overig",
+          "type": null,
           "titel": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende ka…"
         }
       ]
@@ -892,7 +920,7 @@
         "onafhankelijk": 3,
         "dagen": 2,
         "eerste": "2026-12-18T09:52:00.000Z",
-        "laatste": "2026-12-21T11:01:10.380Z"
+        "laatste": "2026-12-20T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -913,7 +941,7 @@
         {
           "k": "n:https://www.deorkaan.nl/persbericht-bijna-11-the-classic-house-in-de-adelaar/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-21T11:01:10.380Z",
+          "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Persbericht bijna 1:1 The Classic House in De Adelaar"
         }
@@ -992,6 +1020,44 @@
           "datum": "2026-12-22T02:47:00.000Z",
           "type": null,
           "titel": "Tien nieuwe sociale gezinswoningen voor starters in Oostzaan"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
+      "kop": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 1,
+        "eerste": "2026-12-25T10:31:00.000Z",
+        "laatste": "2026-12-25T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-25T10:31:00.000Z",
+          "type": null,
+          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/twaalf-jaar-cel-doodslag-sekswerker-zaandam/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-25T10:39:48.000Z",
+          "type": null,
+          "titel": "Tot twaalf jaar cel voor doodslag op sekswerker in Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/twaalf-jaar-cel-voor-doodslag-ana-maria-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam"
         }
       ]
     },
@@ -1173,7 +1239,7 @@
         "onafhankelijk": 3,
         "dagen": 4,
         "eerste": "2026-12-11T00:00:00.000Z",
-        "laatste": "2026-12-21T13:00:59.462Z"
+        "laatste": "2026-12-20T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1215,7 +1281,7 @@
         {
           "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-elzenstraat-en-parkrijklaan/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-21T13:00:59.462Z",
+          "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
         }
@@ -1232,7 +1298,7 @@
         "onafhankelijk": 3,
         "dagen": 3,
         "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-21T15:00:49.754Z"
+        "laatste": "2026-12-20T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1267,7 +1333,7 @@
         {
           "k": "n:https://www.deorkaan.nl/zaanse-bijstandsschandpaal-vier-mensen-meldden-zich-na-publicatie/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-21T15:00:49.754Z",
+          "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
         }
@@ -1382,7 +1448,7 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
           "bron": "ibabs-ingekomen-stukken",
           "datum": "2026-12-15T23:00:00.000Z",
-          "type": "gepland",
+          "type": null,
           "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarde…"
         },
         {
@@ -1443,44 +1509,6 @@
           "datum": "2026-12-19T14:00:00.000Z",
           "type": null,
           "titel": "Monitoring sluipverkeer tijdens afsluiting kruising Wibautstraat"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
-      "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-08T23:00:00.000Z",
-        "laatste": "2026-12-21T11:01:10.380Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Bekijk onze nieuwsbrief Jeugd 0-4"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-14T16:00:00.000Z",
-          "type": null,
-          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-21T11:01:10.380Z",
-          "type": null,
-          "titel": "Waarheen kerstvakantie kinder-special ✨"
         }
       ]
     },
@@ -1878,6 +1906,10 @@
           "sinds": "2026-12-27T11:26:23.863Z"
         }
       ]
+    },
+    "2026-12-28": {
+      "nieuwRood": [],
+      "zonderDoel": []
     }
   }
 }

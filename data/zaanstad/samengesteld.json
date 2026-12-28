@@ -1,77 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-251b3ef41c": {
-      "id": "s-251b3ef41c",
-      "versie": 2,
-      "kop": "The Classic House eerste vaste huurder in De Adelaar in Wormerveer",
-      "alineas": [
-        "The Classic House heeft zijn intrek genomen op de begane grond van rijksmonument De Adelaar in Wormerveer. Het bedrijf in sanitair, keukens en interieur huurt circa 950 vierkante meter en is daarmee de eerste vaste huurder van het gebouw.",
-        "De voormalige zeepziederij was tot het faillissement in 2025 het hoofdkantoor van modemerk Vanilia. Op de drie verdiepingen boven The Classic House is nog circa 2.700 vierkante meter aan kantoor-, werk- en presentatieruimte beschikbaar."
-      ],
-      "tekst": "The Classic House heeft zijn intrek genomen op de begane grond van rijksmonument De Adelaar in Wormerveer. Het bedrijf in sanitair, keukens en interieur huurt circa 950 vierkante meter en is daarmee de eerste vaste huurder van het gebouw.\n\nDe voormalige zeepziederij was tot het faillissement in 2025 het hoofdkantoor van modemerk Vanilia. Op de drie verdiepingen boven The Classic House is nog circa 2.700 vierkante meter aan kantoor-, werk- en presentatieruimte beschikbaar.",
-      "rubriek": "WON",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/the-classic-house-eerste-vaste-huurder-de-adelaar-in-wormerveer",
-          "titel": "The Classic House eerste vaste huurder De Adelaar in Wormerveer",
-          "datum": "2026-12-18T09:52:00.000Z"
-        },
-        {
-          "bronId": "zaansactueel",
-          "bronNaam": "zaansactueel",
-          "url": "https://zaansactueel.nl/nieuws/de-adelaar-slaat-zijn-vleugels-weer-uit-in-wormerveer/",
-          "titel": "De Adelaar slaat zijn vleugels weer uit in Wormerveer",
-          "datum": "2026-12-18T13:53:42.000Z"
-        },
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/persbericht-bijna-11-the-classic-house-in-de-adelaar/",
-          "titel": "Persbericht bijna 1:1 The Classic House in De Adelaar",
-          "datum": "2026-12-20T23:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-18T09:52:00.000Z",
-      "laatste": "2026-12-20T23:00:00.000Z",
-      "aangemaaktOp": "2026-12-19T08:00:48.073Z",
-      "bijgewerktOp": "2026-12-21T11:01:10.380Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-fdf2fab5c2": {
-      "id": "s-fdf2fab5c2",
-      "versie": 1,
-      "kop": "Klokkengieter maakt op De Burcht in Zaandam nieuwe klokken voor carillon",
-      "alineas": [
-        "Meester-klokkengieter Simon Laudy van Klokkengieterij Reiderland giet op zaterdag 30 januari in het openbaar twee nieuwe klokken op De Burcht in Zaandam. Na het invallen van de duisternis smelt hij het brons in een oven. Het gaat om de twee grootste klokken voor de uitbreiding van het carillon in het torentje van het voormalige stadhuis.",
-        "Stichting Carillon Zaanstad wil het instrument uitbreiden van achttien naar 26 klokken en voorzien van een klavier, zodat een beiaardier er live op kan spelen. Het huidige carillon uit 1993 wordt aangestuurd door een sterk verouderde computer met een repertoire van ongeveer veertig melodieën. Voor het project is 57.000 euro nodig, waarvan 10.075 euro via crowdfunding is opgehaald."
-      ],
-      "tekst": "Meester-klokkengieter Simon Laudy van Klokkengieterij Reiderland giet op zaterdag 30 januari in het openbaar twee nieuwe klokken op De Burcht in Zaandam. Na het invallen van de duisternis smelt hij het brons in een oven. Het gaat om de twee grootste klokken voor de uitbreiding van het carillon in het torentje van het voormalige stadhuis.\n\nStichting Carillon Zaanstad wil het instrument uitbreiden van achttien naar 26 klokken en voorzien van een klavier, zodat een beiaardier er live op kan spelen. Het huidige carillon uit 1993 wordt aangestuurd door een sterk verouderde computer met een repertoire van ongeveer veertig melodieën. Voor het project is 57.000 euro nodig, waarvan 10.075 euro via crowdfunding is opgehaald.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/agenda/meester-klokkengieter-live-aan-het-werk-op-de-burcht",
-          "titel": "Meester klokkengieter live aan het werk op de Burcht",
-          "datum": "2026-12-19T10:53:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/klokkengieter-de-burcht-zaandam-nieuw-carillon/",
-          "titel": "Klokkengieter werkt op De Burcht aan nieuw carillon",
-          "datum": "2026-12-19T11:01:26.000Z"
-        }
-      ],
-      "eerste": "2026-12-19T10:53:00.000Z",
-      "laatste": "2026-12-19T11:01:26.000Z",
-      "aangemaaktOp": "2026-12-21T10:01:07.247Z",
-      "bijgewerktOp": "2026-12-21T10:01:07.247Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-d08c2ad94a": {
       "id": "s-d08c2ad94a",
       "versie": 1,
@@ -366,6 +295,102 @@
       "aangemaaktOp": "2026-12-26T11:15:44.737Z",
       "bijgewerktOp": "2026-12-26T11:15:44.737Z",
       "model": "gemini-3.8-flash"
+    },
+    "s-2346ce61c0": {
+      "id": "s-2346ce61c0",
+      "versie": 1,
+      "kop": "Van Tol’s Gebakkraam in Zaandam scoort het hoogst in oliebollentest",
+      "alineas": [
+        "Van Tol’s Gebakkraam op het parkeerterrein van de AH XL aan de Vrieschgroenstraat in Zaandam is uitgeroepen tot maker van de beste oliebollen boven het Noordzeekanaal. Een lezerspanel en twee culinaire journalisten gaven de kraam van ondernemer Marco van Tol een 9,5.",
+        "Ook Daniëls Hollandse Gebakkraam op het Rosariumplein in Krommenie eindigde in de top tien. Deze kraam kreeg een 8 en kwam daarmee op de zevende plaats."
+      ],
+      "tekst": "Van Tol’s Gebakkraam op het parkeerterrein van de AH XL aan de Vrieschgroenstraat in Zaandam is uitgeroepen tot maker van de beste oliebollen boven het Noordzeekanaal. Een lezerspanel en twee culinaire journalisten gaven de kraam van ondernemer Marco van Tol een 9,5.\n\nOok Daniëls Hollandse Gebakkraam op het Rosariumplein in Krommenie eindigde in de top tien. Deze kraam kreeg een 8 en kwam daarmee op de zevende plaats.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/oliebollen-hutte-van-tol-door-nhd-uitgeroepen-als-de-beste",
+          "titel": "Oliebollen Hütte Van Tol door NHD uitgeroepen als de beste",
+          "datum": "2026-12-28T11:30:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/van-tols-gebakkraam-beste-oliebollen-zaandam/",
+          "titel": "Van Tol’s Gebakkraam scoort hoogste met oliebollen",
+          "datum": "2026-12-28T12:01:30.000Z"
+        }
+      ],
+      "eerste": "2026-12-28T11:30:00.000Z",
+      "laatste": "2026-12-28T12:01:30.000Z",
+      "aangemaaktOp": "2026-12-28T13:39:56.196Z",
+      "bijgewerktOp": "2026-12-28T13:39:56.196Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-27a165cbba": {
+      "id": "s-27a165cbba",
+      "versie": 1,
+      "kop": "De Zaansche Molen neemt exploitatie van verfmolen De Kat over",
+      "alineas": [
+        "Vereniging De Zaansche Molen neemt vanaf januari 2027 de exploitatie van verfmolen De Kat op de Zaanse Schans over. De vereniging vormt daarvoor een nieuw team van vrijwilligers die de molen samen met betaalde krachten gaan runnen. De verfverkoop en de souvenirwinkel blijven in handen van de familie Kempenaar.",
+        "Vrijwilligers gaan bezoekers ontvangen, kaartjes verkopen, rondleidingen geven of ondersteunen bij onderhoud en het werk van de molenaars. Op maandag 11 januari 2027 om 19.30 uur is er een informatiebijeenkomst in de filmzaal van houtzaagmolen Het Jonge Schaap op de Zaanse Schans."
+      ],
+      "tekst": "Vereniging De Zaansche Molen neemt vanaf januari 2027 de exploitatie van verfmolen De Kat op de Zaanse Schans over. De vereniging vormt daarvoor een nieuw team van vrijwilligers die de molen samen met betaalde krachten gaan runnen. De verfverkoop en de souvenirwinkel blijven in handen van de familie Kempenaar.\n\nVrijwilligers gaan bezoekers ontvangen, kaartjes verkopen, rondleidingen geven of ondersteunen bij onderhoud en het werk van de molenaars. Op maandag 11 januari 2027 om 19.30 uur is er een informatiebijeenkomst in de filmzaal van houtzaagmolen Het Jonge Schaap op de Zaanse Schans.",
+      "rubriek": "CUL",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/de-zaansche-molen-neemt-exploitatie-de-kat-over-in-januari",
+          "titel": "De Zaansche Molen neemt exploitatie De Kat over in januari",
+          "datum": "2026-12-27T15:00:00.000Z"
+        },
+        {
+          "bronId": "rodi-zaanstad",
+          "bronNaam": "Rodi",
+          "url": "https://www.rodi.nl/zaanstad/nieuws/516831/de-zaansche-molen-neemt-de-kat-over-nieuwe-vrijwilligers-op-de-zaanse-schans-worden-gezocht",
+          "titel": "De Zaansche Molen neemt De Kat over: nieuwe vrijwilligers op de Zaanse Schans worden gezocht",
+          "datum": "2026-12-28T10:51:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-27T15:00:00.000Z",
+      "laatste": "2026-12-28T10:51:00.000Z",
+      "aangemaaktOp": "2026-12-28T13:39:56.196Z",
+      "bijgewerktOp": "2026-12-28T13:39:56.196Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-ce2906e40f": {
+      "id": "s-ce2906e40f",
+      "versie": 1,
+      "kop": "Woonschip Sabre staat te koop aan Zaanweg in Wormerveer",
+      "alineas": [
+        "Het woonschip Sabre aan de Zaanweg in Wormerveer staat te koop voor 295.000 euro. De voormalige motorwerksleepboot heeft een woonoppervlakte van 55 vierkante meter, die met 70 vierkante meter kan worden uitgebreid. Voor de ligplaats aan de Zaan wordt rond 400 euro per jaar betaald en over het woonschip hoeft geen overdrachtsbelasting te worden voldaan.",
+        "Het schip is in 1949 gebouwd als de Nethe op de werf Cochrane & Son in Selby, Engeland. De boot werd op zee gebruikt voor het slepen van baggermaterieel en ingezet bij herstel na de watersnoodramp in Zeeland. De huidige eigenaar heeft het schip sinds 1989 in bezit."
+      ],
+      "tekst": "Het woonschip Sabre aan de Zaanweg in Wormerveer staat te koop voor 295.000 euro. De voormalige motorwerksleepboot heeft een woonoppervlakte van 55 vierkante meter, die met 70 vierkante meter kan worden uitgebreid. Voor de ligplaats aan de Zaan wordt rond 400 euro per jaar betaald en over het woonschip hoeft geen overdrachtsbelasting te worden voldaan.\n\nHet schip is in 1949 gebouwd als de Nethe op de werf Cochrane & Son in Selby, Engeland. De boot werd op zee gebruikt voor het slepen van baggermaterieel en ingezet bij herstel na de watersnoodramp in Zeeland. De huidige eigenaar heeft het schip sinds 1989 in bezit.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/gemeente/woonschip-met-uitzicht-over-de-zaan-te-koop-in-wormerveer",
+          "titel": "Woonschip met uitzicht over de Zaan te koop in Wormerveer",
+          "datum": "2026-12-27T13:00:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/woonschip-sabre-te-koop-zaan-wormerveer/",
+          "titel": "Woonschip Sabre te koop aan de Zaan in Wormerveer",
+          "datum": "2026-12-27T13:31:52.000Z"
+        }
+      ],
+      "eerste": "2026-12-27T13:00:00.000Z",
+      "laatste": "2026-12-27T13:31:52.000Z",
+      "aangemaaktOp": "2026-12-28T13:39:56.196Z",
+      "bijgewerktOp": "2026-12-28T13:39:56.196Z",
+      "model": "gemini-3.6-flash"
     }
   },
   "afgewezen": {
@@ -411,6 +436,6 @@
       ]
     }
   },
-  "bijgewerkt": "2026-12-27T11:26:23.863Z",
+  "bijgewerkt": "2026-12-28T13:39:56.196Z",
   "modus": "schaduw"
 }
