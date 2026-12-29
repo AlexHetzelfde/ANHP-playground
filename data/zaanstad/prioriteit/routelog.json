@@ -1,38 +1,89 @@
 {
-  "gegenereerdOp": "2026-12-28T13:39:56.196Z",
+  "gegenereerdOp": "2026-12-29T13:01:03.432Z",
   "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 773,
-    "verhalen": 517,
+    "stukken": 794,
+    "verhalen": 538,
     "metMeerStukken": 113,
     "bijgesneden": 3,
     "teGroot": 0,
-    "aiGevraagd": 17,
-    "aiBanden": 2,
-    "metRoute": 2,
-    "nieuwRood": 0,
+    "aiGevraagd": 16,
+    "aiBanden": 0,
+    "metRoute": 3,
+    "nieuwRood": 1,
     "zonderDoel": 0,
-    "routeRood": 7
+    "routeRood": 8
   },
   "verhalen": [
+    {
+      "id": "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/",
+      "kop": "Informatiebijeenkomst nieuw te vormen team verfmolen De Kat",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-12-24T14:07:26.000Z",
+        "laatste": "2026-12-28T10:51:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 20 uur (Zaanstad.nieuws.nl, De Orkaan, Rodi (Zaanstad))",
+          "doel": "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/"
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/",
+          "bron": "zaanschemolen-nieuws",
+          "datum": "2026-12-24T14:07:26.000Z",
+          "type": "gepland",
+          "titel": "Informatiebijeenkomst nieuw te vormen team verfmolen De Kat"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/de-zaansche-molen-neemt-exploitatie-de-kat-over-in-januari",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-27T15:00:00.000Z",
+          "type": null,
+          "titel": "De Zaansche Molen neemt exploitatie De Kat over in januari"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/de-zaansche-molen-neemt-de-kat-over-en-zoekt-vrijwilligers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-27T23:00:00.000Z",
+          "type": null,
+          "titel": "De Zaansche Molen neemt De Kat over en zoekt vrijwilligers"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516831/de-zaansche-molen-neemt-de-kat-over-nieuwe-vrijwilligers-op-de-zaanse-schans-worden-gezocht",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-28T10:51:00.000Z",
+          "type": null,
+          "titel": "De Zaansche Molen neemt De Kat over: nieuwe vrijwilligers op de Zaans…"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/snoep-voor-het-oog-iets-van-licht/",
       "kop": "Snoep voor het oog: iets van licht",
       "meting": {
-        "stukken": 9,
+        "stukken": 10,
         "media": 1,
-        "mediaStukken": 9,
+        "mediaStukken": 10,
         "echo": 0,
         "onafhankelijk": 1,
-        "dagen": 9,
+        "dagen": 10,
         "eerste": "2026-12-11T23:00:00.000Z",
-        "laatste": "2026-12-28T13:39:56.196Z"
+        "laatste": "2026-12-29T13:01:03.432Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 17 dagen met stukken op 9 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 18 dagen met stukken op 10 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -54,7 +105,7 @@
         {
           "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-deel-2-rens-kamminga/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-22T12:02:50.563Z",
+          "datum": "2026-12-21T23:00:00.000Z",
           "type": null,
           "titel": "2026 in 100 foto’s, deel 2: Rens Kamminga"
         },
@@ -99,6 +150,13 @@
           "datum": "2026-12-28T13:39:56.196Z",
           "type": null,
           "titel": "2026 in 100 foto’s, deel 8: Nico Koller"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-deel-9-danielle-van-der-erve/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-29T13:01:03.432Z",
+          "type": null,
+          "titel": "2026 in 100 foto’s, deel 9: Daniëlle van der Erve"
         }
       ]
     },
@@ -171,14 +229,14 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/0a11fa62-9ef8-4328-806c-be1eeb2346f4",
       "kop": "Jaarwisseling 2026-2027",
       "meting": {
-        "stukken": 13,
-        "media": 5,
-        "mediaStukken": 8,
+        "stukken": 14,
+        "media": 6,
+        "mediaStukken": 9,
         "echo": 0,
-        "onafhankelijk": 8,
-        "dagen": 6,
+        "onafhankelijk": 9,
+        "dagen": 7,
         "eerste": "2026-12-15T23:00:00.000Z",
-        "laatste": "2026-12-26T11:15:44.737Z"
+        "laatste": "2026-12-28T12:20:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -272,6 +330,13 @@
           "datum": "2026-12-26T11:15:44.737Z",
           "type": null,
           "titel": "Trefplein ’t Kalf terug in de schijnwerpers"
+        },
+        {
+          "k": "n:https://www.dekrommenieer.nl/nieuws/algemeen/15462/sommige-afval-en-hondenpoepbakken-tijdelijk-dicht-rond-de-jaa",
+          "bron": "dekrommenieer",
+          "datum": "2026-12-28T12:20:00.000Z",
+          "type": null,
+          "titel": "Sommige afval- en hondenpoepbakken tijdelijk dicht rond de jaarwissel…"
         }
       ]
     },
@@ -294,14 +359,14 @@
           "k": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
           "bron": "DeOrkaan",
           "datum": "2026-12-21T23:00:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Drugs aan de Klaverweg, hennep Aan de Vaart"
         },
         {
           "k": "n:https://www.zaanstad.nl/pers/twee-pandsluitingen-vanwege-drugsvondsten",
           "bron": "zaanstad-gemeente-pers",
           "datum": "2026-12-22T00:00:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Twee pandsluitingen vanwege drugsvondsten"
         },
         {
@@ -501,58 +566,6 @@
           "datum": "2026-12-25T11:47:06.565Z",
           "type": null,
           "titel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/het-zaanse-voetbalweekend-%e2%9a%bd%ef%b8%8f-ofc-pakt-punten%f0%9f%8e%99/",
-      "kop": "Het Zaanse voetbalweekend ⚽️ OFC pakt punten🎙",
-      "meting": {
-        "stukken": 5,
-        "media": 3,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-23T20:15:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/het-zaanse-voetbalweekend-%e2%9a%bd%ef%b8%8f-ofc-pakt-punten%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Het Zaanse voetbalweekend ⚽️ OFC pakt punten🎙"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sporting-krommenie-nog-altijd-koploper-na-heerlijke-clash-met-fortuna-wormerveer-%e2%9a%bd%ef%b8%8f%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/het-zaanse-voetbalweekend-%e2%9a%bd%ef%b8%8f-kraker-in-3e-klasse-onbeslist%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T14:00:49.969Z",
-          "type": null,
-          "titel": "Het Zaanse voetbalweekend ⚽️ Kraker in 3e klasse onbeslist🎙/ 🎥"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516622/wormerse-voetbalvereniging-wsv30-verlengt-contract-van-hoofdtrainer-joep-groen",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-23T13:17:00.000Z",
-          "type": null,
-          "titel": "Wormerse voetbalvereniging WSV’30 verlengt contract van hoofdtrainer…"
-        },
-        {
-          "k": "n:https://www.dekrommenieer.nl/nieuws/algemeen/15461/sporting-krommenie-verlengt-samenwerking-met-trainersduo",
-          "bron": "dekrommenieer",
-          "datum": "2026-12-23T20:15:00.000Z",
-          "type": null,
-          "titel": "Sporting Krommenie verlengt samenwerking met trainersduo"
         }
       ]
     },
@@ -1239,7 +1252,7 @@
         "onafhankelijk": 3,
         "dagen": 4,
         "eerste": "2026-12-11T00:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
+        "laatste": "2026-12-27T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1265,13 +1278,6 @@
           "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
         },
         {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ijsbaan-woninginbraak/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: ijsbaan & woninginbraak"
-        },
-        {
           "k": "n:https://www.deorkaan.nl/woningsluiting-parkrijklaan-rechter-vindt-drugsopslag-voldoende-aannemelijk/",
           "bron": "DeOrkaan",
           "datum": "2026-12-17T23:00:00.000Z",
@@ -1284,6 +1290,13 @@
           "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-een-rustig-weekje-2/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: een rustig weekje"
         }
       ]
     },
@@ -1343,14 +1356,14 @@
       "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
       "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
       "meting": {
-        "stukken": 4,
+        "stukken": 5,
         "media": 2,
-        "mediaStukken": 4,
+        "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 2,
-        "dagen": 4,
+        "dagen": 5,
         "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-15T23:00:00.000Z"
+        "laatste": "2026-12-17T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1381,6 +1394,13 @@
           "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Merel Kingma nu ook officieel D66-wethouder"
         }
       ]
     },
@@ -1589,7 +1609,9 @@
       ]
     }
   ],
-  "aiVeto": {},
+  "aiVeto": {
+    "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/": true
+  },
   "routes": {
     "mediaBronnen": [
       "DeOrkaan",
@@ -1909,6 +1931,22 @@
     },
     "2026-12-28": {
       "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-29": {
+      "nieuwRood": [
+        {
+          "key": "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/",
+          "sinds": "2026-12-29T13:01:03.432Z",
+          "routes": [
+            "breed"
+          ],
+          "label": "Breed opgepikt",
+          "reden": "Breed opgepikt: 3 media in 20 uur (Zaanstad.nieuws.nl, De Orkaan, Rodi (Zaanstad))",
+          "kop": "Informatiebijeenkomst nieuw te vormen team verfmolen De Kat",
+          "verhaal": "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/"
+        }
+      ],
       "zonderDoel": []
     }
   }

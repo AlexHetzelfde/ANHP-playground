@@ -1,70 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-d08c2ad94a": {
-      "id": "s-d08c2ad94a",
-      "versie": 1,
-      "kop": "Extern advies over teruggekeerde hobbel bij Zaanbrug in Wormerveer",
-      "alineas": [
-        "Het college van Zaanstad vraagt een extern bureau om advies over een definitieve oplossing voor een opnieuw verschenen hobbel op de oprit naar de Zaanbrug in Wormerveer. De gemeente monitort de situatie maandelijks en heeft Wormerland over deze aanpak geïnformeerd.",
-        "De verzakking ontstond eerder door het inklinken van de bodem na de vervanging van de brug, maar keerde na wegwerkzaamheden onverwacht terug. Zolang de oorzaak van het probleem niet vaststaat, kan er nog geen blijvende oplossing worden gekozen. Aannemer Reimert Bouw en Infrastructuur meldde na eerder herstel al dat de verzakking groter was dan berekend, al was het inklinken toen volgens het bedrijf grotendeels voorbij."
-      ],
-      "tekst": "Het college van Zaanstad vraagt een extern bureau om advies over een definitieve oplossing voor een opnieuw verschenen hobbel op de oprit naar de Zaanbrug in Wormerveer. De gemeente monitort de situatie maandelijks en heeft Wormerland over deze aanpak geïnformeerd.\n\nDe verzakking ontstond eerder door het inklinken van de bodem na de vervanging van de brug, maar keerde na wegwerkzaamheden onverwacht terug. Zolang de oorzaak van het probleem niet vaststaat, kan er nog geen blijvende oplossing worden gekozen. Aannemer Reimert Bouw en Infrastructuur meldde na eerder herstel al dat de verzakking groter was dan berekend, al was het inklinken toen volgens het bedrijf grotendeels voorbij.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/actueel/oorzaak-teruggekeerde-hobbel-bij-zaanbrug-nog-in-onderzoek",
-          "titel": "Oorzaak teruggekeerde hobbel bij Zaanbrug nog in onderzoek",
-          "datum": "2026-12-21T16:30:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/oorzaak-nieuwe-hobbel-zaanbrug-nog-onderzocht/",
-          "titel": "Oorzaak nieuwe hobbel bij Zaanbrug nog onderzocht",
-          "datum": "2026-12-22T12:00:27.000Z"
-        }
-      ],
-      "eerste": "2026-12-21T16:30:00.000Z",
-      "laatste": "2026-12-22T12:00:27.000Z",
-      "aangemaaktOp": "2026-12-22T12:02:50.563Z",
-      "bijgewerktOp": "2026-12-22T12:02:50.563Z",
-      "model": "gemini-3.8-flash"
-    },
-    "s-28a4e685ad": {
-      "id": "s-28a4e685ad",
-      "versie": 1,
-      "kop": "Monitor MRA: werkgelegenheid groeit maar ruimte op bedrijventerreinen raakt op",
-      "alineas": [
-        "Op bedrijventerreinen in de Metropoolregio Amsterdam ontbreekt voldoende ruimte voor bedrijven om zich te vestigen, uit te breiden of te verplaatsen, blijkt uit de nieuwe Monitor Werklocaties MRA 2025 - 2026. In 2025 kwamen er op de terreinen circa 1.500 banen bij, terwijl de gemiddelde leegstand met 3,1 procent laag is. Het gebrek aan grond bemoeilijkt ook de verduurzaming en herstructurering van werklocaties.",
-        "In het Noordzeekanaalgebied is nog ongeveer 300 hectare grond uitgeefbaar, vooral aan de westkant van het Amsterdamse havengebied. In Zaanstad steeg het uitgegeven areaal in 2025 met circa dertien procent, vooral door uitgiften op bedrijventerrein HoogTij. De werkgelegenheid in Zaanstad groeide sinds 2016 met circa zestien procent naar ruwweg 12.100 banen."
-      ],
-      "tekst": "Op bedrijventerreinen in de Metropoolregio Amsterdam ontbreekt voldoende ruimte voor bedrijven om zich te vestigen, uit te breiden of te verplaatsen, blijkt uit de nieuwe Monitor Werklocaties MRA 2025 - 2026. In 2025 kwamen er op de terreinen circa 1.500 banen bij, terwijl de gemiddelde leegstand met 3,1 procent laag is. Het gebrek aan grond bemoeilijkt ook de verduurzaming en herstructurering van werklocaties.\n\nIn het Noordzeekanaalgebied is nog ongeveer 300 hectare grond uitgeefbaar, vooral aan de westkant van het Amsterdamse havengebied. In Zaanstad steeg het uitgegeven areaal in 2025 met circa dertien procent, vooral door uitgiften op bedrijventerrein HoogTij. De werkgelegenheid in Zaanstad groeide sinds 2016 met circa zestien procent naar ruwweg 12.100 banen.",
-      "rubriek": "BED",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/werkgelegenheid-groeit-maar-ruimte-voor-werken-slibt-dicht",
-          "titel": "Werkgelegenheid groeit, maar ruimte voor werken slibt dicht",
-          "datum": "2026-12-22T11:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/werkgelegenheid-groeit-ruimte-bedrijven-krimpt/",
-          "titel": "Werkgelegenheid groeit, maar ruimte voor bedrijven krimpt",
-          "datum": "2026-12-22T11:31:15.000Z"
-        }
-      ],
-      "eerste": "2026-12-22T11:00:00.000Z",
-      "laatste": "2026-12-22T11:31:15.000Z",
-      "aangemaaktOp": "2026-12-22T12:02:50.563Z",
-      "bijgewerktOp": "2026-12-22T12:02:50.563Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-2688004b64": {
       "id": "s-2688004b64",
       "versie": 1,
@@ -330,13 +266,13 @@
     },
     "s-27a165cbba": {
       "id": "s-27a165cbba",
-      "versie": 1,
-      "kop": "De Zaansche Molen neemt exploitatie van verfmolen De Kat over",
+      "versie": 2,
+      "kop": "De Zaansche Molen neemt exploitatie De Kat over en zoekt vrijwilligers",
       "alineas": [
-        "Vereniging De Zaansche Molen neemt vanaf januari 2027 de exploitatie van verfmolen De Kat op de Zaanse Schans over. De vereniging vormt daarvoor een nieuw team van vrijwilligers die de molen samen met betaalde krachten gaan runnen. De verfverkoop en de souvenirwinkel blijven in handen van de familie Kempenaar.",
-        "Vrijwilligers gaan bezoekers ontvangen, kaartjes verkopen, rondleidingen geven of ondersteunen bij onderhoud en het werk van de molenaars. Op maandag 11 januari 2027 om 19.30 uur is er een informatiebijeenkomst in de filmzaal van houtzaagmolen Het Jonge Schaap op de Zaanse Schans."
+        "Vereniging De Zaansche Molen neemt vanaf 1 januari 2027 de exploitatie van verfmolen De Kat op de Zaanse Schans over van de familie Kempenaar en zoekt vrijwilligers voor het nieuwe team. Samen met aangestelde betaalde krachten gaan zij onder meer bezoekers ontvangen, kaartjes verkopen en rondleidingen geven. De souvenirwinkel en de verfverkoop blijven in handen van de familie Kempenaar.",
+        "Voor belangstellenden is er op maandag 11 januari om 19.30 uur een bijeenkomst in houtzaagmolen Het Jonge Schaap op de Zaanse Schans. Hoeveel betaalde medewerkers er zijn aangesteld en hoeveel vrijwilligers er precies nodig zijn, is niet bekendgemaakt."
       ],
-      "tekst": "Vereniging De Zaansche Molen neemt vanaf januari 2027 de exploitatie van verfmolen De Kat op de Zaanse Schans over. De vereniging vormt daarvoor een nieuw team van vrijwilligers die de molen samen met betaalde krachten gaan runnen. De verfverkoop en de souvenirwinkel blijven in handen van de familie Kempenaar.\n\nVrijwilligers gaan bezoekers ontvangen, kaartjes verkopen, rondleidingen geven of ondersteunen bij onderhoud en het werk van de molenaars. Op maandag 11 januari 2027 om 19.30 uur is er een informatiebijeenkomst in de filmzaal van houtzaagmolen Het Jonge Schaap op de Zaanse Schans.",
+      "tekst": "Vereniging De Zaansche Molen neemt vanaf 1 januari 2027 de exploitatie van verfmolen De Kat op de Zaanse Schans over van de familie Kempenaar en zoekt vrijwilligers voor het nieuwe team. Samen met aangestelde betaalde krachten gaan zij onder meer bezoekers ontvangen, kaartjes verkopen en rondleidingen geven. De souvenirwinkel en de verfverkoop blijven in handen van de familie Kempenaar.\n\nVoor belangstellenden is er op maandag 11 januari om 19.30 uur een bijeenkomst in houtzaagmolen Het Jonge Schaap op de Zaanse Schans. Hoeveel betaalde medewerkers er zijn aangesteld en hoeveel vrijwilligers er precies nodig zijn, is niet bekendgemaakt.",
       "rubriek": "CUL",
       "bronnen": [
         {
@@ -345,6 +281,13 @@
           "url": "https://zaanstad.nieuws.nl/bedrijvigheid/de-zaansche-molen-neemt-exploitatie-de-kat-over-in-januari",
           "titel": "De Zaansche Molen neemt exploitatie De Kat over in januari",
           "datum": "2026-12-27T15:00:00.000Z"
+        },
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/de-zaansche-molen-neemt-de-kat-over-en-zoekt-vrijwilligers/",
+          "titel": "De Zaansche Molen neemt De Kat over en zoekt vrijwilligers",
+          "datum": "2026-12-27T23:00:00.000Z"
         },
         {
           "bronId": "rodi-zaanstad",
@@ -357,8 +300,8 @@
       "eerste": "2026-12-27T15:00:00.000Z",
       "laatste": "2026-12-28T10:51:00.000Z",
       "aangemaaktOp": "2026-12-28T13:39:56.196Z",
-      "bijgewerktOp": "2026-12-28T13:39:56.196Z",
-      "model": "gemini-3.6-flash"
+      "bijgewerktOp": "2026-12-29T13:01:03.432Z",
+      "model": "gemini-3.8-flash"
     },
     "s-ce2906e40f": {
       "id": "s-ce2906e40f",
@@ -390,6 +333,38 @@
       "laatste": "2026-12-27T13:31:52.000Z",
       "aangemaaktOp": "2026-12-28T13:39:56.196Z",
       "bijgewerktOp": "2026-12-28T13:39:56.196Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-1e3725b9a9": {
+      "id": "s-1e3725b9a9",
+      "versie": 1,
+      "kop": "Omgevingsdienst staat meer fabrieksgeluid toe bij nieuwbouw ZVH in Zaandam",
+      "alineas": [
+        "De Omgevingsdienst Noordzeekanaalgebied staat met een maatwerkbesluit meer fabrieksgeluid toe bij de geplande nieuwbouw van ZVH aan de Aris van Broekweg in Zaandam. Daardoor kan ZVH 104 sociale huurappartementen realiseren op elf meter afstand van Machinefabriek K. van Nek.",
+        "In het omgevingsplan geldt voor het langtijdgemiddeld beoordelingsniveau gedurende de dagperiode een grens van 50 dB(A), die bij de woningen is verhoogd naar maximaal 55 dB(A). De afwijking is goedgekeurd omdat er geen redelijke maatregelen mogelijk zijn om het geluid van de fabriek te verlagen en wel wordt voldaan aan de geluidswaarden voor de binnenzijde van de woningen."
+      ],
+      "tekst": "De Omgevingsdienst Noordzeekanaalgebied staat met een maatwerkbesluit meer fabrieksgeluid toe bij de geplande nieuwbouw van ZVH aan de Aris van Broekweg in Zaandam. Daardoor kan ZVH 104 sociale huurappartementen realiseren op elf meter afstand van Machinefabriek K. van Nek.\n\nIn het omgevingsplan geldt voor het langtijdgemiddeld beoordelingsniveau gedurende de dagperiode een grens van 50 dB(A), die bij de woningen is verhoogd naar maximaal 55 dB(A). De afwijking is goedgekeurd omdat er geen redelijke maatregelen mogelijk zijn om het geluid van de fabriek te verlagen en wel wordt voldaan aan de geluidswaarden voor de binnenzijde van de woningen.",
+      "rubriek": "WON",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/fabriekslawaai-staat-zvh-aan-aris-van-broekweg-niet-in-de-weg",
+          "titel": "Fabriekslawaai staat ZVH aan Aris van Broekweg niet in de weg",
+          "datum": "2026-12-29T10:42:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/meer-fabrieksgeluid-toegestaan-plan-zvh-aris-van-broekweg/",
+          "titel": "Meer fabrieksgeluid toegestaan bij plan ZVH in Zaandam",
+          "datum": "2026-12-29T11:13:54.000Z"
+        }
+      ],
+      "eerste": "2026-12-29T10:42:00.000Z",
+      "laatste": "2026-12-29T11:13:54.000Z",
+      "aangemaaktOp": "2026-12-29T13:01:03.432Z",
+      "bijgewerktOp": "2026-12-29T13:01:03.432Z",
       "model": "gemini-3.6-flash"
     }
   },
@@ -436,6 +411,6 @@
       ]
     }
   },
-  "bijgewerkt": "2026-12-28T13:39:56.196Z",
+  "bijgewerkt": "2026-12-29T13:01:03.432Z",
   "modus": "schaduw"
 }
