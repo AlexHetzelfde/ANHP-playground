@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-29T13:00:48.744Z",
+  "bijgewerkt": "2026-12-30T12:14:39.286Z",
   "items": {
     "41f091e340": {
       "g": "41f091e340",
@@ -1552,6 +1552,28 @@
       "t": "2026-12-29T07:30:00.000Z",
       "c": null,
       "r": "112"
+    },
+    "c42056675e": {
+      "g": "c42056675e",
+      "u": "https://www.hhnk.nl/aangepaste-openingstijden-hoofdkantoor-op-31-december-en-5-januari",
+      "k": "Hoofdkantoor HHNK aangepaste openingstijden op 31 december en 5 januari",
+      "bt": "Aangepaste openingstijden hoofdkantoor op 31 december en 5 januari",
+      "b": "hhnk-nieuws",
+      "n": "HHNK",
+      "t": "2026-12-30T00:00:00.000Z",
+      "c": null,
+      "r": "PRV"
+    },
+    "4e14a53d23": {
+      "g": "4e14a53d23",
+      "u": "https://www.hhnk.nl/update-beveiligingsincident-betrokkenen-geinformeerd",
+      "k": "Betrokkenen geïnformeerd over datalek bij softwareleverancier Basware",
+      "bt": "Update beveiligingsincident: betrokkenen geïnformeerd",
+      "b": "hhnk-nieuws",
+      "n": "HHNK",
+      "t": "2026-12-29T00:00:00.000Z",
+      "c": null,
+      "r": "PRV"
     }
   }
 }

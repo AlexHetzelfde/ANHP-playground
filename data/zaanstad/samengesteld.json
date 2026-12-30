@@ -1,38 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-2688004b64": {
-      "id": "s-2688004b64",
-      "versie": 1,
-      "kop": "Burgemeester sluit berging en appartement in Zaandam na drugsvondsten",
-      "alineas": [
-        "De burgemeester heeft in Zaandam een berging aan de Klaverweg en een appartement aan Aan de Vaart gesloten na drugsvondsten. Aan de Klaverweg is op maandag 21 december een berging gesloten nadat er zeker 270 wikkels met vermoedelijk harddrugs en een handelshoeveelheid vapes werden ontdekt na een melding via Meld Misdaad Anoniem. Hoe lang deze berging dicht blijft, is nog niet bekend.",
-        "Het appartement aan Aan de Vaart is op dinsdag 22 december voor drie maanden gesloten, nadat de politie er op 11 november een hennepplantage met 76 planten aantrof. Tussen beide locaties is geen verband."
-      ],
-      "tekst": "De burgemeester heeft in Zaandam een berging aan de Klaverweg en een appartement aan Aan de Vaart gesloten na drugsvondsten. Aan de Klaverweg is op maandag 21 december een berging gesloten nadat er zeker 270 wikkels met vermoedelijk harddrugs en een handelshoeveelheid vapes werden ontdekt na een melding via Meld Misdaad Anoniem. Hoe lang deze berging dicht blijft, is nog niet bekend.\n\nHet appartement aan Aan de Vaart is op dinsdag 22 december voor drie maanden gesloten, nadat de politie er op 11 november een hennepplantage met 76 planten aantrof. Tussen beide locaties is geen verband.",
-      "rubriek": "112",
-      "bronnen": [
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
-          "titel": "Drugs aan de Klaverweg, hennep Aan de Vaart",
-          "datum": "2026-12-21T23:00:00.000Z"
-        },
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/hennepplantage-in-wooncomplex-drugs-en-vapes-in-berging",
-          "titel": "Hennepplantage in wooncomplex; drugs en vapes in berging",
-          "datum": "2026-12-22T16:00:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-21T23:00:00.000Z",
-      "laatste": "2026-12-22T16:00:00.000Z",
-      "aangemaaktOp": "2026-12-23T11:49:03.385Z",
-      "bijgewerktOp": "2026-12-23T11:49:03.385Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-db4cfab641": {
       "id": "s-db4cfab641",
       "versie": 1,
@@ -366,21 +334,41 @@
       "aangemaaktOp": "2026-12-29T13:01:03.432Z",
       "bijgewerktOp": "2026-12-29T13:01:03.432Z",
       "model": "gemini-3.6-flash"
+    },
+    "s-e22af753fd": {
+      "id": "s-e22af753fd",
+      "versie": 1,
+      "kop": "Waarschuwing voor vuurwerkangst bij huisdieren ondanks verbod",
+      "alineas": [
+        "Huisdierenverzekeraar Figo en de Dierenbescherming waarschuwen dat het landelijke vuurwerkverbod niet automatisch leidt tot minder angst bij huisdieren. Tot en met 29 december lag het aantal angstgerelateerde claims bij honden al 55 procent hoger dan in oktober. De Landelijke Meldkamer van de Dierenbescherming ontving vóór oudejaarsavond al meldingen van vermiste honden en katten waarbij vuurwerk een rol speelde.",
+        "De organisaties verwachten dat het aantal declaraties rond de feestdagen nog verder oploopt omdat deze vaak met vertraging worden ingediend. Figo en de Dierenbescherming adviseren eigenaren onder meer om honden aangelijnd te houden, katten binnen te laten en nu niet meer te beginnen met vuurwerktraining."
+      ],
+      "tekst": "Huisdierenverzekeraar Figo en de Dierenbescherming waarschuwen dat het landelijke vuurwerkverbod niet automatisch leidt tot minder angst bij huisdieren. Tot en met 29 december lag het aantal angstgerelateerde claims bij honden al 55 procent hoger dan in oktober. De Landelijke Meldkamer van de Dierenbescherming ontving vóór oudejaarsavond al meldingen van vermiste honden en katten waarbij vuurwerk een rol speelde.\n\nDe organisaties verwachten dat het aantal declaraties rond de feestdagen nog verder oploopt omdat deze vaak met vertraging worden ingediend. Figo en de Dierenbescherming adviseren eigenaren onder meer om honden aangelijnd te houden, katten binnen te laten en nu niet meer te beginnen met vuurwerktraining.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "rodi-zaanstad",
+          "bronNaam": "Rodi",
+          "url": "https://www.rodi.nl/zaanstad/nieuws/517102/een-vuurwerkknal-kan-genoeg-zijn-vijf-tips-om-huisdieren-te-beschermen",
+          "titel": "Eén vuurwerkknal kan genoeg zijn: vijf tips om huisdieren te beschermen",
+          "datum": "2026-12-30T10:22:00.000Z"
+        },
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/actueel/vuurwerkverbod-leidt-niet-tot-sterke-afname-vermiste-huisdieren",
+          "titel": "Vuurwerkverbod leidt niet tot sterke afname vermiste huisdieren",
+          "datum": "2026-12-30T10:59:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-30T10:22:00.000Z",
+      "laatste": "2026-12-30T10:59:00.000Z",
+      "aangemaaktOp": "2026-12-30T12:14:36.762Z",
+      "bijgewerktOp": "2026-12-30T12:14:36.762Z",
+      "model": "gemini-3.6-flash"
     }
   },
   "afgewezen": {
-    "https://regiozaanstad.nl/oorzaak-nieuwe-hobbel-zaanbrug-nog-onderzocht/|https://regiozaanstad.nl/werkgelegenheid-groeit-ruimte-bedrijven-krimpt/|https://www.deorkaan.nl/the-city-zaandam-nadert-voltooiing-bouwmarathon/|https://zaanstad.nieuws.nl/actueel/oorzaak-teruggekeerde-hobbel-bij-zaanbrug-nog-in-onderzoek|https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer": {
-      "op": "2026-12-23T11:49:03.385Z",
-      "permanent": true,
-      "reden": "De aangeleverde stukken gaan over uiteenlopende onderwerpen, waaronder een verzakking bij de Zaanbrug, werkgelegenheid op bedrijventerreinen, horeca bij Zwaansmeer en een nieuwbouwproject in Zaandam.",
-      "koppen": [
-        "Oorzaak teruggekeerde hobbel bij Zaanbrug nog in onderzoek",
-        "Werkgelegenheid groeit, maar ruimte voor bedrijven krimpt",
-        "Oorzaak nieuwe hobbel bij Zaanbrug nog onderzocht",
-        "Foodtruck of mobiele horeca gezocht voor Zwaansmeer",
-        "The City (Zaandam) nadert voltooiing #bouwmarathon"
-      ]
-    },
     "https://www.dekrommenieer.nl/nieuws/algemeen/15461/sporting-krommenie-verlengt-samenwerking-met-trainersduo|https://www.rodi.nl/zaanstad/nieuws/516622/wormerse-voetbalvereniging-wsv30-verlengt-contract-van-hoofdtrainer-joep-groen": {
       "op": "2026-12-24T11:55:53.520Z",
       "permanent": true,
@@ -409,8 +397,27 @@
         "Openingstijden supermarkten Zaanstad met kerst: hier kun je nog boodschappen doen",
         "Boodschappen doen vooral Tweede Kerstdag haast overal mogelijk"
       ]
+    },
+    "https://www.dekrommenieer.nl/nieuws/algemeen/15465/dringende-oproep-30-jarige-sekthy-prawirodirdjo-vermist-mogel|https://www.dekrommenieer.nl/nieuws/algemeen/15466/zaanstad-bereidt-zich-voor-op-jaarwisseling-met-vuurwerkverbo|https://www.deorkaan.nl/sekthy-prawirodirdjo-vermist-voor-het-laatst-gezien-in-krommenie/": {
+      "op": "2026-12-30T12:14:36.762Z",
+      "permanent": true,
+      "reden": "De eerste twee stukken gaan over een vermiste man, terwijl het derde stuk gaat over vuurwerkmaatregelen rond de jaarwisseling in Zaanstad.",
+      "koppen": [
+        "Sekthy Prawirodirdjo vermist, voor het laatst gezien in Assendelft",
+        "Dringende oproep: 30-jarige Sekthy Prawirodirdjo vermist, mogelijk in Krommenie",
+        "Zaanstad bereidt zich voor op jaarwisseling met vuurwerkverbodKaaikhof en Rosariumpark extra gemonitord"
+      ]
+    },
+    "https://www.deorkaan.nl/na-199-dagen-stopt-peter-hazes-als-wethouder-van-oostzaan/|https://www.rodi.nl/zaanstad/nieuws/516936/tientallen-meldingen-van-oplichting-door-nep-elektriciens-in-noord-holland-rekeningen-lopen-op-tot-duizenden-euros": {
+      "op": "2026-12-30T12:14:36.762Z",
+      "permanent": true,
+      "reden": "De twee stukken gaan over geheel verschillende onderwerpen: malafide elektriciens en het vertrek van een wethouder in Oostzaan.",
+      "koppen": [
+        "Tientallen meldingen van oplichting door nep-elektriciens in Noord-Holland: rekeningen lopen op tot duizenden euro’s",
+        "Na 199 dagen stopt Peter Hazes als wethouder van Oostzaan"
+      ]
     }
   },
-  "bijgewerkt": "2026-12-29T13:01:03.432Z",
+  "bijgewerkt": "2026-12-30T12:14:36.762Z",
   "modus": "schaduw"
 }

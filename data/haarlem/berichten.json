@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-29T13:00:49.540Z",
+  "gegenereerdOp": "2026-12-30T12:14:26.289Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -52,6 +52,46 @@
   "cameraReeksen": [],
   "berichten": [
     {
+      "id": "b37fca1463-v2",
+      "groepId": "b37fca1463",
+      "versie": 2,
+      "url": "https://haarlem.nl/betalingen-vertraagd-door-bankstoring",
+      "kop": "Gemeente Haarlem vindt tijdelijke oplossing voor uitbetaling uitkeringen en leefgeld door bankstoring",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "ai",
+      "herkomst": "officieel",
+      "prio": 2,
+      "tijd": "2026-12-30T12:14:26.289Z",
+      "heeftTijd": true,
+      "woorden": 226,
+      "afgekapt": false,
+      "bronId": "haarlem-nieuws-en-mededelingen",
+      "bronNaam": "Gemeente Haarlem: nieuws",
+      "ai": true,
+      "controle": "cijfers-ok",
+      "eerstGezienOp": "2026-12-30T12:14:26.289Z",
+      "gecontroleerdOp": "2026-12-30T12:14:26.289Z",
+      "bronTitel": "Tijdelijke oplossing voor uitbetaling uitkeringen en leefgeld",
+      "bronLengte": 1316,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": true,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "persType": {
+        "soort": "overig"
+      }
+    },
+    {
       "id": "b37fca1463-v1",
       "groepId": "b37fca1463",
       "versie": 1,
@@ -91,13 +131,7 @@
         "soort": "incident",
         "zin": "Door een storing bij de Bank Nederlandse Gemeenten kunnen we tijdelijk geen betalingen doen."
       },
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "bestuur",
-        "reden": "besluit met groot gevolg (officiële bron)",
-        "aangemaaktOp": "2026-12-29T13:00:49.540Z",
-        "tot": "2026-12-30T13:00:49.540Z"
-      }
+      "tagVersie": 2
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-29T13:00:49.540Z",
+  "gegenereerdOp": "2026-12-30T12:14:26.289Z",
   "samenvatting": {
     "totaal": 1,
     "gezond": 1,
@@ -17,18 +17,18 @@
       "status": "gezond",
       "sinds": "2026-12-24T11:55:29.322Z",
       "reden": null,
-      "laatsteScrape": "2026-12-29T13:00:49.540Z",
-      "laatsteSucces": "2026-12-29T13:00:49.540Z",
+      "laatsteScrape": "2026-12-30T12:14:26.289Z",
+      "laatsteSucces": "2026-12-30T12:14:26.289Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "diagnostiek": {
-        "laatstePoging": "2026-12-29T13:00:49.540Z",
+        "laatstePoging": "2026-12-30T12:14:26.289Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52525921013",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52747661366",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
@@ -58,13 +58,13 @@
         }
       },
       "laatsteBericht": {
-        "kop": "Betalingen vertraagd door bankstoring",
+        "kop": "Tijdelijke oplossing voor uitbetaling uitkeringen en leefgeld",
         "url": "https://haarlem.nl/betalingen-vertraagd-door-bankstoring",
-        "tijd": "2026-12-29T12:00:00.000Z"
+        "tijd": "2026-12-30T12:00:00.000Z"
       },
       "ritme": {
         "niveau": "rustig",
-        "snelheidPerDag": 0.186,
+        "snelheidPerDag": 0.156,
         "nieuwLaatste2Dagen": 1,
         "laatsteNieuw": "2026-12-29T13:00:49.540Z",
         "sindsNiveau": "2026-12-28T13:39:43.227Z"
