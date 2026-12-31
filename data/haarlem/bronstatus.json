@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-30T12:14:26.289Z",
+  "gegenereerdOp": "2026-12-31T12:42:07.280Z",
   "samenvatting": {
     "totaal": 1,
     "gezond": 1,
@@ -17,37 +17,28 @@
       "status": "gezond",
       "sinds": "2026-12-24T11:55:29.322Z",
       "reden": null,
-      "laatsteScrape": "2026-12-30T12:14:26.289Z",
-      "laatsteSucces": "2026-12-30T12:14:26.289Z",
+      "laatsteScrape": "2026-12-31T12:42:07.280Z",
+      "laatsteSucces": "2026-12-31T12:42:07.280Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "diagnostiek": {
-        "laatstePoging": "2026-12-30T12:14:26.289Z",
+        "laatstePoging": "2026-12-31T12:42:07.280Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52747661366",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52966515154",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
           "naAgendaFilter": 10,
           "binnenPublicatievenster": 1,
           "naToekomstfilter": 1,
-          "detailNodig": 1,
-          "detailBinnenLimiet": 1,
-          "inBerichtplanning": 1,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
           "ongewijzigd": 0
-        },
-        "nieuwsDetail": {
-          "totaal": 1,
-          "opgehaald": 1,
-          "metTekst": 1,
-          "geenTekst": 0,
-          "fouten": 0,
-          "overgeslagen": 0,
-          "metFoto": 1
         },
         "laatsteFout": {
           "tijd": "2026-12-23T11:48:58.546Z",
@@ -64,8 +55,8 @@
       },
       "ritme": {
         "niveau": "rustig",
-        "snelheidPerDag": 0.156,
-        "nieuwLaatste2Dagen": 1,
+        "snelheidPerDag": 0.132,
+        "nieuwLaatste2Dagen": 0,
         "laatsteNieuw": "2026-12-29T13:00:49.540Z",
         "sindsNiveau": "2026-12-28T13:39:43.227Z"
       },

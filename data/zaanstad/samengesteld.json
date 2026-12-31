@@ -1,70 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-db4cfab641": {
-      "id": "s-db4cfab641",
-      "versie": 1,
-      "kop": "Twee mannen uit Beverwijk opgepakt voor handel in harddrugs",
-      "alineas": [
-        "De politie heeft twee mannen uit Beverwijk van 25 en 37 jaar aangehouden op verdenking van drugshandel. Bij doorzoekingen van twee woningen in Beverwijk zijn ruim 5000 stuks harddrugs en contant geld in beslag genomen. De politie vermoedt dat een van de panden werd gebruikt als opslagplaats.",
-        "De verdachten kwamen in beeld na meerdere meldingen bij Meld Misdaad Anoniem. Vermoedelijk leverden zij harddrugs met bezorgauto's in onder meer Krommenie, Beverwijk, Heemskerk, Uitgeest, IJmuiden en Castricum. Honderden mensen ontvingen deze week een sms van de politie nadat hun telefoonnummer werd aangetroffen in de contactenlijst van mogelijke dealers."
-      ],
-      "tekst": "De politie heeft twee mannen uit Beverwijk van 25 en 37 jaar aangehouden op verdenking van drugshandel. Bij doorzoekingen van twee woningen in Beverwijk zijn ruim 5000 stuks harddrugs en contant geld in beslag genomen. De politie vermoedt dat een van de panden werd gebruikt als opslagplaats.\n\nDe verdachten kwamen in beeld na meerdere meldingen bij Meld Misdaad Anoniem. Vermoedelijk leverden zij harddrugs met bezorgauto's in onder meer Krommenie, Beverwijk, Heemskerk, Uitgeest, IJmuiden en Castricum. Honderden mensen ontvingen deze week een sms van de politie nadat hun telefoonnummer werd aangetroffen in de contactenlijst van mogelijke dealers.",
-      "rubriek": "112",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/112/verdachten-opgepakt-voor-runnen-bezorgservice-harddrugs",
-          "titel": "Verdachten opgepakt voor runnen 'bezorgservice' harddrugs",
-          "datum": "2026-12-24T10:12:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/verdachten-opgepakt-handel-harddrugs-beverwijk-krommenie/",
-          "titel": "Twee verdachten opgepakt voor handel in harddrugs",
-          "datum": "2026-12-24T10:30:58.000Z"
-        }
-      ],
-      "eerste": "2026-12-24T10:12:00.000Z",
-      "laatste": "2026-12-24T10:30:58.000Z",
-      "aangemaaktOp": "2026-12-24T11:55:53.520Z",
-      "bijgewerktOp": "2026-12-24T11:55:53.520Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-2e924b4bf0": {
-      "id": "s-2e924b4bf0",
-      "versie": 1,
-      "kop": "ProRail zoekt aannemer voor vernieuwing station Zaandam Kogerveld",
-      "alineas": [
-        "ProRail zoekt een aannemer voor een grootschalige vernieuwing van station Zaandam Kogerveld. De perrons worden vervangen en verhoogd naar 76 centimeter boven de spoorstaaf, zodat reizigers volgens de Europese norm op gelijke hoogte kunnen instappen. Het treinverkeer moet tijdens het werk zo veel mogelijk doorgaan.",
-        "Naast het werk aan de perrons worden voorzieningen zoals banken en afvalbakken vernieuwd, portalen voor de bovenleiding verplaatst en aanpassingen gedaan aan de stationstrap en de perronkap. Aannemers kunnen zich tot 14 januari melden voor de opdracht. Het contract start naar verwachting in april 2027 en ProRail rekent op een oplevering in het eerste kwartaal van 2028."
-      ],
-      "tekst": "ProRail zoekt een aannemer voor een grootschalige vernieuwing van station Zaandam Kogerveld. De perrons worden vervangen en verhoogd naar 76 centimeter boven de spoorstaaf, zodat reizigers volgens de Europese norm op gelijke hoogte kunnen instappen. Het treinverkeer moet tijdens het werk zo veel mogelijk doorgaan.\n\nNaast het werk aan de perrons worden voorzieningen zoals banken en afvalbakken vernieuwd, portalen voor de bovenleiding verplaatst en aanpassingen gedaan aan de stationstrap en de perronkap. Aannemers kunnen zich tot 14 januari melden voor de opdracht. Het contract start naar verwachting in april 2027 en ProRail rekent op een oplevering in het eerste kwartaal van 2028.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/aannemer-gezocht-voor-grote-opknapbeurt-station-kogerveld",
-          "titel": "Aannemer gezocht voor grote opknapbeurt station Kogerveld",
-          "datum": "2026-12-23T12:34:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/prorail-zoekt-aannemer-opknapbeurt-station-kogerveld/",
-          "titel": "ProRail zoekt aannemer voor opknapbeurt station Kogerveld",
-          "datum": "2026-12-23T13:01:29.000Z"
-        }
-      ],
-      "eerste": "2026-12-23T12:34:00.000Z",
-      "laatste": "2026-12-23T13:01:29.000Z",
-      "aangemaaktOp": "2026-12-24T11:55:53.520Z",
-      "bijgewerktOp": "2026-12-24T11:55:53.520Z",
-      "model": "gemini-3.6-flash"
-    },
     "s-799ece973e": {
       "id": "s-799ece973e",
       "versie": 1,
@@ -366,18 +302,105 @@
       "aangemaaktOp": "2026-12-30T12:14:36.762Z",
       "bijgewerktOp": "2026-12-30T12:14:36.762Z",
       "model": "gemini-3.6-flash"
+    },
+    "s-121674659e": {
+      "id": "s-121674659e",
+      "versie": 1,
+      "kop": "Wethouder Peter Hazes van Oostzaan stopt om gezondheidsredenen",
+      "alineas": [
+        "Peter Hazes stopt per 1 januari 2027 als wethouder van Oostzaan vanwege zijn gezondheid, zo heeft de gemeente woensdag bekendgemaakt. Hazes trad op 16 juni aan en vertrekt na 199 dagen. Burgemeester Marvin Polak betreurt en respecteert het besluit.",
+        "Het CDA gaat op zoek naar een opvolger. Tot die tijd worden de taken en portefeuilles van Hazes verdeeld onder de overige collegeleden."
+      ],
+      "tekst": "Peter Hazes stopt per 1 januari 2027 als wethouder van Oostzaan vanwege zijn gezondheid, zo heeft de gemeente woensdag bekendgemaakt. Hazes trad op 16 juni aan en vertrekt na 199 dagen. Burgemeester Marvin Polak betreurt en respecteert het besluit.\n\nHet CDA gaat op zoek naar een opvolger. Tot die tijd worden de taken en portefeuilles van Hazes verdeeld onder de overige collegeleden.",
+      "rubriek": "GEM",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/na-199-dagen-stopt-peter-hazes-als-wethouder-van-oostzaan/",
+          "titel": "Na 199 dagen stopt Peter Hazes als wethouder van Oostzaan",
+          "datum": "2026-12-29T23:00:00.000Z"
+        },
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/actueel/wethouder-peter-hazes-vanwege-gezondheid-uit-college-oostzaan",
+          "titel": "Wethouder Peter Hazes vanwege gezondheid uit college Oostzaan",
+          "datum": "2026-12-30T15:00:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-29T23:00:00.000Z",
+      "laatste": "2026-12-30T15:00:00.000Z",
+      "aangemaaktOp": "2026-12-31T12:42:18.907Z",
+      "bijgewerktOp": "2026-12-31T12:42:18.907Z",
+      "model": "gemini-3.8-flash"
+    },
+    "s-cc8dae0fef": {
+      "id": "s-cc8dae0fef",
+      "versie": 1,
+      "kop": "Vrijstaande villa aan Prins Hendrikkade in Zaandam te koop voor 1,2 miljoen euro",
+      "alineas": [
+        "Aan de Prins Hendrikkade in Zaandam staat een vrijstaande villa uit 1926 te koop voor 1,2 miljoen euro. De woning ligt op een hoek, heeft water aan twee zijden en biedt uitzicht over de Voorzaan.",
+        "Het pand is ontworpen naar het voorbeeld van een oude Amsterdamse school en is de afgelopen jaren grondig gerenoveerd. De tuin beschikt over een eigen steiger, een voormalig bootshuis en meerdere aanlegmogelijkheden voor een boot. In Wormerveer staat ook het monumentale Doktershuis te koop voor 1,2 miljoen euro."
+      ],
+      "tekst": "Aan de Prins Hendrikkade in Zaandam staat een vrijstaande villa uit 1926 te koop voor 1,2 miljoen euro. De woning ligt op een hoek, heeft water aan twee zijden en biedt uitzicht over de Voorzaan.\n\nHet pand is ontworpen naar het voorbeeld van een oude Amsterdamse school en is de afgelopen jaren grondig gerenoveerd. De tuin beschikt over een eigen steiger, een voormalig bootshuis en meerdere aanlegmogelijkheden voor een boot. In Wormerveer staat ook het monumentale Doktershuis te koop voor 1,2 miljoen euro.",
+      "rubriek": "ALG",
+      "bronnen": [
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/gemeente/te-koop-een-woning-met-tuin-of-een-tuin-met-een-huis",
+          "titel": "Te koop: een woning met tuin - of een tuin met een huis?",
+          "datum": "2026-12-29T13:30:00.000Z"
+        },
+        {
+          "bronId": "regiozaanstad",
+          "bronNaam": "regiozaanstad",
+          "url": "https://regiozaanstad.nl/villa-prins-hendrikkade-zaandam-te-koop/",
+          "titel": "Villa aan Prins Hendrikkade in Zaandam te koop",
+          "datum": "2026-12-29T14:00:26.000Z"
+        }
+      ],
+      "eerste": "2026-12-29T13:30:00.000Z",
+      "laatste": "2026-12-29T14:00:26.000Z",
+      "aangemaaktOp": "2026-12-31T12:42:18.907Z",
+      "bijgewerktOp": "2026-12-31T12:42:18.907Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-7c84f24620": {
+      "id": "s-7c84f24620",
+      "versie": 1,
+      "kop": "Familie en politie zoeken naar vermiste 30-jarige Sekthy Prawirodirdjo",
+      "alineas": [
+        "De 30-jarige Sekthy Prawirodirdjo wordt sinds dinsdag 22 december vermist en is op vrijdag 25 december voor het laatst gezien in Assendelft. Hij woont in Almere, maar is goed bekend met de Zaanstreek. Omdat hij ernstig verward is en medicatie nodig heeft, maakt zijn familie zich grote zorgen.",
+        "De politie en de familie vragen om Sekthy niet zelf te benaderen als hij wordt gezien, maar direct de politie te bellen via 112 of 0900-8844. Hij is ongeveer 1,70 meter lang, heeft een licht getinte huid, zwart haar, een zwarte baard en snor en een tatoeage met de naam Albertine op zijn onderarm."
+      ],
+      "tekst": "De 30-jarige Sekthy Prawirodirdjo wordt sinds dinsdag 22 december vermist en is op vrijdag 25 december voor het laatst gezien in Assendelft. Hij woont in Almere, maar is goed bekend met de Zaanstreek. Omdat hij ernstig verward is en medicatie nodig heeft, maakt zijn familie zich grote zorgen.\n\nDe politie en de familie vragen om Sekthy niet zelf te benaderen als hij wordt gezien, maar direct de politie te bellen via 112 of 0900-8844. Hij is ongeveer 1,70 meter lang, heeft een licht getinte huid, zwart haar, een zwarte baard en snor en een tatoeage met de naam Albertine op zijn onderarm.",
+      "rubriek": "112",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/sekthy-prawirodirdjo-vermist-voor-het-laatst-gezien-in-krommenie/",
+          "titel": "Sekthy Prawirodirdjo vermist, voor het laatst gezien in Assendelft",
+          "datum": "2026-12-28T23:00:00.000Z"
+        },
+        {
+          "bronId": "dekrommenieer",
+          "bronNaam": "dekrommenieer",
+          "url": "https://www.dekrommenieer.nl/nieuws/algemeen/15465/dringende-oproep-30-jarige-sekthy-prawirodirdjo-vermist-mogel",
+          "titel": "Dringende oproep: 30-jarige Sekthy Prawirodirdjo vermist, mogelijk in Krommenie",
+          "datum": "2026-12-29T12:38:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-28T23:00:00.000Z",
+      "laatste": "2026-12-29T12:38:00.000Z",
+      "aangemaaktOp": "2026-12-31T12:42:18.907Z",
+      "bijgewerktOp": "2026-12-31T12:42:18.907Z",
+      "model": "gemini-3.6-flash"
     }
   },
   "afgewezen": {
-    "https://www.dekrommenieer.nl/nieuws/algemeen/15461/sporting-krommenie-verlengt-samenwerking-met-trainersduo|https://www.rodi.nl/zaanstad/nieuws/516622/wormerse-voetbalvereniging-wsv30-verlengt-contract-van-hoofdtrainer-joep-groen": {
-      "op": "2026-12-24T11:55:53.520Z",
-      "permanent": true,
-      "reden": "De twee stukken behandelen contractverlengingen van trainers bij twee verschillende voetbalverenigingen in Wormer en Krommenie.",
-      "koppen": [
-        "Wormerse voetbalvereniging WSV’30 verlengt contract van hoofdtrainer Joep Groen",
-        "Sporting Krommenie verlengt samenwerking met trainersduo"
-      ]
-    },
     "https://regiozaanstad.nl/evean-krijgt-schadevergoeding-na-onjuiste-urenregistratie/|https://regiozaanstad.nl/twaalf-jaar-cel-doodslag-sekswerker-zaandam/|https://zaanstad.nieuws.nl/bedrijvigheid/evean-krijgt-geld-terug-van-sjoemelende-medewerkster|https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee": {
       "op": "2026-12-26T11:15:44.737Z",
       "permanent": true,
@@ -418,6 +441,6 @@
       ]
     }
   },
-  "bijgewerkt": "2026-12-30T12:14:36.762Z",
+  "bijgewerkt": "2026-12-31T12:42:18.907Z",
   "modus": "schaduw"
 }

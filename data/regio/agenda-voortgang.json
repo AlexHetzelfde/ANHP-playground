@@ -1,22 +1,12 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-30T12:14:39.286Z",
+  "bijgewerkt": "2026-12-31T12:42:03.695Z",
   "items": {
     "894a205288-v1": {
       "status": "klaar",
       "publicatieDag": "2026-12-24",
       "laatsteOp": "2026-12-24T11:55:26.682Z",
       "punten": 0
-    },
-    "1d546bffe9-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-23",
-      "laatsteOp": "2026-12-24T11:55:26.682Z"
-    },
-    "af83bd83f1-v1": {
-      "status": "geen-signaal",
-      "publicatieDag": "2026-12-23",
-      "laatsteOp": "2026-12-24T11:55:26.682Z"
     },
     "c42056675e-v1": {
       "status": "klaar",

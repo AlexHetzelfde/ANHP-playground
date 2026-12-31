@@ -1,11 +1,11 @@
 {
-  "gegenereerdOp": "2026-12-30T12:14:36.762Z",
+  "gegenereerdOp": "2026-12-31T12:42:18.907Z",
   "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 823,
-    "verhalen": 558,
-    "metMeerStukken": 124,
+    "stukken": 842,
+    "verhalen": 571,
+    "metMeerStukken": 128,
     "bijgesneden": 3,
     "teGroot": 1,
     "aiGevraagd": 15,
@@ -17,46 +17,46 @@
   },
   "verhalen": [
     {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/al-600-winterjassen-binnen-bij-kledingbank-en-de-zeskanter",
-      "kop": "Al 600 winterjassen binnen bij Kledingbank en De Zeskanter",
+      "id": "n:https://www.deorkaan.nl/snoep-voor-het-oog-iets-van-licht/",
+      "kop": "Snoep voor het oog: iets van licht",
       "meting": {
         "stukken": 3,
-        "media": 2,
+        "media": 1,
         "mediaStukken": 3,
         "echo": 0,
-        "onafhankelijk": 2,
+        "onafhankelijk": 1,
         "dagen": 3,
-        "eerste": "2026-12-09T16:00:00.000Z",
-        "laatste": "2026-12-30T09:54:00.000Z"
+        "eerste": "2026-12-11T23:00:00.000Z",
+        "laatste": "2026-12-31T12:42:18.907Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 21 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 20 dagen met stukken op 3 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/al-600-winterjassen-binnen-bij-kledingbank-en-de-zeskanter",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-09T16:00:00.000Z",
+          "k": "n:https://www.deorkaan.nl/snoep-voor-het-oog-iets-van-licht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
-          "titel": "Al 600 winterjassen binnen bij Kledingbank en De Zeskanter"
+          "titel": "Snoep voor het oog: iets van licht"
         },
         {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515288/kledingbank-zaanstreek-deelt-ruim-400-winterjassen-uit-en-hoopt-op-laatste-250-donaties",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-13T08:30:00.000Z",
+          "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-deel-7-jur-bakker/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-27T11:26:23.863Z",
           "type": null,
-          "titel": "Kledingbank Zaanstreek deelt ruim 400 winterjassen uit en hoopt op la…"
+          "titel": "2026 in 100 foto’s, deel 7: Jur Bakker"
         },
         {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516897/taalcafe-de-sluis-opent-in-buurthuis-kleurrijk-en-is-de-achtste-locatie-in-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-30T09:54:00.000Z",
+          "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-orkaan-bonusfotos/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-31T12:42:18.907Z",
           "type": null,
-          "titel": "Taalcafé De Sluis opent in Buurthuis Kleurrijk en is de achtste locat…"
+          "titel": "2026 in 100 foto’s: Orkaan-bonusfoto’s"
         }
       ]
     },
@@ -114,7 +114,7 @@
           "k": "n:https://regiozaanstad.nl/verdachten-opgepakt-handel-harddrugs-beverwijk-krommenie/",
           "bron": "regiozaanstad",
           "datum": "2026-12-24T10:30:58.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Twee verdachten opgepakt voor handel in harddrugs"
         }
       ]
@@ -592,7 +592,7 @@
           "k": "n:https://www.zaanstad.nl/pers/sluiting-kapperszaak-zaandam-na-aantreffen-verdovende-middelen",
           "bron": "zaanstad-gemeente-pers",
           "datum": "2026-12-24T00:00:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Sluiting kapperszaak Zaandam na aantreffen verdovende middelen"
         },
         {
@@ -1128,7 +1128,7 @@
         "onafhankelijk": 2,
         "dagen": 5,
         "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-17T23:00:00.000Z"
+        "laatste": "2026-12-15T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1147,6 +1147,13 @@
           "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
         },
         {
+          "k": "n:https://www.deorkaan.nl/julie-van-t-veer-en-stephanie-onclin-nemen-werk-van-opgestapte-wethouder-groenewoud-over/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wetho…"
+        },
+        {
           "k": "b:https://www.rodi.nl/zaanstad/nieuws/515286/ingrid-rohde-geniet-van-vrijwilligerswerk-bij-fluxus-je-moet-het-gewoon-doen",
           "bron": "rodi-zaanstad",
           "datum": "2026-12-11T08:37:00.000Z",
@@ -1159,65 +1166,6 @@
           "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Guido van Zanen raadslid D66 als Merel Kingma wethouder wordt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Merel Kingma nu ook officieel D66-wethouder"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/exploitant-gezocht-voor-kiosk-de-hoorne-in-akersloot",
-      "kop": "Exploitant gezocht voor kiosk De Hoorne in Akersloot",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-11T08:00:00.000Z",
-        "laatste": "2026-12-22T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/exploitant-gezocht-voor-kiosk-de-hoorne-in-akersloot",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-11T08:00:00.000Z",
-          "type": null,
-          "titel": "Exploitant gezocht voor kiosk De Hoorne in Akersloot"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": null,
-          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarde…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-22T13:00:00.000Z",
-          "type": null,
-          "titel": "Foodtruck of mobiele horeca gezocht voor Zwaansmeer"
-        },
-        {
-          "k": "n:https://regiozaanstad.nl/mobiele-horeca-gezocht-zwaansmeer-uitgeest/",
-          "bron": "regiozaanstad",
-          "datum": "2026-12-22T13:30:53.000Z",
-          "type": null,
-          "titel": "Mobiele horeca gezocht voor Zwaansmeer in Uitgeest"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4…"
         }
       ]
     },
@@ -1267,6 +1215,51 @@
       ]
     },
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
+      "kop": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-15T23:00:00.000Z",
+        "laatste": "2026-12-22T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarde…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T13:00:00.000Z",
+          "type": null,
+          "titel": "Foodtruck of mobiele horeca gezocht voor Zwaansmeer"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/mobiele-horeca-gezocht-zwaansmeer-uitgeest/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-22T13:30:53.000Z",
+          "type": null,
+          "titel": "Mobiele horeca gezocht voor Zwaansmeer in Uitgeest"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-22T23:00:00.000Z",
+          "type": null,
+          "titel": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
       "kop": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update",
       "meting": {
@@ -1301,6 +1294,82 @@
           "datum": "2026-12-19T14:00:00.000Z",
           "type": null,
           "titel": "Monitoring sluipverkeer tijdens afsluiting kruising Wibautstraat"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/al-600-winterjassen-binnen-bij-kledingbank-en-de-zeskanter",
+      "kop": "Al 600 winterjassen binnen bij Kledingbank en De Zeskanter",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-09T16:00:00.000Z",
+        "laatste": "2026-12-30T09:54:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/al-600-winterjassen-binnen-bij-kledingbank-en-de-zeskanter",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-09T16:00:00.000Z",
+          "type": null,
+          "titel": "Al 600 winterjassen binnen bij Kledingbank en De Zeskanter"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515288/kledingbank-zaanstreek-deelt-ruim-400-winterjassen-uit-en-hoopt-op-laatste-250-donaties",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-13T08:30:00.000Z",
+          "type": null,
+          "titel": "Kledingbank Zaanstreek deelt ruim 400 winterjassen uit en hoopt op la…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516897/taalcafe-de-sluis-opent-in-buurthuis-kleurrijk-en-is-de-achtste-locatie-in-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-30T09:54:00.000Z",
+          "type": null,
+          "titel": "Taalcafé De Sluis opent in Buurthuis Kleurrijk en is de achtste locat…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-08T23:00:00.000Z",
+        "laatste": "2026-12-20T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Bekijk onze nieuwsbrief Jeugd 0-4"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-14T16:00:00.000Z",
+          "type": null,
+          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Waarheen kerstvakantie kinder-special ✨"
         }
       ]
     },
@@ -1343,44 +1412,6 @@
       ]
     },
     {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
-      "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-10T16:00:00.000Z",
-        "laatste": "2026-12-18T10:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-10T16:00:00.000Z",
-          "type": null,
-          "titel": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven pos…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-12T12:00:00.000Z",
-          "type": null,
-          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vergunning-verleend-voor-vernieuwing-viskiosk-in-assendelft",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-18T10:30:00.000Z",
-          "type": null,
-          "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/bulle-kerst/",
       "kop": "KerstBull",
       "meting": {
@@ -1415,44 +1446,6 @@
           "datum": "2026-12-21T10:58:00.000Z",
           "type": null,
           "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/stationsstraat-in-koog-aan-de-zaan-gaat-op-de-schop/",
-      "kop": "Stationsstraat in Koog aan de Zaan gaat op de schop",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-20T23:00:00.000Z",
-        "laatste": "2026-12-23T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/stationsstraat-in-koog-aan-de-zaan-gaat-op-de-schop/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Stationsstraat in Koog aan de Zaan gaat op de schop"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516381/nieuw-straatwerk-extra-bomen-en-ledverlichting-voor-stationsstraat-in-koog-aan-de-zaan",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-21T15:38:00.000Z",
-          "type": null,
-          "titel": "Nieuw straatwerk, extra bomen en ledverlichting voor Stationsstraat i…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/stationsstraat-op-de-schop-dit-verandert-er-voor-fietsers-en-automobilisten-update/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Stationsstraat op de schop: dit verandert er voor fietsers en automob…"
         }
       ]
     }
@@ -1519,44 +1512,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-17": {
-      "nieuwRood": [
-        {
-          "key": "n:https://www.zaanstad.nl/actueel/hogendijk-ter-hoogte-van-nummer-148-dag-dicht",
-          "sinds": "2026-12-17T13:00:47.645Z",
-          "routes": [
-            "breed"
-          ],
-          "label": "Breed opgepikt",
-          "reden": "Breed opgepikt: 3 media in 45 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "kop": "Fietspad langs Verlengde Stellingweg weer open",
-          "verhaal": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/"
-        }
-      ],
-      "zonderDoel": [
-        {
-          "verhaal": "n:https://www.deorkaan.nl/ruim-twee-keer-zoveel-daklozen-in-zaanse-opvang/",
-          "kop": "Ruim twee keer zoveel daklozen in Zaanse opvang",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 9 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-16T23:00:46.905Z"
-        },
-        {
-          "verhaal": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
-          "kop": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 28 uur (Zaanstad.nieuws.nl, regiozaanstad, De Orkaan)",
-          "sinds": "2026-12-16T23:00:46.905Z"
-        },
-        {
-          "verhaal": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
-          "kop": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bestaan",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 2 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-16T23:00:46.905Z"
-        }
-      ]
-    },
     "2026-12-18": {
       "nieuwRood": [],
       "zonderDoel": [
@@ -1758,6 +1713,10 @@
       "zonderDoel": []
     },
     "2026-12-30": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-31": {
       "nieuwRood": [],
       "zonderDoel": []
     }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-30T12:14:39.286Z",
+  "gegenereerdOp": "2026-12-31T12:42:03.695Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -52,6 +52,36 @@
   "cameraReeksen": [],
   "berichten": [
     {
+      "id": "962ea73008-v1",
+      "groepId": "962ea73008",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-31-66892b",
+      "kop": "Stroomstoring in Volendam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-31T12:21:00.000Z",
+      "heeftTijd": true,
+      "woorden": 56,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-31T12:42:03.695Z",
+      "gecontroleerdOp": "2026-12-31T12:42:03.695Z",
+      "bronTitel": "Stroomstoring in Volendam",
+      "bronLengte": 405,
+      "huishoudens": 100,
+      "ernst": {
+        "huishoudens": 100,
+        "piek": 500,
+        "percentage": 20
+      }
+    },
+    {
       "id": "c42056675e-v1",
       "groepId": "c42056675e",
       "versie": 1,
@@ -90,7 +120,8 @@
       "persType": {
         "soort": "gepland",
         "zin": "Op donderdag 31 december sluit ons hoofdkantoor in Heerhugowaard om 16.00 uur."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "4e14a53d23-v1",
@@ -131,87 +162,6 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Betrokkenen geïnformeerd over datalek"
-      }
-    },
-    {
-      "id": "894a205288-v1",
-      "groepId": "894a205288",
-      "versie": 1,
-      "url": "https://odnzkg.nl/nieuws/van-aanvraag-tot-show-zo-houden-we-vuurwerkshows-veilig/",
-      "kop": "Omgevingsdienst houdt toezicht op veiligheid van professionele vuurwerkshows rond jaarwisseling",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-12-24T08:03:52.000Z",
-      "heeftTijd": true,
-      "woorden": 496,
-      "afgekapt": false,
-      "bronId": "omgevingsdienstnoordzeekanaal",
-      "bronNaam": "Omgevingsdienst Noordzeekanaalgebied",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-24T11:55:26.682Z",
-      "gecontroleerdOp": "2026-12-25T11:46:51.378Z",
-      "bronTitel": "Van aanvraag tot show: zo houden we vuurwerkshows veilig",
-      "bronLengte": 3591,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "1d546bffe9-v1",
-      "groepId": "1d546bffe9",
-      "versie": 1,
-      "url": "https://vng.nl/nieuws/eerste-versie-van-de-verzuimnormberekenaar-voor-gemeenten",
-      "kop": "VNG ontwikkelt eerste versie van de verzuimnormberekenaar voor gemeenten",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "organisatie",
-      "prio": 4,
-      "tijd": "2026-12-23T14:47:50.000Z",
-      "heeftTijd": true,
-      "woorden": 79,
-      "afgekapt": false,
-      "bronId": "vng-nieuws",
-      "bronNaam": "VNG",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-12-24T11:55:26.682Z",
-      "gecontroleerdOp": "2026-12-24T11:55:26.682Z",
-      "bronTitel": "Eerste versie van de verzuimnormberekenaar voor gemeenten",
-      "bronLengte": 600,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
       },
       "tagVersie": 2
     }

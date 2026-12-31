@@ -2,7 +2,7 @@
   "versie": 2,
   "modus": "log",
   "gemeente": "zaanstad",
-  "bijgewerkt": "2026-12-30T12:14:36.762Z",
+  "bijgewerkt": "2026-12-31T12:42:18.907Z",
   "dossiers": [
     {
       "id": "dde8bb34b",
@@ -19,10 +19,19 @@
       "herkomst": "regels",
       "regelVersie": 3,
       "aangemaaktOp": "2026-12-18T14:01:04.973Z",
-      "laatsteBericht": "2026-12-30T12:41:00.000Z",
-      "laatstToegevoegd": "2026-12-30T12:14:36.762Z",
+      "laatsteBericht": "2026-12-31T10:03:00.000Z",
+      "laatstToegevoegd": "2026-12-31T12:42:18.907Z",
       "uitgesloten": [],
       "items": [
+        {
+          "u": "https://zaanstad.nieuws.nl/bedrijvigheid/laatste-jaarwisseling-voor-vuurwerkverkoper-bofi-in-zaandam",
+          "k": "Laatste jaarwisseling voor vuurwerkverkoper Bofi in Zaandam",
+          "n": "Zaanstad Nieuws",
+          "b": "zaanstad-nieuws",
+          "t": "2026-12-31T10:03:00.000Z",
+          "toegevoegdOp": "2026-12-31T12:42:18.907Z",
+          "s": 1
+        },
         {
           "u": "https://www.dekrommenieer.nl/nieuws/algemeen/15466/zaanstad-bereidt-zich-voor-op-jaarwisseling-met-vuurwerkverbo",
           "k": "Zaanstad bereidt zich voor op jaarwisseling met vuurwerkverbodKaaikhof en Rosariumpark extra gemonitord",
@@ -136,10 +145,19 @@
       "herkomst": "ai",
       "regelVersie": 3,
       "aangemaaktOp": "2026-12-29T13:01:03.432Z",
-      "laatsteBericht": "2026-12-28T23:00:00.000Z",
-      "laatstToegevoegd": "2026-12-30T12:14:36.762Z",
+      "laatsteBericht": "2026-12-29T23:00:00.000Z",
+      "laatstToegevoegd": "2026-12-31T12:42:18.907Z",
       "uitgesloten": [],
       "items": [
+        {
+          "u": "https://www.deorkaan.nl/decemberhuisjes-kijken-12-rendier-aan-de-wandelweg/",
+          "k": "Decemberhuisjes kijken #12: Rendier aan de Wandelweg",
+          "n": "De Orkaan",
+          "b": "DeOrkaan",
+          "t": "2026-12-29T23:00:00.000Z",
+          "toegevoegdOp": "2026-12-31T12:42:18.907Z",
+          "s": 1
+        },
         {
           "u": "https://www.deorkaan.nl/decemberhuisjes-kijken-11-jan-steijnstraat-zaandijk/",
           "k": "Decemberhuisjes kijken #11: Jan Steijnstraat, Zaandijk",
@@ -2196,6 +2214,21 @@
     "cameratoezicht": {
       "aantal": 3,
       "tijd": "2026-12-30T12:14:36.762Z",
+      "reden": "ai-nee"
+    },
+    "elzenstraat": {
+      "aantal": 3,
+      "tijd": "2026-12-31T12:42:18.907Z",
+      "reden": "te-weinig-bij-elkaar"
+    },
+    "nieuwsblad": {
+      "aantal": 4,
+      "tijd": "2026-12-31T12:42:18.907Z",
+      "reden": "ai-nee"
+    },
+    "oneliner": {
+      "aantal": 3,
+      "tijd": "2026-12-31T12:42:18.907Z",
       "reden": "ai-nee"
     }
   }
