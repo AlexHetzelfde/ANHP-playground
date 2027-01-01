@@ -1,109 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-799ece973e": {
-      "id": "s-799ece973e",
-      "versie": 1,
-      "kop": "Burgemeester sluit kapperszaak in Zaandam per direct na drugsvondst",
-      "alineas": [
-        "Burgemeester Jan Hamming heeft per direct een kapperszaak in de omgeving van de Zuiddijk in Zaandam gesloten. De politie controleerde de zaak op woensdagavond 23 december en trof in het bedrijfspand een handelshoeveelheid drugs aan.",
-        "De controle volgde op een melding bij Meld Misdaad Anoniem en een eerdere drugsvondst bij iemand die betrokken is bij de kapperszaak. Het pand is op basis van de Opiumwet verzegeld. Het is nog niet bekend hoe lang de sluiting gaat duren."
-      ],
-      "tekst": "Burgemeester Jan Hamming heeft per direct een kapperszaak in de omgeving van de Zuiddijk in Zaandam gesloten. De politie controleerde de zaak op woensdagavond 23 december en trof in het bedrijfspand een handelshoeveelheid drugs aan.\n\nDe controle volgde op een melding bij Meld Misdaad Anoniem en een eerdere drugsvondst bij iemand die betrokken is bij de kapperszaak. Het pand is op basis van de Opiumwet verzegeld. Het is nog niet bekend hoe lang de sluiting gaat duren.",
-      "rubriek": "112",
-      "bronnen": [
-        {
-          "bronId": "DeOrkaan",
-          "bronNaam": "De Orkaan",
-          "url": "https://www.deorkaan.nl/kapper-dicht/",
-          "titel": "Kapper dicht door drugs",
-          "datum": "2026-12-23T23:00:00.000Z"
-        },
-        {
-          "bronId": "rodi-zaanstad",
-          "bronNaam": "Rodi",
-          "url": "https://www.rodi.nl/zaanstad/nieuws/516721/kapperszaak-bij-zuiddijk-in-zaandam-per-direct-dicht-na-vondst-drugs",
-          "titel": "Kapperszaak bij Zuiddijk in Zaandam per direct dicht na vondst drugs",
-          "datum": "2026-12-24T12:47:00.000Z"
-        },
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/zaandamse-kapperszaak-op-slot-gedraaid-na-drugsvondst",
-          "titel": "Zaandamse kapperszaak op slot gedraaid na drugsvondst",
-          "datum": "2026-12-24T13:07:00.000Z"
-        }
-      ],
-      "eerste": "2026-12-23T23:00:00.000Z",
-      "laatste": "2026-12-24T13:07:00.000Z",
-      "aangemaaktOp": "2026-12-25T11:47:06.565Z",
-      "bijgewerktOp": "2026-12-25T11:47:06.565Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-e552ad5636": {
-      "id": "s-e552ad5636",
-      "versie": 1,
-      "kop": "Stichting ziet handhaving als oplossing voor patstelling rond Havenkantoor Zaandam",
-      "alineas": [
-        "De patstelling rond de herbouw van het Havenkantoor in Zaandam kan volgens Stichting Havenkantoor Zaandam worden doorbroken door de bestaande regels voor riviercruiseschepen te handhaven. Onderzoek van instituut Marin en Movares Smart Urban Engineering in opdracht van de stichting concludeert dat het handhaven van het gemeentelijk aanwijsbesluit de eenvoudigste oplossing is.",
-        "Bij de pier in de Voorzaan meren volgens de stichting herhaaldelijk te grote cruiseschepen aan, wat de vrije doorvaart naar de Hondsbossche Sluis hindert. Als alternatief heeft de stichting de oostelijke hoek van de te bouwen plint op waterniveau afgeschuind op de nieuwste ontwerptekeningen. Of de gemeente de regels anders gaat handhaven of kiest voor een ontwerpaanpassing, is nog niet bekend."
-      ],
-      "tekst": "De patstelling rond de herbouw van het Havenkantoor in Zaandam kan volgens Stichting Havenkantoor Zaandam worden doorbroken door de bestaande regels voor riviercruiseschepen te handhaven. Onderzoek van instituut Marin en Movares Smart Urban Engineering in opdracht van de stichting concludeert dat het handhaven van het gemeentelijk aanwijsbesluit de eenvoudigste oplossing is.\n\nBij de pier in de Voorzaan meren volgens de stichting herhaaldelijk te grote cruiseschepen aan, wat de vrije doorvaart naar de Hondsbossche Sluis hindert. Als alternatief heeft de stichting de oostelijke hoek van de te bouwen plint op waterniveau afgeschuind op de nieuwste ontwerptekeningen. Of de gemeente de regels anders gaat handhaven of kiest voor een ontwerpaanpassing, is nog niet bekend.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/impasse-rond-havenkantoor-te-doorbreken-met-handhaving",
-          "titel": "Impasse rond Havenkantoor te doorbreken met handhaving",
-          "datum": "2026-12-23T10:33:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/handhaving-uitweg-herbouw-havenkantoor-zaandam/",
-          "titel": "Stichting ziet handhaving als uitweg voor Havenkantoor",
-          "datum": "2026-12-23T11:00:38.000Z"
-        }
-      ],
-      "eerste": "2026-12-23T10:33:00.000Z",
-      "laatste": "2026-12-23T11:00:38.000Z",
-      "aangemaaktOp": "2026-12-25T11:47:06.565Z",
-      "bijgewerktOp": "2026-12-25T11:47:06.565Z",
-      "model": "gemini-3.6-flash"
-    },
-    "s-597780b0e9": {
-      "id": "s-597780b0e9",
-      "versie": 1,
-      "kop": "Stichting [Z]aan de Wandel verdeelt 135.000 euro voor kankerzorg en onderzoek",
-      "alineas": [
-        "Stichting [Z]aan de Wandel heeft 135.000 euro verdeeld over onderzoek naar borstkanker en ondersteuning voor patiënten in de Zaanstreek. Het Antoni van Leeuwenhoek krijgt 60.000 euro voor borstkankeronderzoek en 25.000 euro voor het Centrum voor Vroegdiagnostiek. Daarnaast gaat 50.000 euro naar Anna's Huis in Zaandam. Het geld is bijeengebracht door 1884 wandelaars tijdens de veertiende editie op 27 september.",
-        "Met de bijdrage ontwikkelt het Centrum voor Vroegdiagnostiek methoden met het CanRisk-model en kunstmatige intelligentie om het persoonlijke risico op borstkanker beter in te schatten. Onderzoekers van het Antoni van Leeuwenhoek kijken daarnaast of patiënten met minder chemotherapie of een kortere hormoonbehandeling kunnen worden behandeld."
-      ],
-      "tekst": "Stichting [Z]aan de Wandel heeft 135.000 euro verdeeld over onderzoek naar borstkanker en ondersteuning voor patiënten in de Zaanstreek. Het Antoni van Leeuwenhoek krijgt 60.000 euro voor borstkankeronderzoek en 25.000 euro voor het Centrum voor Vroegdiagnostiek. Daarnaast gaat 50.000 euro naar Anna's Huis in Zaandam. Het geld is bijeengebracht door 1884 wandelaars tijdens de veertiende editie op 27 september.\n\nMet de bijdrage ontwikkelt het Centrum voor Vroegdiagnostiek methoden met het CanRisk-model en kunstmatige intelligentie om het persoonlijke risico op borstkanker beter in te schatten. Onderzoekers van het Antoni van Leeuwenhoek kijken daarnaast of patiënten met minder chemotherapie of een kortere hormoonbehandeling kunnen worden behandeld.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/bedrijvigheid/zaan-de-wandel-brengt-cheques-ter-waarde-van-135000-euro",
-          "titel": "[Z]aan de Wandel brengt cheques ter waarde van 135.000 euro",
-          "datum": "2026-12-23T03:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/zaan-de-wandel-135000-euro-kankerzorg/",
-          "titel": "[Z]aan de Wandel haalt 135.000 euro op voor kankerzorg",
-          "datum": "2026-12-23T05:00:18.000Z"
-        }
-      ],
-      "eerste": "2026-12-23T03:00:00.000Z",
-      "laatste": "2026-12-23T05:00:18.000Z",
-      "aangemaaktOp": "2026-12-25T11:47:06.565Z",
-      "bijgewerktOp": "2026-12-25T11:47:06.565Z",
-      "model": "gemini-3.6-flash"
-    },
     "s-52ca512acd": {
       "id": "s-52ca512acd",
       "versie": 1,
@@ -398,6 +295,38 @@
       "aangemaaktOp": "2026-12-31T12:42:18.907Z",
       "bijgewerktOp": "2026-12-31T12:42:18.907Z",
       "model": "gemini-3.6-flash"
+    },
+    "s-b353ebeaa0": {
+      "id": "s-b353ebeaa0",
+      "versie": 1,
+      "kop": "Cameratoezicht Elzenstraat in Wormerveer verlengd tot en met 26 januari",
+      "alineas": [
+        "Burgemeester Jan Hamming heeft in overleg met de politie en het Openbaar Ministerie het tijdelijk cameratoezicht in de Elzenstraat in Wormerveer verlengd tot en met 26 januari. Volgens de burgemeester draagt het toezicht bij aan het verhogen van de veiligheid in de straat.",
+        "De camera's werden geplaatst nadat op 14 juli een woning in de straat werd beschoten en er nadien verdachte situaties werden geconstateerd. Voor de beschieting zijn meerdere verdachten aangehouden. De sluiting van het beschoten pand is inmiddels opgeheven en de bewoners keren niet meer terug."
+      ],
+      "tekst": "Burgemeester Jan Hamming heeft in overleg met de politie en het Openbaar Ministerie het tijdelijk cameratoezicht in de Elzenstraat in Wormerveer verlengd tot en met 26 januari. Volgens de burgemeester draagt het toezicht bij aan het verhogen van de veiligheid in de straat.\n\nDe camera's werden geplaatst nadat op 14 juli een woning in de straat werd beschoten en er nadien verdachte situaties werden geconstateerd. Voor de beschieting zijn meerdere verdachten aangehouden. De sluiting van het beschoten pand is inmiddels opgeheven en de bewoners keren niet meer terug.",
+      "rubriek": "112",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/cameratoezicht-elzenstraat-in-wormerveer-weer-verlengd/",
+          "titel": "Cameratoezicht Elzenstraat in Wormerveer weer verlengd",
+          "datum": "2026-12-29T23:00:00.000Z"
+        },
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/gemeente/zesde-verlenging-cameratoezicht-elzenstraat-wormerveer",
+          "titel": "Zesde verlenging cameratoezicht Elzenstraat Wormerveer",
+          "datum": "2026-12-30T12:00:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-29T23:00:00.000Z",
+      "laatste": "2026-12-30T12:00:00.000Z",
+      "aangemaaktOp": "2027-01-01T13:10:06.764Z",
+      "bijgewerktOp": "2027-01-01T13:10:06.764Z",
+      "model": "gemini-3.8-flash"
     }
   },
   "afgewezen": {
@@ -439,8 +368,17 @@
         "Tientallen meldingen van oplichting door nep-elektriciens in Noord-Holland: rekeningen lopen op tot duizenden euro’s",
         "Na 199 dagen stopt Peter Hazes als wethouder van Oostzaan"
       ]
+    },
+    "https://www.deorkaan.nl/nog-lang-niet-klaar-zes-zaanse-dossiers-naar-2027/|https://www.rodi.nl/zaanstad/nieuws/517185/zaandam-schans-is-de-meest-gegoogelde-zoekterm-over-zaandam-in-2026": {
+      "op": "2027-01-01T13:10:06.764Z",
+      "permanent": true,
+      "reden": "De stukken behandelen verschillende onderwerpen en gaan niet over hetzelfde nieuwsfeit.",
+      "koppen": [
+        "Nog lang niet klaar: zes Zaanse dossiers naar 2027",
+        "‘Zaandam Schans’ is de meest gegoogelde zoekterm over Zaandam in 2026"
+      ]
     }
   },
-  "bijgewerkt": "2026-12-31T12:42:18.907Z",
+  "bijgewerkt": "2027-01-01T13:10:06.764Z",
   "modus": "schaduw"
 }

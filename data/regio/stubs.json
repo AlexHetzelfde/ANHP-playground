@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-31T12:42:03.695Z",
+  "bijgewerkt": "2027-01-01T13:09:52.020Z",
   "items": {
     "41f091e340": {
       "g": "41f091e340",
@@ -1583,6 +1583,17 @@
       "b": "stroomstoringkaart",
       "n": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
       "t": "2026-12-31T12:21:00.000Z",
+      "c": null,
+      "r": "112"
+    },
+    "aed68d120b": {
+      "g": "aed68d120b",
+      "u": "https://www.vrk.nl/nieuws/minder-incidenten-tijdens-jaarwisseling-kennemerland-maar-ook-onrust-en-vuurwerkgeweld",
+      "k": "Brandweer en ambulancezorg beleven minder drukke jaarwisseling in Kennemerland ondanks vuurwerkgeweld",
+      "bt": "Minder incidenten tijdens jaarwisseling in Kennemerland, maar ook onrust en vuurwerkgeweld",
+      "b": "vrk-nieuws",
+      "n": "Veiligheidsregio Kennemerland",
+      "t": "2026-12-31T23:00:00.000Z",
       "c": null,
       "r": "112"
     }

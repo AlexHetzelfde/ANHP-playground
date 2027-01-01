@@ -1,62 +1,294 @@
 {
-  "gegenereerdOp": "2026-12-31T12:42:18.907Z",
+  "gegenereerdOp": "2027-01-01T13:10:06.764Z",
   "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 842,
-    "verhalen": 571,
-    "metMeerStukken": 128,
+    "stukken": 887,
+    "verhalen": 600,
+    "metMeerStukken": 132,
     "bijgesneden": 3,
     "teGroot": 1,
-    "aiGevraagd": 15,
-    "aiBanden": 0,
-    "metRoute": 1,
+    "aiGevraagd": 24,
+    "aiBanden": 3,
+    "metRoute": 5,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 8
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/snoep-voor-het-oog-iets-van-licht/",
-      "kop": "Snoep voor het oog: iets van licht",
+      "id": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
+      "kop": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bestaan",
       "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 3,
+        "stukken": 4,
+        "media": 4,
+        "mediaStukken": 4,
         "echo": 0,
-        "onafhankelijk": 1,
+        "onafhankelijk": 4,
         "dagen": 3,
-        "eerste": "2026-12-11T23:00:00.000Z",
-        "laatste": "2026-12-31T12:42:18.907Z"
+        "eerste": "2026-12-15T23:00:00.000Z",
+        "laatste": "2027-01-01T12:46:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 20 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 3 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/snoep-voor-het-oog-iets-van-licht/",
+          "k": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bes…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/lintje-voor-watersporter-in-hart-en-nieren-frouk-segaar",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-16T15:30:00.000Z",
+          "type": null,
+          "titel": "Lintje voor watersporter in hart en nieren Frouk Segaar"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/lintje-voor-watersporter-frouk-segaar/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-16T16:03:05.000Z",
+          "type": null,
+          "titel": "Lintje voor watersporter Frouk Segaar"
+        },
+        {
+          "k": "n:https://www.dekrommenieer.nl/nieuws/algemeen/15474/frouk-segaar-benoemd-tot-lid-in-de-orde-van-oranje-nassau",
+          "bron": "dekrommenieer",
+          "datum": "2027-01-01T12:46:00.000Z",
+          "type": null,
+          "titel": "Frouk Segaar benoemd tot Lid in de Orde van Oranje-Nassau"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.zaanstad.nl/pers/sluiting-woning-in-assendelft-na-aantreffen-verdovende-middelen",
+      "kop": "Sluiting woning in Assendelft na aantreffen verdovende middelen",
+      "meting": {
+        "stukken": 7,
+        "media": 2,
+        "mediaStukken": 6,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 5,
+        "eerste": "2026-12-11T00:00:00.000Z",
+        "laatste": "2027-01-01T13:10:06.764Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 22 dagen met stukken op 5 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.zaanstad.nl/pers/sluiting-woning-in-assendelft-na-aantreffen-verdovende-middelen",
+          "bron": "zaanstad-gemeente-pers",
+          "datum": "2026-12-11T00:00:00.000Z",
+          "type": null,
+          "titel": "Sluiting woning in Assendelft na aantreffen verdovende middelen"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T15:05:00.000Z",
+          "type": null,
+          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
           "bron": "DeOrkaan",
           "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
-          "titel": "Snoep voor het oog: iets van licht"
+          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
         },
         {
-          "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-deel-7-jur-bakker/",
+          "k": "n:https://www.deorkaan.nl/woningsluiting-parkrijklaan-rechter-vindt-drugsopslag-voldoende-aannemelijk/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-27T11:26:23.863Z",
+          "datum": "2026-12-17T23:00:00.000Z",
           "type": null,
-          "titel": "2026 in 100 foto’s, deel 7: Jur Bakker"
+          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aann…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/2026-in-100-fotos-orkaan-bonusfotos/",
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-elzenstraat-en-parkrijklaan/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-31T12:42:18.907Z",
+          "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
-          "titel": "2026 in 100 foto’s: Orkaan-bonusfoto’s"
+          "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-een-rustig-weekje-2/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: een rustig weekje"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-2026-vijf-spraakmakende-rechtszaken/",
+          "bron": "DeOrkaan",
+          "datum": "2027-01-01T13:10:06.764Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje 2026: zes spraakmakende rechtszaken"
+        }
+      ]
+    },
+    {
+      "id": "n:https://regiozaanstad.nl/noodfonds-energie-opent-aanvraagperiode-4-januari/",
+      "kop": "Noodfonds Energie opent aanvraagperiode op 4 januari",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-15T05:01:05.000Z",
+        "laatste": "2027-01-01T09:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://regiozaanstad.nl/noodfonds-energie-opent-aanvraagperiode-4-januari/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-15T05:01:05.000Z",
+          "type": null,
+          "titel": "Noodfonds Energie opent aanvraagperiode op 4 januari"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/andacht-gemeente-voor-financiele-steun-uit-noodfonds-energie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-20T12:38:00.000Z",
+          "type": null,
+          "titel": "Aandacht gemeente voor financiële steun uit Noodfonds Energie"
+        },
+        {
+          "k": "n:https://www.zaanstad.nl/actueel/hoge-energierekening-ontdek-welke-steun-u-kunt-krijgen",
+          "bron": "zaanstad-gemeente-actueel",
+          "datum": "2027-01-01T09:00:00.000Z",
+          "type": "gepland",
+          "titel": "Hoge energierekening? Ontdek welke steun u kunt krijgen"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-571406.html",
+      "kop": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2027-01-01T13:10:06.764Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 23 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-571406.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/doorstroomregeling-voor-ouderen-in-sociale-huurwoning-verlengd",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-13T13:00:00.000Z",
+          "type": null,
+          "titel": "Doorstroomregeling voor ouderen in sociale huurwoning verlengd"
+        },
+        {
+          "k": "a:965dfce8d6",
+          "bron": "wetenregelgeving",
+          "datum": "2026-12-17T23:00:49.506Z",
+          "type": null,
+          "titel": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027"
+        },
+        {
+          "k": "n:https://lokaleregelgeving.overheid.nl/CVDR771694/1",
+          "bron": "wetenregelgeving",
+          "datum": "2027-01-01T13:10:06.764Z",
+          "type": "uitkomst",
+          "titel": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/e0974bab-a33a-4be0-8e0a-9f81c2d0e95e",
+      "kop": "Vaststellen van het Beleid Toezicht & Handhaving Kinderopvang Gemeente Zaanstad 2026",
+      "meting": {
+        "stukken": 4,
+        "media": 0,
+        "mediaStukken": 0,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-15T23:00:00.000Z",
+        "laatste": "2027-01-01T13:10:06.764Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/e0974bab-a33a-4be0-8e0a-9f81c2d0e95e",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Vaststellen van het Beleid Toezicht & Handhaving Kinderopvang Gemeent…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1ac5fcff-db5d-4d1f-8e49-7ea3f7dcbaa9",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Vaststellen van het Beleid Toezicht & Handhaving Kinderopvang Gemeent…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-604913.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027"
+        },
+        {
+          "k": "a:dd24487694",
+          "bron": "wetenregelgeving",
+          "datum": "2026-12-24T11:55:53.520Z",
+          "type": null,
+          "titel": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027"
+        },
+        {
+          "k": "n:https://lokaleregelgeving.overheid.nl/CVDR776484/1",
+          "bron": "wetenregelgeving",
+          "datum": "2027-01-01T13:10:06.764Z",
+          "type": "uitkomst",
+          "titel": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027"
         }
       ]
     },
@@ -239,9 +471,9 @@
         "mediaStukken": 6,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 6,
+        "dagen": 5,
         "eerste": "2026-12-16T23:00:00.000Z",
-        "laatste": "2026-12-25T11:47:06.565Z"
+        "laatste": "2026-12-24T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -274,18 +506,18 @@
           "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
         },
         {
+          "k": "n:https://www.deorkaan.nl/fakkels-tegen-discriminatie-door-krommenie-en-wormerveer-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸"
+        },
+        {
           "k": "n:https://www.deorkaan.nl/lichtjestocht-in-zaandam-voor-vrede-en-gelijkwaardigheid/",
           "bron": "DeOrkaan",
           "datum": "2026-12-24T23:00:00.000Z",
           "type": null,
           "titel": "Lichtjestocht in Zaandam, voor ‘vrede en gelijkwaardigheid’"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fakkels-tegen-discriminatie-door-krommenie-en-wormerveer-%f0%9f%8e%a5-%f0%9f%93%b8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-25T11:47:06.565Z",
-          "type": null,
-          "titel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸"
         }
       ]
     },
@@ -540,7 +772,7 @@
           "k": "n:https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/",
           "bron": "zaanschemolen-nieuws",
           "datum": "2026-12-24T14:07:26.000Z",
-          "type": "gepland",
+          "type": null,
           "titel": "Informatiebijeenkomst nieuw te vormen team verfmolen De Kat"
         },
         {
@@ -646,44 +878,6 @@
           "datum": "2026-12-23T05:00:18.000Z",
           "type": null,
           "titel": "[Z]aan de Wandel haalt 135.000 euro op voor kankerzorg"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
-      "kop": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bestaan",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-12-15T23:00:00.000Z",
-        "laatste": "2026-12-16T16:03:05.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bes…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/lintje-voor-watersporter-in-hart-en-nieren-frouk-segaar",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-16T15:30:00.000Z",
-          "type": null,
-          "titel": "Lintje voor watersporter in hart en nieren Frouk Segaar"
-        },
-        {
-          "k": "n:https://regiozaanstad.nl/lintje-voor-watersporter-frouk-segaar/",
-          "bron": "regiozaanstad",
-          "datum": "2026-12-16T16:03:05.000Z",
-          "type": null,
-          "titel": "Lintje voor watersporter Frouk Segaar"
         }
       ]
     },
@@ -1007,76 +1201,17 @@
       ]
     },
     {
-      "id": "n:https://www.zaanstad.nl/pers/sluiting-woning-in-assendelft-na-aantreffen-verdovende-middelen",
-      "kop": "Sluiting woning in Assendelft na aantreffen verdovende middelen",
-      "meting": {
-        "stukken": 6,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-12-11T00:00:00.000Z",
-        "laatste": "2026-12-27T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.zaanstad.nl/pers/sluiting-woning-in-assendelft-na-aantreffen-verdovende-middelen",
-          "bron": "zaanstad-gemeente-pers",
-          "datum": "2026-12-11T00:00:00.000Z",
-          "type": null,
-          "titel": "Sluiting woning in Assendelft na aantreffen verdovende middelen"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-11T15:05:00.000Z",
-          "type": null,
-          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woningsluiting-parkrijklaan-rechter-vindt-drugsopslag-voldoende-aannemelijk/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aann…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-elzenstraat-en-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-een-rustig-weekje-2/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-27T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: een rustig weekje"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
       "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
       "meting": {
-        "stukken": 5,
+        "stukken": 6,
         "media": 2,
         "mediaStukken": 3,
         "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
+        "onafhankelijk": 4,
+        "dagen": 4,
         "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
+        "laatste": "2026-12-31T00:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -1114,6 +1249,13 @@
           "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
+        },
+        {
+          "k": "n:https://www.zaanstad.nl/pers/cyberincident-bij-leverancier-voor-werving-en-selectie",
+          "bron": "zaanstad-gemeente-pers",
+          "datum": "2026-12-31T00:00:00.000Z",
+          "type": "incident",
+          "titel": "Cyberincident bij leverancier voor werving en selectie"
         }
       ]
     },
@@ -1170,6 +1312,58 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/exploitant-gezocht-voor-kiosk-de-hoorne-in-akersloot",
+      "kop": "Exploitant gezocht voor kiosk De Hoorne in Akersloot",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-11T08:00:00.000Z",
+        "laatste": "2026-12-22T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/exploitant-gezocht-voor-kiosk-de-hoorne-in-akersloot",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T08:00:00.000Z",
+          "type": null,
+          "titel": "Exploitant gezocht voor kiosk De Hoorne in Akersloot"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarde…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T13:00:00.000Z",
+          "type": null,
+          "titel": "Foodtruck of mobiele horeca gezocht voor Zwaansmeer"
+        },
+        {
+          "k": "n:https://regiozaanstad.nl/mobiele-horeca-gezocht-zwaansmeer-uitgeest/",
+          "bron": "regiozaanstad",
+          "datum": "2026-12-22T13:30:53.000Z",
+          "type": null,
+          "titel": "Mobiele horeca gezocht voor Zwaansmeer in Uitgeest"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-22T23:00:00.000Z",
+          "type": null,
+          "titel": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4…"
+        }
+      ]
+    },
+    {
       "id": "n:https://regiozaanstad.nl/hogendijk-zaandam-dicht-autoverkeer-21-december/",
       "kop": "Hogendijk in Zaandam dag dicht voor autoverkeer",
       "meting": {
@@ -1211,51 +1405,6 @@
           "datum": "2026-12-19T12:00:00.000Z",
           "type": null,
           "titel": "Maandag afsluiting Hogendijk vanwege werk aan inspectieput"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
-      "kop": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-12-15T23:00:00.000Z",
-        "laatste": "2026-12-22T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3e2704e8-5253-40b8-b0fb-f43a6d0590e0",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": null,
-          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarde…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/foodtruck-of-mobiele-horeca-gezocht-voor-zwaansmeer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-22T13:00:00.000Z",
-          "type": null,
-          "titel": "Foodtruck of mobiele horeca gezocht voor Zwaansmeer"
-        },
-        {
-          "k": "n:https://regiozaanstad.nl/mobiele-horeca-gezocht-zwaansmeer-uitgeest/",
-          "bron": "regiozaanstad",
-          "datum": "2026-12-22T13:30:53.000Z",
-          "type": null,
-          "titel": "Mobiele horeca gezocht voor Zwaansmeer in Uitgeest"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4…"
         }
       ]
     },
@@ -1372,82 +1521,6 @@
           "titel": "Waarheen kerstvakantie kinder-special ✨"
         }
       ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zorg-en-de-buurt-krijgen-centrale-plek-in-jonker-juffer",
-      "kop": "Zorg en de buurt krijgen centrale plek in Jonker Juffer",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 1,
-        "eerste": "2026-12-10T02:30:00.000Z",
-        "laatste": "2026-12-10T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zorg-en-de-buurt-krijgen-centrale-plek-in-jonker-juffer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T02:30:00.000Z",
-          "type": null,
-          "titel": "Zorg en de buurt krijgen centrale plek in Jonker Juffer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/gezondheidscentrum-en-buurtkamer-in-nieuwbouw-jonker-juffer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Gezondheidscentrum en ‘buurtkamer’ in nieuwbouw Jonker Juffer"
-        },
-        {
-          "k": "n:https://zaandamzuid.info/engine?service=classmanager:9329&cmd=open&id=119495&source=velocity:/web/lijst/berichten.vm",
-          "bron": "zaandamzuid-berichten",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Jonker Juffer voor 55+"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/bulle-kerst/",
-      "kop": "KerstBull",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-11T23:00:00.000Z",
-        "laatste": "2026-12-21T10:58:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "KerstBull"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:34:00.000Z",
-          "type": null,
-          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-21T10:58:00.000Z",
-          "type": null,
-          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
-        }
-      ]
     }
   ],
   "aiVeto": {},
@@ -1512,39 +1585,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-18": {
-      "nieuwRood": [],
-      "zonderDoel": [
-        {
-          "verhaal": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
-          "kop": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 20 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-17T23:00:49.506Z"
-        },
-        {
-          "verhaal": "n:https://www.deorkaan.nl/zaanlandsche-zeil-vereeniging-splitst-na-144-jaar-maar-blijft-wel-bestaan/",
-          "kop": "Zaanlandsche Zeil Vereeniging splitst na 144 jaar maar blijft wel bestaan",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 2 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-17T23:00:49.506Z"
-        },
-        {
-          "verhaal": "n:https://www.deorkaan.nl/14-jarige-aangehouden-na-vondst-explosieve-partij-in-zaandam/",
-          "kop": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
-          "route": "brekend",
-          "reden": "Brekend: 14-jarige aangehouden na vondst explosieve partij in Zaandam, 2 bronnen in 1 uur (De Orkaan, Zaanstad.nieuws.nl)",
-          "sinds": "2026-12-18T14:01:04.973Z"
-        },
-        {
-          "verhaal": "n:https://www.deorkaan.nl/14-jarige-aangehouden-na-vondst-explosieve-partij-in-zaandam/",
-          "kop": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 1 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-18T16:00:59.236Z"
-        }
-      ]
-    },
     "2026-12-19": {
       "nieuwRood": [],
       "zonderDoel": [
@@ -1717,6 +1757,10 @@
       "zonderDoel": []
     },
     "2026-12-31": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2027-01-01": {
       "nieuwRood": [],
       "zonderDoel": []
     }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-31T12:42:07.280Z",
+  "gegenereerdOp": "2027-01-01T13:09:53.094Z",
   "samenvatting": {
     "totaal": 1,
     "gezond": 1,
@@ -17,24 +17,24 @@
       "status": "gezond",
       "sinds": "2026-12-24T11:55:29.322Z",
       "reden": null,
-      "laatsteScrape": "2026-12-31T12:42:07.280Z",
-      "laatsteSucces": "2026-12-31T12:42:07.280Z",
+      "laatsteScrape": "2027-01-01T13:09:53.094Z",
+      "laatsteSucces": "2027-01-01T13:09:53.094Z",
       "gevonden": 10,
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0,
       "diagnostiek": {
-        "laatstePoging": "2026-12-31T12:42:07.280Z",
+        "laatstePoging": "2027-01-01T13:09:53.094Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/52966515154",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
           "naAgendaFilter": 10,
-          "binnenPublicatievenster": 1,
-          "naToekomstfilter": 1,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
           "detailNodig": 0,
           "detailBinnenLimiet": 0,
           "inBerichtplanning": 0,
@@ -55,7 +55,7 @@
       },
       "ritme": {
         "niveau": "rustig",
-        "snelheidPerDag": 0.132,
+        "snelheidPerDag": 0.112,
         "nieuwLaatste2Dagen": 0,
         "laatsteNieuw": "2026-12-29T13:00:49.540Z",
         "sindsNiveau": "2026-12-28T13:39:43.227Z"

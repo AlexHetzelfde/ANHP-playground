@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-31T12:42:03.695Z",
+  "gegenereerdOp": "2027-01-01T13:09:52.020Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -20,10 +20,10 @@
     "vergeten": 0,
     "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 144,
+    "stukken": 145,
     "bewijsStukken": 0,
-    "kandidaten": 3,
-    "metAnker": 3,
+    "kandidaten": 1,
+    "metAnker": 1,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,12 +38,12 @@
     },
     "rood": 0,
     "verhalen": {
-      "stukken": 143,
-      "verhalen": 132,
+      "stukken": 144,
+      "verhalen": 133,
       "metMeerStukken": 4,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 2,
+      "aiGevraagd": 0,
       "aiBanden": 0,
       "metRoute": 0,
       "nieuwRood": 0,
@@ -53,80 +53,24 @@
   },
   "top": [
     {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-31-66892b",
+      "key": "n:https://www.vrk.nl/nieuws/minder-incidenten-tijdens-jaarwisseling-kennemerland-maar-ook-onrust-en-vuurwerkgeweld",
       "soort": "nieuws",
-      "kop": "Stroomstoring in Volendam",
+      "kop": "Minder incidenten tijdens jaarwisseling in Kennemerland, maar ook onrust en vuurwerkgeweld",
       "S": 0,
       "Sa": 0,
       "Sp": 0,
       "route": "geen",
-      "K": 0.61,
-      "Kp": 0.49,
+      "K": 0.56,
+      "Kp": 0.56,
       "n": 0,
       "dagen": 0,
       "bronnen": 0,
       "ankers": [
-        "kolfschotenplein",
-        "kolfschotenstrat",
-        "steurplnt",
-        "bernhardlan",
-        "klas"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.hhnk.nl/aangepaste-openingstijden-hoofdkantoor-op-31-december-en-5-januari",
-      "soort": "nieuws",
-      "kop": "Aangepaste openingstijden hoofdkantoor op 31 december en 5 januari",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "openingstijd",
-        "hofdkantor",
-        "angepast",
-        "herhugoward",
-        "kantor",
-        "ochtend",
-        "geslot",
-        "nieuwjarsbijenkomst",
-        "sluit",
-        "verband"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.hhnk.nl/update-beveiligingsincident-betrokkenen-geinformeerd",
-      "soort": "nieuws",
-      "kop": "Update beveiligingsincident: betrokkenen geïnformeerd",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.1,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "betrokken",
-        "beveiligingsincident",
-        "updat",
-        "geinformerd",
-        "baswar",
-        "datalek",
-        "duidelijk",
-        "softwareleverancier",
-        "onbevoegd",
-        "toegang",
-        "gehad",
-        "facturgegeven"
+        "kennemerland",
+        "incident",
+        "onrust",
+        "vurwerkgeweld",
+        "jarwisseling"
       ],
       "bewijs": []
     }
@@ -176,144 +120,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-12-18": {
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb": {
-        "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
-        "S": 0.56,
-        "route": "aanhoudend",
-        "K": 0.98,
-        "n": 5,
-        "bronnen": 1
-      },
-      "n:https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:17336&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
-        "kop": "ECLI:NL:RBNHO:2026:17336 Rechtbank Noord-Holland, 11-12-2026, HAA 25/5089",
-        "S": 0,
-        "route": "geen",
-        "K": 0.57,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Definitieve_geluidproductieplafonds_provinciale_wegen_Noord_Holland_vastgesteld": {
-        "kop": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
-        "S": 0,
-        "route": "geen",
-        "K": 0.32,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.rekenkamer.amsterdam.nl/nieuws/we-gaan-onderzoek-doen-naar-het-aardgasvrij-maken-van-bestaande-woningen/": {
-        "kop": "We gaan onderzoek doen naar het aardgasvrij maken van bestaande woningen",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.hhnk.nl/nieuwe-koers-om-noord-holland-veilig-en-leefbaar-te-houden": {
-        "kop": "Nieuwe koers om Noord-Holland veilig en leefbaar te houden",
-        "S": 0,
-        "route": "geen",
-        "K": 0.62,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Procesupdate_Programma_Natuurherstel_en_stikstofvermindering": {
-        "kop": "Procesupdate Programma Natuurherstel en stikstofvermindering",
-        "S": 0,
-        "route": "geen",
-        "K": 0.13,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/b54ccbc9-61cb-4370-8d32-894ff0a69791": {
-        "kop": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026",
-        "S": 0,
-        "route": "geen",
-        "K": 0.29,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers": {
-        "kop": "Miljoen euro voor coaching agrariërs",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Onderzoek_geen_totaalverbod_op_gewasbeschermingsmiddelen_in_onderzochte_gebieden": {
-        "kop": "Onderzoek: geen totaalverbod op gewasbeschermingsmiddelen in onderzochte gebieden",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Meer_onderzoek_nodig_voor_vervanging_Bernhardbrug": {
-        "kop": "Meer onderzoek nodig voor vervanging Bernhardbrug",
-        "S": 0,
-        "route": "geen",
-        "K": 0.32,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Campagne_voor_juist_rijgedrag_mini_auto": {
-        "kop": "Campagne voor juist rijgedrag mini-auto",
-        "S": 0,
-        "route": "geen",
-        "K": 0.64,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Bram_Koning_schrijft_en_componeert_het_Noord_Hollandlied": {
-        "kop": "Bram Koning schrijft en componeert het Noord-Hollandlied",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.rekenkamer.amsterdam.nl/nieuws/het-onderzoek-bestuurlijk-stelsel-is-openbaar/": {
-        "kop": "Het onderzoek Bestuurlijk stelsel is openbaar",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-6bfdcd": {
-        "kop": "Stroomstoring in Purmerend",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-e52f42": {
-        "kop": "Stroomstoring in Purmerend",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-18-252720": {
-        "kop": "Stroomstoring in Volendam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://noordholland.bestuurlijkeinformatie.nl/Reports/Item/0f8f7cd8-9cb6-42a4-badf-94dec202279a": {
-        "kop": "Damhertenafschot in de duinen",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-12-19": {
       "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb": {
         "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
@@ -1070,6 +876,16 @@
         "S": 0,
         "route": "geen",
         "K": 0.1,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2027-01-01": {
+      "n:https://www.vrk.nl/nieuws/minder-incidenten-tijdens-jaarwisseling-kennemerland-maar-ook-onrust-en-vuurwerkgeweld": {
+        "kop": "Minder incidenten tijdens jaarwisseling in Kennemerland, maar ook onrust en vuurwerkgeweld",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
         "n": 0,
         "bronnen": 0
       }
