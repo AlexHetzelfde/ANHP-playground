@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2027-01-01T13:10:06.764Z",
+  "gegenereerdOp": "2027-01-02T11:45:12.567Z",
   "alertModus": "log",
   "bronnen": {
     "ibabs-collegeberichten": {
@@ -70,7 +70,7 @@
       }
     },
     "ibabs-ingekomen-stukken": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -120,18 +120,18 @@
           "12c5653a63": "2026-12-23"
         },
         "laatsteNieuw": "2026-12-23T11:49:03.385Z",
-        "snelheid": 0.186,
+        "snelheid": 0.161,
         "nieuw48u": 0
       },
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "lijst-gelezen-geen-resultaten",
         "ruweBerichten": 0,
         "lijstRijen": 100,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -146,7 +146,7 @@
       },
       "meldtLijst": true,
       "gezien": 100,
-      "laatsteLijstGelezen": "2027-01-01T13:10:06.764Z",
+      "laatsteLijstGelezen": "2027-01-02T11:45:12.567Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-30T12:14:36.762Z",
       "laatsteBericht": {
@@ -154,7 +154,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
         "tijd": "2026-12-22T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 2,
+      "opeenvolgendLeeg": 3,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-19T18:16:38.718Z",
@@ -163,15 +163,15 @@
       }
     },
     "zaanstad-hoorzittingen": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "gevonden": 17,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 17,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 17,
           "uniekNaSamenvoegen": 17,
@@ -184,7 +184,7 @@
           "ongewijzigd": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "2027-02-23 Dinsdag 23 februari 2027 om 17:15 uur - Bestuurlijke boete kamerverhuur Klaverweg 34 te Zaandam. - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
         "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366941",
@@ -194,7 +194,7 @@
       "opeenvolgendFout": 0
     },
     "bekendmakingen": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -385,17 +385,17 @@
           "578e9fb1d5": "2026-12-30"
         },
         "laatsteNieuw": "2026-12-30T12:14:36.762Z",
-        "snelheid": 1.965,
+        "snelheid": 1.708,
         "nieuw48u": 0
       },
       "gevonden": 150,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 150,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 150,
           "uniekNaSamenvoegen": 150,
@@ -408,7 +408,7 @@
           "ongewijzigd": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Melding toepassen grond en baggerspecie - Nabij Akere 8 Assendelft , 295 meter richting zuidwesten",
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-609445.html",
@@ -423,7 +423,7 @@
       }
     },
     "wetenregelgeving": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -499,17 +499,17 @@
           "53179a3b91": "2026-12-30"
         },
         "laatsteNieuw": "2026-12-30T12:14:36.762Z",
-        "snelheid": 0.786,
+        "snelheid": 0.683,
         "nieuw48u": 0
       },
       "gevonden": 50,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 50,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 50,
           "uniekNaSamenvoegen": 50,
@@ -518,8 +518,8 @@
           "naToekomstfilter": 15,
           "detailNodig": 15,
           "detailBinnenLimiet": 15,
-          "inBerichtplanning": 15,
-          "ongewijzigd": 0
+          "inBerichtplanning": 0,
+          "ongewijzigd": 15
         },
         "nieuwsDetail": {
           "totaal": 15,
@@ -531,7 +531,7 @@
           "metFoto": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
         "url": "https://lokaleregelgeving.overheid.nl/CVDR662470/5",
@@ -541,15 +541,15 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-kalender": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "gevonden": 15,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 15,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 15,
           "uniekNaSamenvoegen": 15,
@@ -562,7 +562,7 @@
           "ongewijzigd": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Raadsvergadering",
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/7256f079-8ba2-4854-87e8-6f71f4d76426",
@@ -572,7 +572,7 @@
       "opeenvolgendFout": 0
     },
     "DeOrkaan": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -589,7 +589,8 @@
           "2026-12-29": 12,
           "2026-12-30": 12,
           "2026-12-31": 12,
-          "2027-01-01": 12
+          "2027-01-01": 12,
+          "2027-01-02": 8
         },
         "sleutels": {
           "2883188698": "2026-12-22",
@@ -730,20 +731,28 @@
           "038da82371": "2027-01-01",
           "16ae3be801": "2027-01-01",
           "6889be8c74": "2027-01-01",
-          "0dafb11c05": "2027-01-01"
+          "0dafb11c05": "2027-01-01",
+          "910191695d": "2027-01-02",
+          "564a902b87": "2027-01-02",
+          "df1357ea6d": "2027-01-02",
+          "64261e0a70": "2027-01-02",
+          "ee169d96f4": "2027-01-02",
+          "4d4e0feb81": "2027-01-02",
+          "bdb0023ef9": "2027-01-02",
+          "14e5cc743a": "2027-01-02"
         },
-        "laatsteNieuw": "2027-01-01T13:10:06.764Z",
-        "snelheid": 11.664,
-        "nieuw48u": 24
+        "laatsteNieuw": "2027-01-02T11:45:12.567Z",
+        "snelheid": 11.298,
+        "nieuw48u": 20
       },
       "gevonden": 12,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 12,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 12,
           "uniekNaSamenvoegen": 12,
@@ -752,8 +761,8 @@
           "naToekomstfilter": 12,
           "detailNodig": 12,
           "detailBinnenLimiet": 12,
-          "inBerichtplanning": 12,
-          "ongewijzigd": 0
+          "inBerichtplanning": 9,
+          "ongewijzigd": 3
         },
         "nieuwsDetail": {
           "totaal": 12,
@@ -765,26 +774,26 @@
           "metFoto": 12
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
-        "kop": "Keti Koti-monument opnieuw vernield",
-        "url": "https://www.deorkaan.nl/keti-koti-monument-opnieuw-vernield/",
-        "tijd": "2026-12-31T23:00:00.000Z"
+        "kop": "Eindelijk schot in project Bengalen (Koog a/d Zaan) #bouwmarathon",
+        "url": "https://www.deorkaan.nl/eindelijk-schot-in-project-bengalen-koog-a-d-zaan-bouwmarathon/",
+        "tijd": "2027-01-01T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
     },
     "zaanstad-moties": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "lijst-gelezen-geen-resultaten",
         "ruweBerichten": 0,
         "lijstRijen": 500,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -799,7 +808,7 @@
       },
       "meldtLijst": true,
       "gezien": 500,
-      "laatsteLijstGelezen": "2027-01-01T13:10:06.764Z",
+      "laatsteLijstGelezen": "2027-01-02T11:45:12.567Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-21T12:01:09.808Z",
       "laatsteBericht": {
@@ -807,7 +816,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3a5b6c4-112a-4de4-8c89-7f972dd7ca03",
         "tijd": "2026-12-21T12:02:28.530Z"
       },
-      "opeenvolgendLeeg": 18,
+      "opeenvolgendLeeg": 19,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-19T23:01:11.378Z",
@@ -816,16 +825,16 @@
       }
     },
     "zaanstad-schriftelijke-vragen": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "lijst-gelezen-geen-resultaten",
         "ruweBerichten": 0,
         "lijstRijen": 300,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -840,7 +849,7 @@
       },
       "meldtLijst": true,
       "gezien": 300,
-      "laatsteLijstGelezen": "2027-01-01T13:10:06.764Z",
+      "laatsteLijstGelezen": "2027-01-02T11:45:12.567Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-15T13:00:48.092Z",
       "laatsteBericht": {
@@ -848,7 +857,7 @@
         "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
         "tijd": "2026-12-15T13:00:48.982Z"
       },
-      "opeenvolgendLeeg": 163,
+      "opeenvolgendLeeg": 164,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-20T07:00:53.574Z",
@@ -857,16 +866,16 @@
       }
     },
     "zaanstad-camera": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "lijst-gelezen-geen-resultaten",
         "ruweBerichten": 0,
         "lijstRijen": 91,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -881,7 +890,7 @@
       },
       "meldtLijst": true,
       "gezien": 91,
-      "laatsteLijstGelezen": "2027-01-01T13:10:06.764Z",
+      "laatsteLijstGelezen": "2027-01-02T11:45:12.567Z",
       "opeenvolgendZonderLijst": 0,
       "laatsteSucces": "2026-12-30T12:14:36.762Z",
       "laatsteBericht": {
@@ -889,7 +898,7 @@
         "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-612437.html",
         "tijd": "2026-12-28T23:00:00.000Z"
       },
-      "opeenvolgendLeeg": 2,
+      "opeenvolgendLeeg": 3,
       "opeenvolgendFout": 0,
       "laatsteFout": {
         "tijd": "2026-12-27T11:26:23.863Z",
@@ -898,18 +907,18 @@
       }
     },
     "waarheen-deorkaan-agenda": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
-      "gevonden": 84,
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
+      "gevonden": 96,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
-        "ruweBerichten": 84,
+        "ruweBerichten": 96,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
-          "opgehaald": 84,
-          "uniekNaSamenvoegen": 84,
+          "opgehaald": 96,
+          "uniekNaSamenvoegen": 96,
           "naAgendaFilter": 0,
           "binnenPublicatievenster": 0,
           "naToekomstfilter": 0,
@@ -919,20 +928,20 @@
           "ongewijzigd": 0
         },
         "agendaDetail": {
-          "totaal": 12,
-          "opgehaald": 12,
-          "metTekst": 12,
+          "totaal": 25,
+          "opgehaald": 25,
+          "metTekst": 25,
           "geenTekst": 0,
           "fouten": 0,
           "overgeslagen": 0,
-          "metFoto": 12
+          "metFoto": 25
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
-        "kop": "Zaans Showorkest - Nieuwjaarsshow",
-        "url": "https://waarheen.deorkaan.nl/agenda/zaans-showorkest-nieuwjaarsshow/",
-        "tijd": "2027-01-15T23:00:00.000Z"
+        "kop": "Eva Saladin, Daniel Rosin & Johannes Keller FOM",
+        "url": "https://waarheen.deorkaan.nl/agenda/eva-saladin-daniel-rosin-johannes-keller-fom/",
+        "tijd": "2027-01-19T23:00:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
@@ -1104,15 +1113,15 @@
       }
     },
     "zaans-nl": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "gevonden": 120,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 120,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 120,
           "uniekNaSamenvoegen": 120,
@@ -1125,16 +1134,16 @@
           "ongewijzigd": 0
         },
         "agendaDetail": {
-          "totaal": 28,
-          "opgehaald": 28,
-          "metTekst": 28,
+          "totaal": 15,
+          "opgehaald": 15,
+          "metTekst": 15,
           "geenTekst": 0,
           "fouten": 0,
           "overgeslagen": 0,
-          "metFoto": 28
+          "metFoto": 15
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Wevershuis",
         "url": "https://www.zaans.nl/nl/agenda/agenda-zaanstreek/744767146/wevershuis",
@@ -1144,7 +1153,7 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-gemeente-actueel": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -1166,17 +1175,17 @@
           "429f33abcd": "2027-01-01"
         },
         "laatsteNieuw": "2027-01-01T13:10:06.764Z",
-        "snelheid": 0.151,
+        "snelheid": 0.131,
         "nieuw48u": 1
       },
       "gevonden": 10,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 10,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 10,
           "uniekNaSamenvoegen": 10,
@@ -1185,8 +1194,8 @@
           "naToekomstfilter": 1,
           "detailNodig": 1,
           "detailBinnenLimiet": 1,
-          "inBerichtplanning": 1,
-          "ongewijzigd": 0
+          "inBerichtplanning": 0,
+          "ongewijzigd": 1
         },
         "nieuwsDetail": {
           "totaal": 1,
@@ -1198,7 +1207,7 @@
           "metFoto": 1
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Hoge energierekening? Ontdek welke steun u kunt krijgen",
         "url": "https://www.zaanstad.nl/actueel/hoge-energierekening-ontdek-welke-steun-u-kunt-krijgen",
@@ -1213,7 +1222,7 @@
       }
     },
     "zaanstad-gemeente-pers": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -1289,39 +1298,30 @@
           "eacffc8e21": "2027-01-01"
         },
         "laatsteNieuw": "2027-01-01T13:10:06.764Z",
-        "snelheid": 0.288,
+        "snelheid": 0.251,
         "nieuw48u": 1
       },
       "gevonden": 60,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 60,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 60,
           "uniekNaSamenvoegen": 60,
           "naAgendaFilter": 60,
-          "binnenPublicatievenster": 1,
-          "naToekomstfilter": 1,
-          "detailNodig": 1,
-          "detailBinnenLimiet": 1,
-          "inBerichtplanning": 1,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
           "ongewijzigd": 0
-        },
-        "nieuwsDetail": {
-          "totaal": 1,
-          "opgehaald": 1,
-          "metTekst": 1,
-          "geenTekst": 0,
-          "fouten": 0,
-          "overgeslagen": 0,
-          "metFoto": 1
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Cyberincident bij leverancier voor werving en selectie",
         "url": "https://www.zaanstad.nl/pers/cyberincident-bij-leverancier-voor-werving-en-selectie",
@@ -1452,11 +1452,11 @@
       }
     },
     "zaansetijd-archief": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
-        "niveau": "rustig",
+        "niveau": "extreem-rustig",
         "sinds": "2026-12-21T08:00:50.331Z",
-        "sindsNiveau": "2026-12-28T13:39:56.196Z",
+        "sindsNiveau": "2027-01-02T11:45:12.567Z",
         "dagen": {
           "2026-12-28": 1
         },
@@ -1486,17 +1486,17 @@
           "521d31a48a": "2026-12-28"
         },
         "laatsteNieuw": "2026-12-28T13:39:56.196Z",
-        "snelheid": 0.102,
+        "snelheid": 0.088,
         "nieuw48u": 0
       },
       "gevonden": 20,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 20,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 20,
           "uniekNaSamenvoegen": 20,
@@ -1509,7 +1509,7 @@
           "ongewijzigd": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Help ik heb een klok 2026 – Amsterdamse Pendules",
         "url": "https://zaansetijd.nl/help-ik-heb-een-klok-2026-amsterdamse-pendules/",
@@ -1565,7 +1565,7 @@
       "opeenvolgendFout": 0
     },
     "zaansmedischcentrum-actueel": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -1889,17 +1889,17 @@
           "8ccf9b1aa9": "2026-12-29"
         },
         "laatsteNieuw": "2026-12-29T13:01:03.432Z",
-        "snelheid": 0.214,
+        "snelheid": 0.186,
         "nieuw48u": 0
       },
       "gevonden": 312,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 312,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 312,
           "uniekNaSamenvoegen": 312,
@@ -1912,7 +1912,7 @@
           "ongewijzigd": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Herken een delier",
         "url": "https://www.zaansmedischcentrum.nl/actueel/nieuwsberichten/herken-een-delier",
@@ -2662,7 +2662,7 @@
       "opeenvolgendFout": 0
     },
     "archief-zaanstad-nieuws": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-23T11:49:03.385Z",
@@ -2685,14 +2685,14 @@
       },
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "scrape-fout",
         "ruweBerichten": 0,
         "pogingen": 1,
         "meldingen": [
           "Generieke lijst-scraper mislukt: HTTP 403 voor https://archief.zaanstad.nl/nieuws — oorzaak: De server weigert dit verzoek (HTTP 403) zonder verdere aanwijzing, meestal een botregel op de webserver. Een andere kop of route kan helpen; anders kan all…"
         ],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -2711,16 +2711,16 @@
         "url": "https://archief.zaanstad.nl/nieuws/agenda/432-tentoonstelling-reis-door-zaans-transport",
         "tijd": "2026-12-22T07:28:23.000Z"
       },
-      "opeenvolgendLeeg": 1,
-      "opeenvolgendFout": 1,
+      "opeenvolgendLeeg": 2,
+      "opeenvolgendFout": 2,
       "laatsteFout": {
-        "tijd": "2027-01-01T13:10:06.764Z",
+        "tijd": "2027-01-02T11:45:12.567Z",
         "bericht": "Generieke lijst-scraper mislukt: HTTP 403 voor https://archief.zaanstad.nl/nieuws — oorzaak: De server weigert dit verzoek (HTTP 403) zonder verdere aanwijzing, meestal een botregel op de webserver. Een andere kop of route kan helpen; anders kan all…",
         "duurSec": null
       }
     },
     "zaanprimair-actueel": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-21T12:01:09.808Z",
@@ -2733,14 +2733,14 @@
       },
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "scrape-fout",
         "ruweBerichten": 0,
         "pogingen": 2,
         "meldingen": [
           "Generieke lijst-scraper mislukt: HTTP 520 voor https://www.zaanprimair.nl/actueel/ — oorzaak: De site meldt te veel verzoeken (HTTP 520, probeer opnieuw na 60). Dit verdwijnt meestal vanzelf; minder vaak of later ophalen helpt. [BLOKKADE_TE_DRUK]"
         ],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -2754,10 +2754,10 @@
         }
       },
       "pogingen": 2,
-      "opeenvolgendLeeg": 57,
-      "opeenvolgendFout": 3,
+      "opeenvolgendLeeg": 58,
+      "opeenvolgendFout": 4,
       "laatsteFout": {
-        "tijd": "2027-01-01T13:10:06.764Z",
+        "tijd": "2027-01-02T11:45:12.567Z",
         "bericht": "Generieke lijst-scraper mislukt: HTTP 520 voor https://www.zaanprimair.nl/actueel/ — oorzaak: De site meldt te veel verzoeken (HTTP 520, probeer opnieuw na 60). Dit verdwijnt meestal vanzelf; minder vaak of later ophalen helpt. [BLOKKADE_TE_DRUK]",
         "duurSec": null
       }
@@ -2830,7 +2830,7 @@
       }
     },
     "regiozaanstad": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -2898,17 +2898,17 @@
           "27c5c7505e": "2026-12-30"
         },
         "laatsteNieuw": "2026-12-30T12:14:36.762Z",
-        "snelheid": 1.347,
+        "snelheid": 1.171,
         "nieuw48u": 0
       },
       "gevonden": 0,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "geen-resultaten",
         "ruweBerichten": 0,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 0,
           "uniekNaSamenvoegen": 0,
@@ -2927,11 +2927,11 @@
         "url": "https://regiozaanstad.nl/villa-prins-hendrikkade-zaandam-te-koop/",
         "tijd": "2026-12-29T14:00:26.000Z"
       },
-      "opeenvolgendLeeg": 2,
+      "opeenvolgendLeeg": 3,
       "opeenvolgendFout": 0
     },
     "zaansactueel": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -2968,17 +2968,17 @@
           "ef4d734f39": "2027-01-01"
         },
         "laatsteNieuw": "2027-01-01T13:10:06.764Z",
-        "snelheid": 0.364,
+        "snelheid": 0.316,
         "nieuw48u": 2
       },
       "gevonden": 20,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 20,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 20,
           "uniekNaSamenvoegen": 20,
@@ -2992,17 +2992,17 @@
         },
         "nieuwsDetail": {
           "totaal": 2,
-          "opgehaald": 1,
-          "metTekst": 1,
-          "geenTekst": 1,
+          "opgehaald": 2,
+          "metTekst": 2,
+          "geenTekst": 0,
           "fouten": 0,
           "overgeslagen": 0,
           "metFoto": 0
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
-        "kop": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit",
+        "kop": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit (updates)",
         "url": "https://zaansactueel.nl/nieuws/lidl-in-zaandam-zwaar-beschadigd-tijdens-jaarwisseling-me-voert-charges-uit/",
         "tijd": "2027-01-01T10:20:49.000Z"
       },
@@ -3015,7 +3015,7 @@
       }
     },
     "dekrommenieer": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "actief",
         "sinds": "2026-12-21T08:00:50.331Z",
@@ -3029,7 +3029,8 @@
           "2026-12-29": 5,
           "2026-12-30": 4,
           "2026-12-31": 2,
-          "2027-01-01": 2
+          "2027-01-01": 2,
+          "2027-01-02": 1
         },
         "sleutels": {
           "6946692d23": "2026-12-21",
@@ -3115,30 +3116,31 @@
           "f9458ff06a": "2026-12-31",
           "df3f57e387": "2026-12-31",
           "629edabd4b": "2027-01-01",
-          "cf9378cdc2": "2027-01-01"
+          "cf9378cdc2": "2027-01-01",
+          "61dfd2f633": "2027-01-02"
         },
-        "laatsteNieuw": "2027-01-01T13:10:06.764Z",
-        "snelheid": 2.208,
-        "nieuw48u": 4
+        "laatsteNieuw": "2027-01-02T11:45:12.567Z",
+        "snelheid": 2.064,
+        "nieuw48u": 3
       },
       "gevonden": 50,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 50,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 50,
           "uniekNaSamenvoegen": 50,
           "naAgendaFilter": 50,
-          "binnenPublicatievenster": 4,
-          "naToekomstfilter": 4,
+          "binnenPublicatievenster": 2,
+          "naToekomstfilter": 2,
           "detailNodig": 2,
           "detailBinnenLimiet": 2,
-          "inBerichtplanning": 2,
-          "ongewijzigd": 0
+          "inBerichtplanning": 1,
+          "ongewijzigd": 1
         },
         "nieuwsDetail": {
           "totaal": 2,
@@ -3150,11 +3152,11 @@
           "metFoto": 2
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
-        "kop": "Frouk Segaar benoemd tot Lid in de Orde van Oranje-Nassau",
-        "url": "https://www.dekrommenieer.nl/nieuws/algemeen/15474/frouk-segaar-benoemd-tot-lid-in-de-orde-van-oranje-nassau",
-        "tijd": "2027-01-01T12:46:00.000Z"
+        "kop": "Kapiteinskoor viert dertig jarig bestaan in Zaantheater",
+        "url": "https://www.dekrommenieer.nl/nieuws/algemeen/15445/kaarten-zijn-nu-verkrijgbaar",
+        "tijd": "2027-01-02T12:10:00.000Z"
       },
       "opeenvolgendLeeg": 0,
       "opeenvolgendFout": 0
@@ -3557,7 +3559,7 @@
       "opeenvolgendFout": 0
     },
     "zaanstad-progressiefnederland-nieuws": {
-      "laatsteScrape": "2027-01-01T13:10:06.764Z",
+      "laatsteScrape": "2027-01-02T11:45:12.567Z",
       "ritme": {
         "niveau": "rustig",
         "sinds": "2026-12-22T12:02:50.563Z",
@@ -3613,39 +3615,30 @@
           "8f94396589": "2027-01-01"
         },
         "laatsteNieuw": "2027-01-01T13:10:06.764Z",
-        "snelheid": 0.16,
+        "snelheid": 0.138,
         "nieuw48u": 1
       },
       "gevonden": 9,
       "diagnostiek": {
-        "laatstePoging": "2027-01-01T13:10:06.764Z",
+        "laatstePoging": "2027-01-02T11:45:12.567Z",
         "uitkomst": "berichten-gevonden",
         "ruweBerichten": 9,
         "pogingen": 1,
         "meldingen": [],
-        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53142985681",
+        "actionsRunUrl": "https://github.com/AlexHetzelfde/ANHP-playground/actions/runs/53292668599",
         "verwerking": {
           "opgehaald": 9,
           "uniekNaSamenvoegen": 9,
           "naAgendaFilter": 9,
-          "binnenPublicatievenster": 1,
-          "naToekomstfilter": 1,
-          "detailNodig": 1,
-          "detailBinnenLimiet": 1,
-          "inBerichtplanning": 1,
+          "binnenPublicatievenster": 0,
+          "naToekomstfilter": 0,
+          "detailNodig": 0,
+          "detailBinnenLimiet": 0,
+          "inBerichtplanning": 0,
           "ongewijzigd": 0
-        },
-        "nieuwsDetail": {
-          "totaal": 1,
-          "opgehaald": 1,
-          "metTekst": 1,
-          "geenTekst": 0,
-          "fouten": 0,
-          "overgeslagen": 0,
-          "metFoto": 1
         }
       },
-      "laatsteSucces": "2027-01-01T13:10:06.764Z",
+      "laatsteSucces": "2027-01-02T11:45:12.567Z",
       "laatsteBericht": {
         "kop": "Terugblik op 2026 Zozan Ejder",
         "url": "https://zaanstad.progressiefnederland.nl/nieuws/nieuwjaarsrecap-zozan-ejder/",
@@ -3988,35 +3981,34 @@
   },
   "bronnenZonderRubriek": [],
   "gemini": {
-    "dag": "2027-01-01",
-    "gebruikt": 21,
+    "dag": "2027-01-02",
+    "gebruikt": 11,
     "wachtTot": null,
     "modellen": {
       "gemini-3.5-flash-lite": {
-        "gebruikt": 11,
+        "gebruikt": 5,
         "wachtTot": null,
-        "tokensIn": 154950,
-        "tokensUit": 5410
+        "tokensIn": 17977,
+        "tokensUit": 1788
       },
       "gemini-3.8-flash": {
         "gebruikt": 1,
         "wachtTot": null,
-        "tokensIn": 1830,
-        "tokensUit": 242,
-        "tokensDenk": 633
+        "tokensIn": 4725,
+        "tokensUit": 302
       },
       "gemini-3.6-flash": {
-        "gebruikt": 1,
+        "gebruikt": 2,
         "wachtTot": null,
-        "tokensIn": 2699,
-        "tokensUit": 45,
-        "tokensDenk": 325
+        "tokensIn": 3298,
+        "tokensUit": 299,
+        "tokensDenk": 2933
       },
       "gemini-3.1-flash-lite": {
-        "gebruikt": 8,
+        "gebruikt": 3,
         "wachtTot": null,
-        "tokensIn": 63374,
-        "tokensUit": 2114
+        "tokensIn": 5778,
+        "tokensUit": 1272
       },
       "gemini-2.5-flash-lite": {
         "gebruikt": 0,
@@ -4026,25 +4018,10 @@
     "aliassen": {},
     "dagcap": 26,
     "runcap": 25,
-    "verzoekenDezeRun": 21
+    "verzoekenDezeRun": 11
   },
   "clusterBeslissingen": {},
   "kwaliteit": {
-    "2026-12-19": {
-      "verzoeken": 8,
-      "berichten": 19,
-      "ok": 2,
-      "analyseOk": 17,
-      "cijfersAfgekeurd": 0,
-      "onvoldoende": 0,
-      "fout": 0,
-      "overgeslagen": 0,
-      "tagAi": 19,
-      "tagTrefwoord": 0,
-      "tagBron": 0,
-      "tagGeen": 0,
-      "runs": 4
-    },
     "2026-12-20": {
       "verzoeken": 9,
       "berichten": 33,
@@ -4239,28 +4216,43 @@
       "tagBron": 1,
       "tagGeen": 3,
       "runs": 1
+    },
+    "2027-01-02": {
+      "verzoeken": 2,
+      "berichten": 12,
+      "ok": 0,
+      "analyseOk": 12,
+      "cijfersAfgekeurd": 0,
+      "onvoldoende": 0,
+      "fout": 0,
+      "overgeslagen": 0,
+      "tagAi": 11,
+      "tagTrefwoord": 0,
+      "tagBron": 0,
+      "tagGeen": 1,
+      "runs": 1
     }
   },
   "laatsteRun": {
     "agenda": {
       "nieuw": 39,
-      "bijgewerkt": 126,
-      "behouden": 80,
+      "bijgewerkt": 145,
+      "behouden": 74,
       "verdwenen": 0,
-      "verlopen": 10,
-      "uitBerichten": 11,
+      "verlopen": 13,
+      "uitBerichten": 13,
       "uitCamera": 4,
-      "dubbelVerwijderd": 13,
-      "metNieuwsSamengevoegd": 5,
-      "zichtbaar": 82,
-      "verborgen": 164,
-      "inAfwachting": 1
+      "dubbelVerwijderd": 16,
+      "metNieuwsSamengevoegd": 4,
+      "zichtbaar": 87,
+      "verborgen": 172,
+      "inAfwachting": 0
     },
     "berichten": {
-      "nieuw": 35,
-      "update": 0,
-      "opnieuw": 0,
-      "ongewijzigd": 0,
+      "nieuw": 9,
+      "update": 2,
+      "opnieuw": 1,
+      "ongewijzigd": 20,
       "seed": 0
     },
     "cluster": {
@@ -4280,19 +4272,19 @@
       "onzeker": 0
     },
     "agendaSignalering": {
-      "nieuw": 34,
-      "metSignaal": 23,
-      "zonderSignaal": 11,
+      "nieuw": 11,
+      "metSignaal": 4,
+      "zonderSignaal": 7,
       "wachtendVooraf": 0,
-      "aanAI": 23,
-      "klaar": 23,
-      "punten": 4,
+      "aanAI": 4,
+      "klaar": 4,
+      "punten": 2,
       "verledenGefilterd": 0,
       "teruggezet": 0,
       "fouten": 0,
       "mislukt": 0,
       "geenTekst": 0,
-      "verlopen": 22,
+      "verlopen": 11,
       "aiReden": null,
       "nogOpen": 0
     },
@@ -4304,18 +4296,18 @@
     "bewijs": {
       "bronnen": {
         "rodi-zaanstad": {
-          "gevonden": 13,
-          "nieuw": 3,
+          "gevonden": 14,
+          "nieuw": 1,
           "fouten": []
         },
         "zaanstad-nieuws": {
-          "gevonden": 16,
+          "gevonden": 15,
           "nieuw": 1,
           "fouten": []
         }
       },
-      "nieuw": 4,
-      "artikelen": 3,
+      "nieuw": 2,
+      "artikelen": 2,
       "artikelFouten": 0
     },
     "prioriteit": {
@@ -4325,42 +4317,42 @@
       "formule": "v4-22806000",
       "routes": "r1-05d87292",
       "tekst": {
-        "werklijst": 43,
-        "lokaal": 18,
-        "opgehaald": 21,
+        "werklijst": 18,
+        "lokaal": 12,
+        "opgehaald": 2,
         "mislukt": 4,
         "uitgesteld": 0
       },
-      "bewijsNieuw": 3,
-      "vergeten": 0,
+      "bewijsNieuw": 2,
+      "vergeten": 2,
       "tekstenOpgeruimd": 1,
       "tekstDekkingPct": 99,
-      "stukken": 809,
+      "stukken": 821,
       "bewijsStukken": 249,
-      "kandidaten": 51,
-      "metAnker": 50,
+      "kandidaten": 52,
+      "metAnker": 51,
       "zonderAnker": 1,
       "afgelast": 1,
       "dubbel": 0,
       "tau": 0.5,
       "besluit": {
         "boven": 1,
-        "wacht": 1,
+        "wacht": 0,
         "onderdrukt": 0,
-        "veto": 0,
+        "veto": 1,
         "nieuwRood": 0,
         "noodrem": false
       },
       "rood": 14,
       "verhalen": {
-        "stukken": 887,
-        "verhalen": 600,
-        "metMeerStukken": 132,
+        "stukken": 897,
+        "verhalen": 608,
+        "metMeerStukken": 128,
         "bijgesneden": 3,
         "teGroot": 1,
-        "aiGevraagd": 24,
-        "aiBanden": 3,
-        "metRoute": 5,
+        "aiGevraagd": 6,
+        "aiBanden": 0,
+        "metRoute": 4,
         "nieuwRood": 0,
         "zonderDoel": 0,
         "routeRood": 8
@@ -4369,7 +4361,7 @@
     },
     "jubileum": {
       "nieuwsRood": 0,
-      "agendaRood": 0,
+      "agendaRood": 2,
       "uitgesloten": 0,
       "alRood": 0
     },
@@ -4386,14 +4378,14 @@
     },
     "samengesteld": {
       "modus": "schaduw",
-      "stukken": 80,
+      "stukken": 72,
       "groepen": 6,
-      "nieuw": 1,
+      "nieuw": 2,
       "bijgewerkt": 0,
       "ongewijzigd": 4,
       "afgewezenEerder": 0,
       "aiGevraagd": 2,
-      "aiNee": 1,
+      "aiNee": 0,
       "afgekeurd": 0,
       "uitgesteld": 0,
       "geenAI": 0
@@ -4424,13 +4416,13 @@
       "fouten": 0
     },
     "dossiers": {
-      "stubsNieuw": 23,
+      "stubsNieuw": 11,
       "stubsVerlopen": 0,
-      "stubsTotaal": 798,
-      "stubsSignalering": 636,
+      "stubsTotaal": 809,
+      "stubsSignalering": 647,
       "stubsRegio": 0,
-      "verhalen": 743,
-      "kandidaten": 8,
+      "verhalen": 754,
+      "kandidaten": 6,
       "aiControles": 3,
       "aiJa": 1,
       "aiNee": 2,
@@ -4440,24 +4432,24 @@
       "ankerAfgeleid": 0,
       "ankerOntbreekt": 0,
       "itemsOpgeruimd": 0,
-      "itemsToegevoegd": 5,
-      "agendaToegevoegd": 2,
+      "itemsToegevoegd": 8,
+      "agendaToegevoegd": 0,
       "regioItemsToegevoegd": 0,
-      "dossiersActief": 32
+      "dossiersActief": 33
     },
     "kwaliteit": {
-      "verzoeken": 7,
-      "berichten": 34,
-      "ok": 19,
-      "analyseOk": 15,
+      "verzoeken": 2,
+      "berichten": 12,
+      "ok": 0,
+      "analyseOk": 12,
       "cijfersAfgekeurd": 0,
       "onvoldoende": 0,
       "fout": 0,
       "overgeslagen": 0,
-      "tagAi": 30,
+      "tagAi": 11,
       "tagTrefwoord": 0,
-      "tagBron": 1,
-      "tagGeen": 3
+      "tagBron": 0,
+      "tagGeen": 1
     }
   }
 }

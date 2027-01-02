@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2027-01-01T13:09:52.020Z",
+  "gegenereerdOp": "2027-01-02T11:44:51.680Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -52,6 +52,36 @@
   "cameraReeksen": [],
   "berichten": [
     {
+      "id": "bb3b564b41-v1",
+      "groepId": "bb3b564b41",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2027/wormer-2027-01-02-ce3473",
+      "kop": "Stroomstoring in Wormer",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-02T06:09:00.000Z",
+      "heeftTijd": true,
+      "woorden": 49,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2027-01-02T11:44:51.680Z",
+      "gecontroleerdOp": "2027-01-02T11:44:51.680Z",
+      "bronTitel": "Stroomstoring in Wormer",
+      "bronLengte": 360,
+      "huishoudens": 50,
+      "ernst": {
+        "huishoudens": 50,
+        "piek": 500,
+        "percentage": 10
+      }
+    },
+    {
       "id": "aed68d120b-v1",
       "groepId": "aed68d120b",
       "versie": 1,
@@ -71,7 +101,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:09:52.020Z",
-      "gecontroleerdOp": "2027-01-01T13:09:52.020Z",
+      "gecontroleerdOp": "2027-01-02T11:44:51.680Z",
       "bronTitel": "Minder incidenten tijdens jaarwisseling in Kennemerland, maar ook onrust en vuurwerkgeweld",
       "bronLengte": 2110,
       "checklist": {
@@ -90,7 +120,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De jaarwisseling van 2026 naar 2027 is in Kennemerland voor de brandweer en ambulancezorg minder druk verlopen dan vorig jaar."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "c42056675e-v1",

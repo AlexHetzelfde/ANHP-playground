@@ -1,6 +1,6 @@
 {
   "versie": 1,
-  "bijgewerkt": "2027-01-01T13:10:06.764Z",
+  "bijgewerkt": "2027-01-02T11:45:12.567Z",
   "items": {
     "2883188698": {
       "g": "2883188698",
@@ -9159,13 +9159,13 @@
     "1211b013c6": {
       "g": "1211b013c6",
       "u": "https://zaansactueel.nl/nieuws/lidl-in-zaandam-zwaar-beschadigd-tijdens-jaarwisseling-me-voert-charges-uit/",
-      "k": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit",
+      "k": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit (updates)",
       "bt": "",
       "b": "zaansactueel",
       "n": "zaansactueel",
-      "t": "2027-01-01T10:20:49.000Z",
+      "t": "2027-01-02T11:45:12.567Z",
       "c": null,
-      "r": "BED",
+      "r": "112",
       "s": 1
     },
     "429f33abcd": {
@@ -9188,7 +9188,7 @@
       "n": "zaansactueel",
       "t": "2026-12-31T23:30:00.000Z",
       "c": null,
-      "r": "ALG",
+      "r": "112",
       "s": 1
     },
     "860d83e6d2": {
@@ -9234,7 +9234,7 @@
       "bt": "",
       "b": "DeOrkaan",
       "n": "De Orkaan",
-      "t": "2026-12-31T23:00:00.000Z",
+      "t": "2027-01-02T11:45:12.567Z",
       "c": null,
       "r": "112",
       "s": 1
@@ -9414,6 +9414,138 @@
       "t": "2026-12-31T09:39:00.000Z",
       "c": null,
       "r": "Nieuws",
+      "s": 1
+    },
+    "61dfd2f633": {
+      "g": "61dfd2f633",
+      "u": "https://www.dekrommenieer.nl/nieuws/algemeen/15445/kaarten-zijn-nu-verkrijgbaar",
+      "k": "Kapiteinskoor viert dertig jarig bestaan in Zaantheater",
+      "bt": "",
+      "b": "dekrommenieer",
+      "n": "dekrommenieer",
+      "t": "2027-01-02T12:10:00.000Z",
+      "c": null,
+      "r": "CUL",
+      "s": 1
+    },
+    "910191695d": {
+      "g": "910191695d",
+      "u": "https://www.deorkaan.nl/eindelijk-schot-in-project-bengalen-koog-a-d-zaan-bouwmarathon/",
+      "k": "Eindelijk schot in project Bengalen (Koog a/d Zaan) #bouwmarathon",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2027-01-01T23:00:00.000Z",
+      "c": null,
+      "r": "WON",
+      "s": 1
+    },
+    "564a902b87": {
+      "g": "564a902b87",
+      "u": "https://www.deorkaan.nl/van-opbergvel-tot-kunstwerk-de-reis-van-eeuwenoud-zaans-papier/",
+      "k": "Van opbergvel tot kunstwerk: de reis van eeuwenoud Zaans papier",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2027-01-01T23:00:00.000Z",
+      "c": null,
+      "r": "CUL",
+      "s": 1
+    },
+    "df1357ea6d": {
+      "g": "df1357ea6d",
+      "u": "https://www.deorkaan.nl/orkaan-cijfers-2026-clicks-bezoekers-artikelen-reacties-socials/",
+      "k": "Orkaan-cijfers 2026: clicks, bezoekers, artikelen, reacties, socials…",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2027-01-01T23:00:00.000Z",
+      "c": null,
+      "r": "ALG",
+      "s": 1
+    },
+    "64261e0a70": {
+      "g": "64261e0a70",
+      "u": "https://www.deorkaan.nl/waarheen-saen-trophy-top-111-drukwerk%f0%9f%8e%99/",
+      "k": "Waarheen: Saen Trophy, Top 111, Drukwerk🎙",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2027-01-01T23:00:00.000Z",
+      "c": null,
+      "r": "CUL",
+      "s": 1
+    },
+    "ee169d96f4": {
+      "g": "ee169d96f4",
+      "u": "https://www.deorkaan.nl/gibraltar-rellen-plundering-granaatwerper-minderjarigen-aangehouden/",
+      "k": "Gibraltar-rellen: plundering, granaatwerper, minderjarigen aangehouden",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2026-12-31T23:00:00.000Z",
+      "c": null,
+      "r": "112",
+      "s": 1
+    },
+    "4d4e0feb81": {
+      "g": "4d4e0feb81",
+      "u": "https://www.deorkaan.nl/blotebillenduik-2027-%e2%99%a5-de-koudste-duik-het-warmste-verhaal-%f0%9f%8e%a5/",
+      "k": "Blotebillenduik 2027 ♥ De koudste duik, het warmste verhaal 🎥",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2026-12-31T23:00:00.000Z",
+      "c": null,
+      "r": "CUL",
+      "s": 1
+    },
+    "bdb0023ef9": {
+      "g": "bdb0023ef9",
+      "u": "https://www.deorkaan.nl/sterke-afname-branden-bij-oud-nieuw-2027-in-zaanstreek/",
+      "k": "Sterke afname branden bij Oud & Nieuw 2027 in Zaanstreek",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2026-12-31T23:00:00.000Z",
+      "c": null,
+      "r": "112",
+      "s": 1
+    },
+    "14e5cc743a": {
+      "g": "14e5cc743a",
+      "u": "https://www.deorkaan.nl/gibraltar-the-day-after/",
+      "k": "Gibraltar, the day after…",
+      "bt": "",
+      "b": "DeOrkaan",
+      "n": "De Orkaan",
+      "t": "2026-12-31T23:00:00.000Z",
+      "c": null,
+      "r": "112",
+      "s": 1
+    },
+    "bw-16db48cfc1": {
+      "g": "bw-16db48cfc1",
+      "u": "https://www.rodi.nl/zaanstad/nieuws/517228/openbaar-vervoer-stopt-grotendeels-op-oudejaarsavond-bekijk-de-aangepaste-dienstregeling-rond-jaarwisseling",
+      "k": "Openbaar vervoer stopt grotendeels op oudejaarsavond: bekijk de aangepaste dienstregeling rond jaarwisseling",
+      "bt": "",
+      "b": "rodi-zaanstad",
+      "n": "Rodi",
+      "t": "2026-12-31T13:11:00.000Z",
+      "c": null,
+      "r": "Nieuws",
+      "s": 1
+    },
+    "bw-5f9233b52f": {
+      "g": "bw-5f9233b52f",
+      "u": "https://zaanstad.nieuws.nl/112/jaarwisseling-rondom-winkelcentrum-gibraltar-een-veldslag",
+      "k": "Jaarwisseling rondom winkelcentrum Gibraltar een veldslag",
+      "bt": "",
+      "b": "zaanstad-nieuws",
+      "n": "Zaanstad Nieuws",
+      "t": "2027-01-01T13:48:00.000Z",
+      "c": null,
+      "r": "112",
       "s": 1
     }
   }

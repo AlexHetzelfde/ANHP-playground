@@ -1,38 +1,6 @@
 {
   "versie": 1,
   "items": {
-    "s-52ca512acd": {
-      "id": "s-52ca512acd",
-      "versie": 1,
-      "kop": "Bewoners Weverstraat in Wormerveer vragen Zaanstad om aanpak kamerverhuur",
-      "alineas": [
-        "Bewoners van de Weverstraat in Wormerveer vragen de gemeente Zaanstad om op te treden tegen aanhoudende kamerverhuur in meerdere woningen. De eigenaar van de panden is door de Raad van State in het ongelijk gesteld over de benodigde vergunningen en kreeg een dwangsom opgelegd, maar volgens omwonenden is de situatie niet veranderd.",
-        "Volgens de omwonenden worden de huizen nog steeds aan meerdere afzonderlijke personen verhuurd en zorgen wisselende bewoners voor vervuiling in tuinen en regelmatige wietgeuroverlast. Uit de uitspraak van de Raad van State werd niet duidelijk of de benodigde vergunningen inmiddels zijn aangevraagd en of de eigenaar daar nog kans op heeft."
-      ],
-      "tekst": "Bewoners van de Weverstraat in Wormerveer vragen de gemeente Zaanstad om op te treden tegen aanhoudende kamerverhuur in meerdere woningen. De eigenaar van de panden is door de Raad van State in het ongelijk gesteld over de benodigde vergunningen en kreeg een dwangsom opgelegd, maar volgens omwonenden is de situatie niet veranderd.\n\nVolgens de omwonenden worden de huizen nog steeds aan meerdere afzonderlijke personen verhuurd en zorgen wisselende bewoners voor vervuiling in tuinen en regelmatige wietgeuroverlast. Uit de uitspraak van de Raad van State werd niet duidelijk of de benodigde vergunningen inmiddels zijn aangevraagd en of de eigenaar daar nog kans op heeft.",
-      "rubriek": "ALG",
-      "bronnen": [
-        {
-          "bronId": "zaanstad-nieuws",
-          "bronNaam": "Zaanstad Nieuws",
-          "url": "https://zaanstad.nieuws.nl/gemeente/kamerverhuur-wormerveer-gaat-door-ondanks-uitspraak-rvs",
-          "titel": "Kamerverhuur Wormerveer gaat door ondanks uitspraak RvS",
-          "datum": "2026-12-22T15:00:00.000Z"
-        },
-        {
-          "bronId": "regiozaanstad",
-          "bronNaam": "regiozaanstad",
-          "url": "https://regiozaanstad.nl/kamerverhuur-wormerveer-blijft-ondanks-uitspraak-doorgaan/",
-          "titel": "Kamerverhuur Wormerveer blijft ondanks uitspraak doorgaan",
-          "datum": "2026-12-22T15:34:03.000Z"
-        }
-      ],
-      "eerste": "2026-12-22T15:00:00.000Z",
-      "laatste": "2026-12-22T15:34:03.000Z",
-      "aangemaaktOp": "2026-12-26T11:15:44.737Z",
-      "bijgewerktOp": "2026-12-26T11:15:44.737Z",
-      "model": "gemini-3.8-flash"
-    },
     "s-2346ce61c0": {
       "id": "s-2346ce61c0",
       "versie": 1,
@@ -327,29 +295,87 @@
       "aangemaaktOp": "2027-01-01T13:10:06.764Z",
       "bijgewerktOp": "2027-01-01T13:10:06.764Z",
       "model": "gemini-3.8-flash"
+    },
+    "s-bdb0023ef9": {
+      "id": "s-bdb0023ef9",
+      "versie": 1,
+      "kop": "Minder branden in Zaanstreek-Waterland tijdens jaarwisseling ondanks rellen Zaandam",
+      "alineas": [
+        "Tijdens de jaarwisseling is het aantal alarmeringen voor de brandweer in de Veiligheidsregio Zaanstreek-Waterland gedaald naar 31, terwijl rond winkelcentrum Gibraltar in Zaandam rellen uitbraken. De burgemeester vaardigde op 31 december 2026 om 23.18 uur een noodbevel uit voor het gebied Gibraltar en omgeving vanwege overlast, vernielingen en brandstichting.",
+        "De politie verrichtte elf aanhoudingen nadat hulpverleners werden bekogeld met zwaar vuurwerk en een agent een waarschuwingsschot loste. In Zaanstad rukte de brandweer 22 keer uit, in Wormerland geen enkel keer en in Oostzaan één keer. De gebeurtenissen worden door Zaanstad met de politie geanalyseerd om de schade op de daders te verhalen."
+      ],
+      "tekst": "Tijdens de jaarwisseling is het aantal alarmeringen voor de brandweer in de Veiligheidsregio Zaanstreek-Waterland gedaald naar 31, terwijl rond winkelcentrum Gibraltar in Zaandam rellen uitbraken. De burgemeester vaardigde op 31 december 2026 om 23.18 uur een noodbevel uit voor het gebied Gibraltar en omgeving vanwege overlast, vernielingen en brandstichting.\n\nDe politie verrichtte elf aanhoudingen nadat hulpverleners werden bekogeld met zwaar vuurwerk en een agent een waarschuwingsschot loste. In Zaanstad rukte de brandweer 22 keer uit, in Wormerland geen enkel keer en in Oostzaan één keer. De gebeurtenissen worden door Zaanstad met de politie geanalyseerd om de schade op de daders te verhalen.",
+      "rubriek": "112",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/sterke-afname-branden-bij-oud-nieuw-2027-in-zaanstreek/",
+          "titel": "Sterke afname branden bij Oud & Nieuw 2027 in Zaanstreek",
+          "datum": "2026-12-31T23:00:00.000Z"
+        },
+        {
+          "bronId": "zaanstad-nieuws",
+          "bronNaam": "Zaanstad Nieuws",
+          "url": "https://zaanstad.nieuws.nl/112/jaarwisseling-rondom-winkelcentrum-gibraltar-een-veldslag",
+          "titel": "Jaarwisseling rondom winkelcentrum Gibraltar een veldslag",
+          "datum": "2027-01-01T13:48:00.000Z"
+        }
+      ],
+      "eerste": "2026-12-31T23:00:00.000Z",
+      "laatste": "2027-01-01T13:48:00.000Z",
+      "aangemaaktOp": "2027-01-02T11:45:12.567Z",
+      "bijgewerktOp": "2027-01-02T11:45:12.567Z",
+      "model": "gemini-3.6-flash"
+    },
+    "s-ee169d96f4": {
+      "id": "s-ee169d96f4",
+      "versie": 1,
+      "kop": "Aanhoudingen en noodbevel na zware rellen bij winkelcentrum Gibraltar in Zaandam",
+      "alineas": [
+        "Bij winkelcentrum Gibraltar in Zaandam braken tijdens de jaarwisseling ernstige rellen uit, waarbij de Mobiele Eenheid werd bekogeld met zwaar vuurwerk en stenen. Burgemeester Jan Hamming vaardigde op 31 december 2026 om 23.18 uur een noodbevel uit. Een supermarkt liep grote schade op door vuurwerk en rammen met winkelwagentjes, waarna goederen uit de winkel werden meegenomen. Een politieagent loste een waarschuwingsschot.",
+        "De politie verrichtte meerdere aanhoudingen, onder meer voor het overtreden van het noodbevel en voor poging tot zware mishandeling. Twee 17-jarige verdachten werden opgepakt omdat zij met een voorwerp dat leek op een granaatwerper vuurwerk op politievoertuigen richtten. Meerdere agenten doen aangifte en de politie doet nog onderzoek met een getuigenoproep."
+      ],
+      "tekst": "Bij winkelcentrum Gibraltar in Zaandam braken tijdens de jaarwisseling ernstige rellen uit, waarbij de Mobiele Eenheid werd bekogeld met zwaar vuurwerk en stenen. Burgemeester Jan Hamming vaardigde op 31 december 2026 om 23.18 uur een noodbevel uit. Een supermarkt liep grote schade op door vuurwerk en rammen met winkelwagentjes, waarna goederen uit de winkel werden meegenomen. Een politieagent loste een waarschuwingsschot.\n\nDe politie verrichtte meerdere aanhoudingen, onder meer voor het overtreden van het noodbevel en voor poging tot zware mishandeling. Twee 17-jarige verdachten werden opgepakt omdat zij met een voorwerp dat leek op een granaatwerper vuurwerk op politievoertuigen richtten. Meerdere agenten doen aangifte en de politie doet nog onderzoek met een getuigenoproep.",
+      "rubriek": "BED",
+      "bronnen": [
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/gibraltar-rellen-plundering-granaatwerper-minderjarigen-aangehouden/",
+          "titel": "Gibraltar-rellen: plundering, granaatwerper, minderjarigen aangehouden",
+          "datum": "2026-12-31T23:00:00.000Z"
+        },
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/gibraltar-the-day-after/",
+          "titel": "Gibraltar, the day after…",
+          "datum": "2026-12-31T23:00:00.000Z"
+        },
+        {
+          "bronId": "DeOrkaan",
+          "bronNaam": "De Orkaan",
+          "url": "https://www.deorkaan.nl/waarschuwingsschot-aanhoudingen-en-noodbevel-bij-gibraltar-rellen/",
+          "titel": "Waarschuwingsschot, aanhoudingen en noodbevel bij Gibraltar-rellen",
+          "datum": "2026-12-31T23:00:00.000Z"
+        },
+        {
+          "bronId": "zaansactueel",
+          "bronNaam": "zaansactueel",
+          "url": "https://zaansactueel.nl/nieuws/lidl-in-zaandam-zwaar-beschadigd-tijdens-jaarwisseling-me-voert-charges-uit/",
+          "titel": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit (updates)",
+          "datum": "2027-01-01T10:20:49.000Z"
+        }
+      ],
+      "eerste": "2026-12-31T23:00:00.000Z",
+      "laatste": "2027-01-01T10:20:49.000Z",
+      "aangemaaktOp": "2027-01-02T11:45:12.567Z",
+      "bijgewerktOp": "2027-01-02T11:45:12.567Z",
+      "model": "gemini-3.8-flash"
     }
   },
   "afgewezen": {
-    "https://regiozaanstad.nl/evean-krijgt-schadevergoeding-na-onjuiste-urenregistratie/|https://regiozaanstad.nl/twaalf-jaar-cel-doodslag-sekswerker-zaandam/|https://zaanstad.nieuws.nl/bedrijvigheid/evean-krijgt-geld-terug-van-sjoemelende-medewerkster|https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee": {
-      "op": "2026-12-26T11:15:44.737Z",
-      "permanent": true,
-      "reden": "De artikelen behandelen twee verschillende gebeurtenissen: urenfraude bij zorgorganisatie Evean en een veroordeling voor doodslag in Zaandam.",
-      "koppen": [
-        "Evean krijgt geld terug van sjoemelende medewerkster",
-        "Evean krijgt 4.778 euro terug na onjuiste urenregistratie",
-        "Tot twaalf jaar cel voor doodslag op Roemeense prostituee",
-        "Tot twaalf jaar cel voor doodslag op sekswerker in Zaandam"
-      ]
-    },
-    "https://www.rodi.nl/zaanstad/nieuws/516620/openingstijden-supermarkten-zaanstad-met-kerst-hier-kun-je-nog-boodschappen-doen|https://zaanstad.nieuws.nl/bedrijvigheid/boodschappen-doen-vooral-tweede-kerstdag-haast-overal-mogelijk": {
-      "op": "2026-12-26T11:15:44.737Z",
-      "permanent": true,
-      "reden": "Een overzicht van de openingstijden van supermarkten tijdens de kerstdagen is een servicebericht en geen nieuwswaardige gebeurtenis.",
-      "koppen": [
-        "Openingstijden supermarkten Zaanstad met kerst: hier kun je nog boodschappen doen",
-        "Boodschappen doen vooral Tweede Kerstdag haast overal mogelijk"
-      ]
-    },
     "https://www.dekrommenieer.nl/nieuws/algemeen/15465/dringende-oproep-30-jarige-sekthy-prawirodirdjo-vermist-mogel|https://www.dekrommenieer.nl/nieuws/algemeen/15466/zaanstad-bereidt-zich-voor-op-jaarwisseling-met-vuurwerkverbo|https://www.deorkaan.nl/sekthy-prawirodirdjo-vermist-voor-het-laatst-gezien-in-krommenie/": {
       "op": "2026-12-30T12:14:36.762Z",
       "permanent": true,
@@ -379,6 +405,6 @@
       ]
     }
   },
-  "bijgewerkt": "2027-01-01T13:10:06.764Z",
+  "bijgewerkt": "2027-01-02T11:45:12.567Z",
   "modus": "schaduw"
 }

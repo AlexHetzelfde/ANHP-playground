@@ -19,7 +19,7 @@
       "url": "https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/76120168-27be-4e71-a3ff-d08f7ca8ceda",
       "status": "wacht",
       "gezien": "2026-12-11T09:41:04.037Z",
-      "laatsteCheck": "2027-01-01T13:10:06.764Z",
+      "laatsteCheck": "2027-01-02T11:45:12.567Z",
       "pogingenPdf": 1,
       "fout": "HTTP 429 voor https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/76120168-27be-4e71-a3ff-d08f7ca8ceda"
     },
@@ -34,6 +34,6 @@
       "pogingenPdf": 0
     }
   },
-  "bijgewerkt": "2027-01-01T13:10:06.764Z",
+  "bijgewerkt": "2027-01-02T11:45:12.567Z",
   "modus": "schaduw"
 }

@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2027-01-01T13:10:06.764Z",
+  "gegenereerdOp": "2027-01-02T11:45:12.567Z",
   "modus": "schaduw",
   "stempel": "r1-05d87292",
   "stats": {
-    "stukken": 887,
-    "verhalen": 600,
-    "metMeerStukken": 132,
+    "stukken": 897,
+    "verhalen": 608,
+    "metMeerStukken": 128,
     "bijgesneden": 3,
     "teGroot": 1,
-    "aiGevraagd": 24,
-    "aiBanden": 3,
-    "metRoute": 5,
+    "aiGevraagd": 6,
+    "aiBanden": 0,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 8
@@ -136,50 +136,6 @@
           "datum": "2027-01-01T13:10:06.764Z",
           "type": null,
           "titel": "Zaans voor ’t hekje 2026: zes spraakmakende rechtszaken"
-        }
-      ]
-    },
-    {
-      "id": "n:https://regiozaanstad.nl/noodfonds-energie-opent-aanvraagperiode-4-januari/",
-      "kop": "Noodfonds Energie opent aanvraagperiode op 4 januari",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-15T05:01:05.000Z",
-        "laatste": "2027-01-01T09:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 17 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://regiozaanstad.nl/noodfonds-energie-opent-aanvraagperiode-4-januari/",
-          "bron": "regiozaanstad",
-          "datum": "2026-12-15T05:01:05.000Z",
-          "type": null,
-          "titel": "Noodfonds Energie opent aanvraagperiode op 4 januari"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/andacht-gemeente-voor-financiele-steun-uit-noodfonds-energie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-20T12:38:00.000Z",
-          "type": null,
-          "titel": "Aandacht gemeente voor financiële steun uit Noodfonds Energie"
-        },
-        {
-          "k": "n:https://www.zaanstad.nl/actueel/hoge-energierekening-ontdek-welke-steun-u-kunt-krijgen",
-          "bron": "zaanstad-gemeente-actueel",
-          "datum": "2027-01-01T09:00:00.000Z",
-          "type": "gepland",
-          "titel": "Hoge energierekening? Ontdek welke steun u kunt krijgen"
         }
       ]
     },
@@ -1521,6 +1477,44 @@
           "titel": "Waarheen kerstvakantie kinder-special ✨"
         }
       ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zorg-en-de-buurt-krijgen-centrale-plek-in-jonker-juffer",
+      "kop": "Zorg en de buurt krijgen centrale plek in Jonker Juffer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 1,
+        "eerste": "2026-12-10T02:30:00.000Z",
+        "laatste": "2026-12-10T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zorg-en-de-buurt-krijgen-centrale-plek-in-jonker-juffer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T02:30:00.000Z",
+          "type": null,
+          "titel": "Zorg en de buurt krijgen centrale plek in Jonker Juffer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/gezondheidscentrum-en-buurtkamer-in-nieuwbouw-jonker-juffer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Gezondheidscentrum en ‘buurtkamer’ in nieuwbouw Jonker Juffer"
+        },
+        {
+          "k": "n:https://zaandamzuid.info/engine?service=classmanager:9329&cmd=open&id=119495&source=velocity:/web/lijst/berichten.vm",
+          "bron": "zaandamzuid-berichten",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Jonker Juffer voor 55+"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1585,32 +1579,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-19": {
-      "nieuwRood": [],
-      "zonderDoel": [
-        {
-          "verhaal": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
-          "kop": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 20 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-18T23:00:53.217Z"
-        },
-        {
-          "verhaal": "n:https://www.deorkaan.nl/14-jarige-aangehouden-na-vondst-explosieve-partij-in-zaandam/",
-          "kop": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
-          "route": "brekend",
-          "reden": "Brekend: Zaandams schuurtje vol vuurwerk met kracht van explosieven, 2 bronnen in 1 uur (Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-18T23:00:53.217Z"
-        },
-        {
-          "verhaal": "n:https://www.deorkaan.nl/14-jarige-aangehouden-na-vondst-explosieve-partij-in-zaandam/",
-          "kop": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 1 uur (De Orkaan, Zaanstad.nieuws.nl, regiozaanstad)",
-          "sinds": "2026-12-18T23:00:53.217Z"
-        }
-      ]
-    },
     "2026-12-20": {
       "nieuwRood": [],
       "zonderDoel": [
@@ -1761,6 +1729,10 @@
       "zonderDoel": []
     },
     "2027-01-01": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2027-01-02": {
       "nieuwRood": [],
       "zonderDoel": []
     }

@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2027-01-01T13:10:06.764Z",
+  "gegenereerdOp": "2027-01-02T11:45:12.567Z",
   "promptVersie": "2026-11-27-batch-tekst6000-kop-soort-tag-checklist",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -517,6 +517,307 @@
   ],
   "berichten": [
     {
+      "id": "61dfd2f633-v1",
+      "groepId": "61dfd2f633",
+      "versie": 1,
+      "url": "https://www.dekrommenieer.nl/nieuws/algemeen/15445/kaarten-zijn-nu-verkrijgbaar",
+      "kop": "Kapiteinskoor viert dertig jarig bestaan in Zaantheater",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-02T12:10:00.000Z",
+      "heeftTijd": true,
+      "woorden": 170,
+      "afgekapt": false,
+      "bronId": "dekrommenieer",
+      "bronNaam": "dekrommenieer",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Kapiteinskoor viert dertig jarig bestaan in Zaantheater",
+      "bronLengte": 1142,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Jubileumshow Kapiteinskoor 30 jaar",
+          "dag": "2027-01-09",
+          "start": "2027-01-09T19:00:00.000Z",
+          "eind": null,
+          "plaats": "Zaantheater",
+          "zekerheid": "letterlijk"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "3783100761"
+      ]
+    },
+    {
+      "id": "d88c46cf98-v2",
+      "groepId": "d88c46cf98",
+      "versie": 2,
+      "url": "https://www.deorkaan.nl/waarschuwingsschot-aanhoudingen-en-noodbevel-bij-gibraltar-rellen/",
+      "kop": "Waarschuwingsschot, aanhoudingen en noodbevel bij Gibraltar-rellen",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-02T11:45:12.567Z",
+      "heeftTijd": true,
+      "woorden": 297,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Waarschuwingsschot, aanhoudingen en noodbevel bij Gibraltar-rellen",
+      "bronLengte": 2050,
+      "checklist": {
+        "gevaar": true,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 6,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "1211b013c6-v2",
+      "groepId": "1211b013c6",
+      "versie": 2,
+      "url": "https://zaansactueel.nl/nieuws/lidl-in-zaandam-zwaar-beschadigd-tijdens-jaarwisseling-me-voert-charges-uit/",
+      "kop": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit (updates)",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-02T11:45:12.567Z",
+      "heeftTijd": true,
+      "woorden": 721,
+      "afgekapt": false,
+      "bronId": "zaansactueel",
+      "bronNaam": "zaansactueel",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Lidl in Zaandam zwaar beschadigd tijdens jaarwisseling, ME voert charges uit (updates)",
+      "bronLengte": 4841,
+      "checklist": {
+        "gevaar": true,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "910191695d-v1",
+      "groepId": "910191695d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/eindelijk-schot-in-project-bengalen-koog-a-d-zaan-bouwmarathon/",
+      "kop": "Eindelijk schot in project Bengalen (Koog a/d Zaan) #bouwmarathon",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 974,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Eindelijk schot in project Bengalen (Koog a/d Zaan) #bouwmarathon",
+      "bronLengte": 5997,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 450000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "564a902b87-v1",
+      "groepId": "564a902b87",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/van-opbergvel-tot-kunstwerk-de-reis-van-eeuwenoud-zaans-papier/",
+      "kop": "Van opbergvel tot kunstwerk: de reis van eeuwenoud Zaans papier",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 249,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Van opbergvel tot kunstwerk: de reis van eeuwenoud Zaans papier",
+      "bronLengte": 1582,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true,
+      "agendapunten": [
+        {
+          "titel": "Expositie De Zaanse Connectie 2027 bij ArtZaanstad",
+          "dag": "2027-01-15",
+          "start": null,
+          "eind": null,
+          "plaats": "ArtZaanstad",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "ai",
+      "agendaIds": [
+        "252432f376"
+      ]
+    },
+    {
+      "id": "df1357ea6d-v1",
+      "groepId": "df1357ea6d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/orkaan-cijfers-2026-clicks-bezoekers-artikelen-reacties-socials/",
+      "kop": "Orkaan-cijfers 2026: clicks, bezoekers, artikelen, reacties, socials…",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 1007,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Orkaan-cijfers 2026: clicks, bezoekers, artikelen, reacties, socials…",
+      "bronLengte": 5993,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 250000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "64261e0a70-v1",
+      "groepId": "64261e0a70",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/waarheen-saen-trophy-top-111-drukwerk%f0%9f%8e%99/",
+      "kop": "Waarheen: Saen Trophy, Top 111, Drukwerk🎙",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2027-01-01T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 166,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Waarheen: Saen Trophy, Top 111, Drukwerk🎙",
+      "bronLengte": 1081,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
       "id": "629edabd4b-v1",
       "groepId": "629edabd4b",
       "versie": 1,
@@ -536,7 +837,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Frouk Segaar benoemd tot Lid in de Orde van Oranje-Nassau",
       "bronLengte": 2351,
       "checklist": {
@@ -553,7 +854,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "1211b013c6-v1",
@@ -592,7 +894,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "429f33abcd-v1",
@@ -614,7 +917,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Hoge energierekening? Ontdek welke steun u kunt krijgen",
       "bronLengte": 797,
       "checklist": {
@@ -647,7 +950,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "f57097e973"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "ef4d734f39-v1",
@@ -656,8 +960,8 @@
       "url": "https://zaansactueel.nl/nieuws/gelukkig-nieuw-jaar/",
       "kop": "Gelukkig Nieuw Jaar",
       "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
+      "rubriek": "112",
+      "tagBron": "ai",
       "herkomst": "signaal",
       "prio": 3,
       "tijd": "2026-12-31T23:30:00.000Z",
@@ -667,11 +971,182 @@
       "bronId": "zaansactueel",
       "bronNaam": "zaansactueel",
       "ai": false,
-      "controle": null,
+      "controle": "analyse-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Gelukkig Nieuw Jaar",
       "bronLengte": 0,
+      "alleenAgenda": true,
+      "tagVersie": 2,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true
+    },
+    {
+      "id": "ee169d96f4-v1",
+      "groepId": "ee169d96f4",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/gibraltar-rellen-plundering-granaatwerper-minderjarigen-aangehouden/",
+      "kop": "Gibraltar-rellen: plundering, granaatwerper, minderjarigen aangehouden",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-31T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 576,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Gibraltar-rellen: plundering, granaatwerper, minderjarigen aangehouden",
+      "bronLengte": 3886,
+      "checklist": {
+        "gevaar": true,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 11,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "4d4e0feb81-v1",
+      "groepId": "4d4e0feb81",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/blotebillenduik-2027-%e2%99%a5-de-koudste-duik-het-warmste-verhaal-%f0%9f%8e%a5/",
+      "kop": "Blotebillenduik 2027 ♥ De koudste duik, het warmste verhaal 🎥",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-31T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 266,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Blotebillenduik 2027 ♥ De koudste duik, het warmste verhaal 🎥",
+      "bronLengte": 1687,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "bdb0023ef9-v1",
+      "groepId": "bdb0023ef9",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sterke-afname-branden-bij-oud-nieuw-2027-in-zaanstreek/",
+      "kop": "Sterke afname branden bij Oud & Nieuw 2027 in Zaanstreek",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-31T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 498,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Sterke afname branden bij Oud & Nieuw 2027 in Zaanstreek",
+      "bronLengte": 3421,
+      "checklist": {
+        "gevaar": true,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 11,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
+      "alleenAgenda": true
+    },
+    {
+      "id": "14e5cc743a-v1",
+      "groepId": "14e5cc743a",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/gibraltar-the-day-after/",
+      "kop": "Gibraltar, the day after…",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "ai",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-31T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 349,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "analyse-ok",
+      "eerstGezienOp": "2027-01-02T11:45:12.567Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
+      "bronTitel": "Gibraltar, the day after…",
+      "bronLengte": 2351,
+      "checklist": {
+        "gevaar": true,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 11,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "ai",
+      "analyse": true,
       "alleenAgenda": true
     },
     {
@@ -694,7 +1169,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
       "bronLengte": 5992,
       "checklist": {
@@ -712,7 +1187,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "2e9e9a16ff-v1",
@@ -734,7 +1210,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening op het beheer en het gebruik van de gemeentelijke begraafplaatsen gemeente Zaanstad 2023",
       "bronLengte": 5999,
       "checklist": {
@@ -752,7 +1228,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "268f968475-v1",
@@ -774,7 +1251,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Legesverordening Zaanstad 2026",
       "bronLengte": 5996,
       "checklist": {
@@ -793,7 +1270,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Aldus besloten in de openbare raadsvergadering van 11 november 2025."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "f708184511-v1",
@@ -815,7 +1293,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026",
       "bronLengte": 5996,
       "checklist": {
@@ -834,7 +1312,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Aldus vastgesteld in de openbare raadsvergadering van 11-11-2025."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "20ff2b6f23-v1",
@@ -856,7 +1335,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening toeristenbelasting Zaanstad 2026",
       "bronLengte": 5990,
       "checklist": {
@@ -875,7 +1354,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluit vast te stellen de \"Verordening toeristenbelasting Zaanstad 2026”"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "10f1545ec0-v1",
@@ -897,7 +1377,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening reclamebelasting Zaanstad 2026",
       "bronLengte": 5995,
       "checklist": {
@@ -916,7 +1396,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "besluit vast te stellen de \"Verordening reclamebelasting Zaanstad 2026\"."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "e838b671c2-v1",
@@ -938,7 +1419,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening precariobelasting Zaanstad 2026",
       "bronLengte": 5992,
       "checklist": {
@@ -957,7 +1438,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "besluit vast te stellen de 'Verordening precariobelasting Zaanstad 2026’."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "8c1a7ca797-v1",
@@ -979,7 +1461,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening marktgeld Zaanstad 2026",
       "bronLengte": 5996,
       "checklist": {
@@ -998,7 +1480,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "besluit vast te stellen de Verordening marktgeld Zaanstad 2026’."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "28fc7a9cac-v1",
@@ -1020,7 +1503,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening begraafrechten Zaanstad 2026",
       "bronLengte": 5995,
       "checklist": {
@@ -1039,7 +1522,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De gemeenteraad van Zaanstad, gelet op de artikelen 216 en 229 eerste lid, onder a en b van de Gemeentewet, besluit vast te stellen de \"Verordening begraafrechten Zaanstad 2026\"."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "d95da4432f-v1",
@@ -1061,7 +1545,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Tarievenbesluit rioolaansluitingen Zaanstad 2027",
       "bronLengte": 2519,
       "checklist": {
@@ -1080,7 +1564,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluit vast te stellen het “Tarievenbesluit rioolaansluitingen Zaanstad 2027”."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "527270fe85-v1",
@@ -1102,7 +1587,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom",
       "bronLengte": 4711,
       "checklist": {
@@ -1121,7 +1606,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluit vast te stellen : Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "b3a83e00d1-v1",
@@ -1143,7 +1629,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
       "bronLengte": 5954,
       "checklist": {
@@ -1162,7 +1648,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluit vast te stellen de volgende regeling: Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "1e1e6a253e-v1",
@@ -1184,7 +1671,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad",
       "bronLengte": 5995,
       "checklist": {
@@ -1203,7 +1690,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "besluit vast te stellen de volgende verordening: Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "9a15e5b5d2-v1",
@@ -1225,7 +1713,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027",
       "bronLengte": 5992,
       "checklist": {
@@ -1244,7 +1732,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "Besluiten: het ‘Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027’ vast te stellen."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "05653a6025-v1",
@@ -1266,7 +1755,7 @@
       "ai": true,
       "controle": "cijfers-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Re-integratieverordening Participatiewet Zaanstad 2027",
       "bronLengte": 5998,
       "checklist": {
@@ -1285,7 +1774,8 @@
       "persType": {
         "soort": "uitkomst",
         "zin": "De raad van de gemeente Zaanstad; gelezen het voorstel van burgemeester en wethouders van 10 november 2026, gelet op de artikelen 8a, eerste lid en tweede lid, en 10b, zevende lid, van de Participatiewet; gezien het advies van het Panel Wer"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "860d83e6d2-v1",
@@ -1307,7 +1797,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Keti Koti-monument opnieuw vernield",
       "bronLengte": 1349,
       "checklist": {
@@ -1324,7 +1814,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "607b99c77c-v1",
@@ -1346,7 +1837,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Blikjes en plastic flessen in de automaat",
       "bronLengte": 451,
       "checklist": {
@@ -1363,7 +1854,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "47fffb578f-v1",
@@ -1385,7 +1877,7 @@
       "ai": false,
       "controle": "analyse-ok",
       "eerstGezienOp": "2027-01-01T13:10:06.764Z",
-      "gecontroleerdOp": "2027-01-01T13:10:06.764Z",
+      "gecontroleerdOp": "2027-01-02T11:45:12.567Z",
       "bronTitel": "Zaans voor ’t hekje 2026: zes spraakmakende rechtszaken",
       "bronLengte": 6000,
       "checklist": {
@@ -1402,7 +1894,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "d88c46cf98-v1",
@@ -1441,7 +1934,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2b89690cac-v1",
@@ -1480,7 +1974,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2788b44ec8-v1",
@@ -1519,7 +2014,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "03faff6a84-v1",
@@ -1558,7 +2054,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "574e624d49-v1",
@@ -1597,7 +2094,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "038da82371-v1",
@@ -1636,7 +2134,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "13460afc7f-v1",
@@ -1691,7 +2190,8 @@
       "agendapuntenBron": "ai",
       "agendaIds": [
         "d5f06a081b"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "cf9378cdc2-v1",
@@ -1730,7 +2230,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "f9458ff06a-v1",
@@ -1865,7 +2366,8 @@
       "persType": {
         "soort": "incident",
         "zin": "Hierbij zijn klantgegevens buitgemaakt."
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "16ae3be801-v1",
@@ -1904,7 +2406,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6889be8c74-v1",
@@ -1966,7 +2469,8 @@
       "agendaIds": [
         "51c95efdcc",
         "a0e4c29cf6"
-      ]
+      ],
+      "tagVersie": 2
     },
     {
       "id": "0dafb11c05-v1",
@@ -2005,7 +2509,8 @@
       },
       "checklistBron": "ai",
       "analyse": true,
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8f94396589-v1",
@@ -2045,7 +2550,8 @@
       "checklistBron": "ai",
       "persType": {
         "soort": "overig"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "93970d5158-v1",
@@ -5206,406 +5712,6 @@
       "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
       "bronTitel": "Waarheen: Muziek2000Café, Stan Vreeken, Probieren🎙",
       "bronLengte": 902,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "d6fb52284b-v1",
-      "groepId": "d6fb52284b",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/decemberhuisjes-kijken-8-even-zitten-met-de-kerstman/",
-      "kop": "Decemberhuisjes kijken #8: Even zitten met de kerstman",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 143,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-27T11:26:23.863Z",
-      "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
-      "bronTitel": "Decemberhuisjes kijken #8: Even zitten met de kerstman",
-      "bronLengte": 872,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "d0b2021e54-v1",
-      "groepId": "d0b2021e54",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/twaalf-jaar-cel-voor-doodslag-ana-maria-in-zaandam/",
-      "kop": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam",
-      "tekst": null,
-      "rubriek": "REC",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 966,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-27T11:26:23.863Z",
-      "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
-      "bronTitel": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam",
-      "bronLengte": 5868,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": true,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": 3,
-        "geldbedragEuro": 120000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "7c4fef402c-v1",
-      "groepId": "7c4fef402c",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/snoep-voor-het-oog-blik-vol-vragen-%f0%9f%93%b8/",
-      "kop": "Snoep voor het oog: blik vol vragen 📸",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 145,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-27T11:26:23.863Z",
-      "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
-      "bronTitel": "Snoep voor het oog: blik vol vragen 📸",
-      "bronLengte": 805,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "22614253d2-v1",
-      "groepId": "22614253d2",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/zaanse-olifantenpaadjes-xxxviii-de-belt/",
-      "kop": "Zaanse Olifantenpaadjes XXXVIII: De Belt",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 249,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-27T11:26:23.863Z",
-      "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
-      "bronTitel": "Zaanse Olifantenpaadjes XXXVIII: De Belt",
-      "bronLengte": 1606,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "27da2e8249-v1",
-      "groepId": "27da2e8249",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/van-boterzacht-tot-overbodige-moties-het-politieke-jaar-in-oneliners-oostzaan-3-3/",
-      "kop": "Van ‘boterzacht’ tot ‘overbodige moties’ – Het politieke jaar in oneliners: Oostzaan (3/3)",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 967,
-      "afgekapt": true,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-27T11:26:23.863Z",
-      "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
-      "bronTitel": "Van ‘boterzacht’ tot ‘overbodige moties’ – Het politieke jaar in oneliners: Oostzaan (3/3)",
-      "bronLengte": 5998,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "b15d0d4dfe-v1",
-      "groepId": "b15d0d4dfe",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/column-groetjes-uit-de-villa-deel-7-de-wkr-winterkouderegeling/",
-      "kop": "Groetjes uit de Villa – deel 7 – De WKR (winterkouderegeling)",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 936,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-27T11:26:23.863Z",
-      "gecontroleerdOp": "2026-12-27T11:26:23.863Z",
-      "bronTitel": "Groetjes uit de Villa – deel 7 – De WKR (winterkouderegeling)",
-      "bronLengte": 5774,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "de23d0bf7e-v1",
-      "groepId": "de23d0bf7e",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/2026-in-100-fotos-deel-6-sely-friday/",
-      "kop": "2026 in 100 foto’s, deel 6: Sely Friday",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 220,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-26T11:15:44.737Z",
-      "gecontroleerdOp": "2026-12-26T11:15:44.737Z",
-      "bronTitel": "2026 in 100 foto’s, deel 6: Sely Friday",
-      "bronLengte": 1329,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "3512c728cd-v1",
-      "groepId": "3512c728cd",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/trefplein-t-kalf-terug-in-de-schijnwerpers/",
-      "kop": "Trefplein ’t Kalf terug in de schijnwerpers",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 294,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-26T11:15:44.737Z",
-      "gecontroleerdOp": "2026-12-26T11:15:44.737Z",
-      "bronTitel": "Trefplein ’t Kalf terug in de schijnwerpers",
-      "bronLengte": 1827,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "d4c5e043f0-v1",
-      "groepId": "d4c5e043f0",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/feestdagen-van-toen-3-het-drama-van-kerstmis-in-wormer/",
-      "kop": "Feestdagen van toen #3: het drama van Kerstmis in Wormer",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 796,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-26T11:15:44.737Z",
-      "gecontroleerdOp": "2026-12-26T11:15:44.737Z",
-      "bronTitel": "Feestdagen van toen #3: het drama van Kerstmis in Wormer",
-      "bronLengte": 5198,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": 50,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4f4dd546da-v1",
-      "groepId": "4f4dd546da",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/waarheen-celtic-steps-nicolas-van-poucke-kerstbingo-%f0%9f%8e%99/",
-      "kop": "Waarheen: Celtic Steps, Nicolas van Poucke, kerstbingo 🎙",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-12-25T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 163,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-12-26T11:15:44.737Z",
-      "gecontroleerdOp": "2026-12-26T11:15:44.737Z",
-      "bronTitel": "Waarheen: Celtic Steps, Nicolas van Poucke, kerstbingo 🎙",
-      "bronLengte": 1076,
       "checklist": {
         "gevaar": false,
         "evacuatieOfNlAlert": false,
